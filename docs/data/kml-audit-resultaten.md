@@ -10,7 +10,7 @@ De genormaliseerde CSV bevat **899 bronrecords**:
 - **449** ingangen;
 - **449** terreinpolygonen;
 - **1** terreinrecord met een `GeometryCollection`;
-- **100** bronrecords met status `geruimd`.
+- **104** bronrecords met status `geruimd`.
 
 De basisdataset bevat **450 begraafplaatsrecords**, één record per terrein.
 
@@ -46,7 +46,7 @@ In deze gevallen krijgt het afgeleide veld `geruimd` voorlopig `null` en `status
 Oppervlakte en omtrek zijn berekend na transformatie van WGS84 naar RD New (`EPSG:28992`).
 
 - kleinste oppervlakte: **13.49 m²**;
-- mediaan oppervlakte: **3,220.27 m²**;
+- mediaan oppervlakte: **3,238.09 m²**;
 - grootste oppervlakte: **301,096.18 m²**;
 - kleinste omtrek: **14.92 m**;
 - mediaan omtrek: **242.82 m**;

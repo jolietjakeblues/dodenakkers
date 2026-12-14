@@ -1,0 +1,451 @@
+﻿id;plaats;naam_oud_kaart;naam_nieuw_excel;excel_nr;gewijzigd;koppeling
+zh-0386;'s-Gravendeel;Gem. begraafplaats;Gemeentelijke Begraafplaats;1910;ja;toewijzing op naam, plaats en afstand
+zh-0384;'s-Gravendeel;NH Kerkhof;NH Kerkhof;74;nee;toewijzing op naam, plaats en afstand
+zh-0385;'s-Gravendeel;Oude begraafplaats;Oude Algemene Begraafplaats;1909;ja;toewijzing op naam, plaats en afstand
+zh-0111;'s-Gravenzande;Gemeentelijke begraafplaats Beukenhage;Algemene Begraafplaats Beukenhage;1667;ja;toewijzing op naam, plaats en afstand
+zh-0251;'s-Gravenzande;Grafkelder Vredenburch;Grafkelder Van Vredenburch op oude Begraafplaats;1918;ja;toewijzing op naam, plaats en afstand
+zh-0254;'t Woudt;NH Kerkhof;NH Kerkhof;4146;nee;toewijzing op naam, plaats en afstand
+zh-0006;Aarlanderveen;Begraafplaats HH Petrus en Paulus;Begraafplaats HH Petrus en Paulus;1621;nee;toewijzing op naam, plaats en afstand
+zh-0005;Aarlanderveen;Gem. begraafplaats;Gemeentelijke Begraafplaats;1588;ja;toewijzing op naam, plaats en afstand
+zh-0313;Aarlanderveen;NH Kerkhof;Kerkhof;39;ja;toewijzing op naam, plaats en afstand
+zh-0351;Abbenbroek;Gem. kerkhof;Gemeentelijk Kerkhof;1723;ja;toewijzing op naam, plaats en afstand
+zh-0352;Abbenbroek;Gem. begraafplaats;Gemeentelijke Begraafplaats;1715;ja;toewijzing op naam, plaats en afstand
+zh-0128;Achthuizen;RK Kerkhof;Kerkhof Onze Lieve Vrouw Hemelvaart;63;ja;toewijzing op naam, plaats en afstand
+zh-0004;Alblasserdam;Gem. kerkhof;"Kerkhof Alblasserdam ""de Oude Torenhof""";2243;ja;toewijzing op naam, plaats en afstand
+zh-0244;Alphen aan den Rijn;Gem. Oosterbegraafplaats;Gemeentelijke Oosterbegraafplaats;1613;ja;toewijzing op naam, plaats en afstand
+zh-0241;Alphen aan den Rijn;Grafkapel fam. De Smeth;Grafkapel familie De Smeth;787;ja;toewijzing op naam, plaats en afstand
+zh-0242;Alphen aan den Rijn;H. Bonifaciuskerkhof;H Bonifatiuskerkhof;1623;ja;toewijzing op naam, plaats en afstand
+zh-0243;Alphen aan den Rijn;Joodse begraafplaats;Joodse Begraafplaats;68;ja;toewijzing op naam, plaats en afstand
+zh-0240;Alphen aan den Rijn;Oude alg. begraafplaats;Oude algemene Begraafplaats (van Oudshoorn);1622;ja;toewijzing op naam, plaats en afstand
+zh-0325;Ammerstol;Gem. begraafplaats;Gemeentelijke Begraafplaats;1755;ja;toewijzing op naam, plaats en afstand
+zh-0208;Ammerstol;Oude gem. begraafplaats;Gemeentelijke Begraafplaats bij de kerk;1756;ja;toewijzing op naam, plaats en afstand
+zh-0022;Arkel;Gemeentelijk kerkhof;Kerkhof bij de Koepelkerk;1816;ja;toewijzing op naam, plaats en afstand
+zh-0395;Barendrecht;Begraafplaats Den Ouden Dijck;Begraafplaats Den Ouden Dijck;1481;nee;toewijzing op naam, plaats en afstand
+zh-0396;Barendrecht;NH Kerkhof;NH Kerkhof;29;nee;toewijzing op naam, plaats en afstand
+zh-0397;Barendrecht;Begraafplaats Scheldestraat;Oude Begraafplaats;1455;ja;toewijzing op naam, plaats en afstand
+zh-0304;Benthuizen;Gem. begraafplaats;Gemeentelijke Begraafplaats Vrederust;3387;ja;toewijzing op naam, plaats en afstand
+zh-0375;Benthuizen;NH Kerkhof;NH Kerkhof;456;nee;toewijzing op naam, plaats en afstand
+zh-0326;Bergambacht;Gem. begraafplaats;Algemene Begraafplaats;2255;ja;vastgezet door ons (excel_nr)
+zh-0429;Bergambacht;NH kerkhof;NH kerkhof;236;nee;toewijzing op naam, plaats en afstand
+zh-0377;Bergschenhoek;Gem. begraafplaats;Gemeentelijke Begraafplaats;1334;ja;toewijzing op naam, plaats en afstand
+zh-0378;Bergschenhoek;Willibrordusbegraafplaats;St Willibrordbegraafplaats;3056;ja;toewijzing op naam, plaats en afstand
+zh-0380;Berkel en Rodenrijd;NH Kerkhof;NH Kerkhof Berkel;1323;ja;toewijzing op naam, plaats en afstand
+zh-0379;Berkel en Rodenrijs;Gem. begraafplaats;Algemene Begraafplaats;1708;ja;toewijzing op naam, plaats en afstand
+zh-0381;Berkel en Rodenrijs;OLV Geboortebegraafplaats;Onze Lieve Vrouw Geboortebegraafplaats;1333;ja;toewijzing op naam, plaats en afstand
+zh-0327;Berkenwoude;Gem. kerkhof;Gemeentelijk kerkhof;4135;ja;toewijzing op naam, plaats en afstand
+zh-0328;Berkenwoude;Gem. begraafplaats;Gemeentelijke Begraafplaats;1700;ja;toewijzing op naam, plaats en afstand
+zh-0382;Bleiswijk;Gem. begraafplaats;Algemene Begraafplaats;3382;ja;toewijzing op naam, plaats en afstand
+zh-0383;Bleiswijk;RK kerkhof;Onze lieve Vrouw Visitatiekerkhof;3233;ja;toewijzing op naam, plaats en afstand
+zh-0300;Bleskensgraaf;Gem. begraafplaats;Gemeentelijke Begraafplaats;2258;ja;toewijzing op naam, plaats en afstand
+zh-0172;Bodegraven;Gem. begraafplaats Vredehof;Begraafplaats Vredehof;1603;ja;toewijzing op naam, plaats en afstand
+zh-0212;Bodegraven;H. Willibrordusbegraafplaats;H Willibrordbegraafplaats;1590;ja;toewijzing op naam, plaats en afstand
+zh-0432;Bodegraven;NH kerkhof;NH Kerkhof;4338;ja;toewijzing op naam, plaats en afstand
+zh-0209;Bodegraven;RK begraafplaats Meije;Onze Lieve Vrouw Geboortebegraafplaats;2899;ja;vastgezet door ons (excel_nr)
+zh-0215;Boskoop;Nieuwe gem. begraafplaats;Gemeentelijke Begraafplaats Aan de Roemer;1624;ja;toewijzing op naam, plaats en afstand
+zh-0217;Boskoop;Oude gem. begraafplaats;Gemeentelijke Begraafplaats De Loete;1629;ja;toewijzing op naam, plaats en afstand
+zh-0216;Boskoop;RK begraafplaats;H Joannes de Doperbegraafplaats;1616;ja;toewijzing op naam, plaats en afstand
+zh-0196;Boven-Hardinxveld;Gem. begraafplaats Krommegat;Algemene Begraafplaats Krommegat;2254;ja;toewijzing op naam, plaats en afstand
+zh-0197;Boven-Hardinxveld;Gem. begraafplaats Tiendweg;Begraafplaats Tiendweg;1820;ja;toewijzing op naam, plaats en afstand
+zh-0342;Brandwijk;Gemeentelijke begraafplaats Brandwijk en Molenaarsgraaf;Gemeentelijke Begraafplaats Brandwijk en Molenaarsgraaf;4159;ja;toewijzing op naam, plaats en afstand
+zh-0301;Brandwijk;Gem. kerkhof;NH Kerkhof;4158;ja;toewijzing op naam, plaats en afstand
+zh-0418;Brielle;NH kerkhof;NH Kerkhof;172;ja;toewijzing op naam, plaats en afstand
+zh-0138;Brielle;Nieuwe gem. begraafplaats;Nieuwe Begraafplaats;1733;ja;toewijzing op naam, plaats en afstand
+zh-0139;Brielle;Oude gem. begraafplaats;Oude Algemene Begraafplaats;1717;ja;toewijzing op naam, plaats en afstand
+zh-0140;Brielle;RK begraafplaats;RK Begraafplaats;1726;ja;toewijzing op naam, plaats en afstand
+zh-0366;Capelle aan den IJssel;Begraafplaats Schollevaar;Begraafplaats Schollevaar;1701;nee;toewijzing op naam, plaats en afstand
+zh-0365;Capelle aan den IJssel;NH Kerkhof;NH Kerkhof;137;nee;toewijzing op naam, plaats en afstand
+zh-0201;Capelle aan den IJssel;Gem. begraafplaats Capelle-West;Oude Algemene Begraafplaats Capelle-West;3664;ja;vastgezet door ons (excel_nr)
+zh-0364;Charlois;NH kerkhof;NH Kerkhof;151;ja;toewijzing op naam, plaats en afstand
+zh-0337;Cillaarshoek;Alg. begraafplaats;Algemene Begraafplaats;1941;ja;toewijzing op naam, plaats en afstand
+zh-0025;Dalem;Gemeentelijke begraafplaats;Algemene Begraafplaats;1807;ja;toewijzing op naam, plaats en afstand
+zh-0024;Dalem;NH Kerkhof;NH kerkhof Dalem;2251;ja;toewijzing op naam, plaats en afstand
+zh-0253;De Lier;Gem. begraafplaats;Gemeentelijke Begraafplaats De Lier;1666;ja;toewijzing op naam, plaats en afstand
+zh-0447;De Lier;NH kerkhof;NH kerkhof;315;nee;toewijzing op naam, plaats en afstand
+zh-0066;De Zilk;H. Hart van Jezuskerkhof;H Hart van Jezusbegraafplaats;1594;ja;toewijzing op naam, plaats en afstand
+zh-0134;Delft;Gem. begraafplaats Iepenhof;Gemeentelijke Begraafplaats Iepenhof;590;ja;toewijzing op naam, plaats en afstand
+zh-0011;Delft;Gemeentelijke begraafplaats Jaffa;Gemeentelijke Begraafplaats Jaffa;1614;ja;toewijzing op naam, plaats en afstand
+zh-0133;Delft;Joodse begraafplaats;Joodse Begraafplaats;1559;ja;toewijzing op naam, plaats en afstand
+zh-0010;Delft;Oude gem. begraafplaats Haagpoort;Oude Algemene Begraafplaats Haagpoort;1556;ja;toewijzing op naam, plaats en afstand
+zh-0232;Delft;Vm. RK begraafplaats;Vm. RK Begraafplaats Kanaalweg;4180;ja;toewijzing op naam, plaats en afstand
+zh-0122;Den Bommel;Gem. begraafplaats;Algemene Begraafplaats;2149;ja;toewijzing op naam, plaats en afstand
+zh-0123;Den Bommel;NH Kerkhof;NH Kerkhof;2155;nee;toewijzing op naam, plaats en afstand
+zh-0012;Den Haag;Begraafplaats Oud Eik en Duinen;Begraafplaats Oud Eik en Duinen;3918;nee;toewijzing op naam, plaats en afstand
+zh-0015;Den Haag;Gemeentelijke begraafplaats Kerkhoflaan;Gemeentelijke Begraafplaats Den Haag;4164;ja;toewijzing op naam, plaats en afstand
+zh-0234;Den Haag;Gem. begraafplaats Westduin;Gemeentelijke Begraafplaats Westduin;3019;ja;toewijzing op naam, plaats en afstand
+zh-0019;Den Haag;Joodse begraafplaats;Joodse Begraafplaats Scheveningen (gemengd);3888;ja;toewijzing op naam, plaats en afstand
+zh-0235;Den Haag;NH kerkhof Loosduinen;NH Kerkhof Loosduinen;4123;ja;toewijzing op naam, plaats en afstand
+zh-0013;Den Haag;Begraafplaats Nieuw Eykenduinen;Nieuw Eykenduynen;4048;ja;toewijzing op naam, plaats en afstand
+zh-0017;Den Haag;RK St. Barbara;RK Begraafplaats St. Barbara;1422;ja;toewijzing op naam, plaats en afstand
+zh-0236;Den Haag;St. Jozefbegraafplaats;Sint Jozefbegraafplaats;1692;ja;toewijzing op naam, plaats en afstand
+zh-0016;Den Haag;RK St. Petrus Banden;St Petrus' Banden;4087;ja;toewijzing op naam, plaats en afstand
+zh-0014;Den Haag;Ter Navolging;Ter Navolging;125;nee;toewijzing op naam, plaats en afstand
+zh-0018;Den Haag;Vm. kerkhof Nieuwe Kerk;Voormalig Kerkhof Nieuwe Kerk;193;ja;toewijzing op naam, plaats en afstand
+zh-0255;Den Hoorn;RK begraafplaats;HH Antonius en Cornelisbegraafplaats;3414;ja;toewijzing op naam, plaats en afstand
+zh-0224;Dirksland;Joodse begraafplaats;Joodse Begraafplaats;1935;ja;toewijzing op naam, plaats en afstand
+zh-0423;Dirksland;NH kerkhof;NH kerkhof;235;nee;toewijzing op naam, plaats en afstand
+zh-0223;Dirksland;Nieuwe Gem. begraafplaats;Nieuwe Algemene Begraafplaats;1934;ja;toewijzing op naam, plaats en afstand
+zh-0222;Dirksland;Oude Gem. begraafplaats;Oude Algemene Begraafplaats;1936;ja;toewijzing op naam, plaats en afstand
+zh-0020;Dordrecht;Gem. begraafplaats De Essenhof;De Essenhof;1903;ja;toewijzing op naam, plaats en afstand
+zh-0290;Dordrecht;Gemeentelijke begraafplaats Dubbeldam;Gemeentelijke Begraafplaats Dubbeldam;1902;ja;toewijzing op naam, plaats en afstand
+zh-0021;Dordrecht;Joodse begraafplaats;Joodse Begraafplaats;1912;ja;toewijzing op naam, plaats en afstand
+zh-0121;Dordrecht;RK begraafplaats;RK Begraafplaats Dordrecht;1911;ja;toewijzing op naam, plaats en afstand
+zh-0007;Geervliet;Gemeentelijk kerkhof;Gemeentelijk kerkhof;4139;nee;toewijzing op naam, plaats en afstand
+zh-0008;Geervliet;Joodse begraafplaats;Joodse Begraafplaats van Voorne Putten;1714;ja;toewijzing op naam, plaats en afstand
+zh-0406;Geervliet;Nieuwe gemeentelijke begraafplaats;Nieuwe gemeentelijke Begraafplaats Geervliet;1738;ja;toewijzing op naam, plaats en afstand
+zh-0195;Giessen-Oudekerk;Gem. kerkhof;Gemeentelijk kerkhof;2259;ja;toewijzing op naam, plaats en afstand
+zh-0194;Giessenburg;Gem. begraafplaats;Gemeentelijke begraafplaats;1811;ja;toewijzing op naam, plaats en afstand
+zh-0193;Giessenburg;NH begraafplaats;vm. NH Begraafplaats;1815;ja;toewijzing op naam, plaats en afstand
+zh-0339;Giessendam;Begraafplaats Neder-Hardinxveld;Begraafplaats Neder-Hardinxveld;2256;nee;toewijzing op naam, plaats en afstand
+zh-0135;Goedereede;Joodse begraafplaats;Joodse Begraafplaats;1913;ja;toewijzing op naam, plaats en afstand
+zh-0137;Goedereede;NH Kerkhof;NH Kerkhof;1914;nee;toewijzing op naam, plaats en afstand
+zh-0136;Goedereede;Gem. begraafplaats;Nieuwe Algemene Begraafplaats;1917;ja;toewijzing op naam, plaats en afstand
+zh-0028;Gorinchem;Gemeentelijke begraafplaats De Haarhof;Gemeentelijke Begraafplaats De Haarhof;1840;ja;toewijzing op naam, plaats en afstand
+zh-0026;Gorinchem;Joodse begraafplaats;Joodse Begraafplaats;1844;ja;toewijzing op naam, plaats en afstand
+zh-0027;Gorinchem;Oude Gemeentelijke begraafplaats;Oude Algemene Begraafplaats;1824;ja;toewijzing op naam, plaats en afstand
+zh-0190;Gorinchem;RK begraafplaats;RK Begraafplaats;1812;ja;toewijzing op naam, plaats en afstand
+zh-0308;Gouda;Gem. begraafplaats IJsselhof;Begraafplaats en Crematorium Ijsselhof;1706;ja;toewijzing op naam, plaats en afstand
+zh-0168;Gouda;Oude alg. begraafplaats;Oude Algemene Begraafplaats;1707;ja;toewijzing op naam, plaats en afstand
+zh-0167;Gouda;RK begraafplaats;RK Begraafplaats Gouda;1704;ja;toewijzing op naam, plaats en afstand
+zh-0394;Gouderak;Gem. begraafplaats;Algemene Begraafplaats;1691;ja;toewijzing op naam, plaats en afstand
+zh-0118;Goudriaan;Gem. begraafplaats;Gemeentelijk kerkhof met uitbreiding;1809;ja;toewijzing op naam, plaats en afstand
+zh-0412;Goudswaard;Gem. begraafplaats;Gemeentelijke Begraafplaats;2148;ja;toewijzing op naam, plaats en afstand
+zh-0115;Groot-Ammers;Gem. begraafplaats;Begraafplaats Gelkenes;1784;ja;toewijzing op naam, plaats en afstand
+zh-0205;Haastrecht;Gem. begraafplaats;Algemene Begraafplaats;1758;ja;toewijzing op naam, plaats en afstand
+zh-0324;Haastrecht;Kloosterbegraafplaats Afzondering St. Gabriël;Kloosterbegraafplaats Afzondering St. Gabriël;342;nee;toewijzing op naam, plaats en afstand
+zh-0433;Haastrecht;NH kerkhof;NH Kerkhof;61;ja;toewijzing op naam, plaats en afstand
+zh-0206;Haastrecht;RK begraafplaats;St Barnabasbegraafplaats;1753;ja;toewijzing op naam, plaats en afstand
+zh-0098;Haastrecht;Tombe Bisdom van Vliet;Tombe Bisdom van Vliet;334;nee;toewijzing op naam, plaats en afstand
+zh-0072;Hazerswoude Dorp;Gemeentelijke begraafplaats;Gemeentelijke begraafplaats;1627;nee;toewijzing op naam, plaats en afstand
+zh-0073;Hazerswoude Dorp;RK Kerkhof;H Engelbewaarderskerkhof;3391;ja;toewijzing op naam, plaats en afstand
+zh-0303;Hazerswoude-Rijndijk;H. Michael en Bernarduskerkhof;HH Michael en Bernarduskerkhof (Scheepjeskerk);116;ja;toewijzing op naam, plaats en afstand
+zh-0407;Heenvliet;Gem. begraafplaats;Gemeentelijke Begraafplaats;1711;ja;toewijzing op naam, plaats en afstand
+zh-0428;Heenvliet;NH kerkhof;NH kerkhof;4321;nee;toewijzing op naam, plaats en afstand
+zh-0278;Heerjansdam;Gem. begraafplaats;Algemene Begraafplaats;3449;ja;toewijzing op naam, plaats en afstand
+zh-0398;Heerjansdam;NH Kerkhof;NH Kerkhof;117;nee;toewijzing op naam, plaats en afstand
+zh-0400;Heinenoord;NH kerkhof;NH Kerkhof;15;ja;toewijzing op naam, plaats en afstand
+zh-0427;Heinenoord;Natuurbegraafplaats Zomerlanden;Natuurbegraafplaats Zomerlanden;4324;nee;toewijzing op naam, plaats en afstand
+zh-0399;Heinenoord;Gem. begraafplaats;Oude Begraafplaats;1450;ja;toewijzing op naam, plaats en afstand
+zh-0358;Hekelingen;Gem. begraafplaats;Gemeentelijke Begraafplaats;1679;ja;toewijzing op naam, plaats en afstand
+zh-0185;Hellevoetsluis;Gem. begraafplaats Nieuw Helvoet;Algemene Begraafplaats Nieuw Helvoet;1571;ja;toewijzing op naam, plaats en afstand
+zh-0184;Hellevoetsluis;Algemene Begraafplaats met RK gedeelte;Algemene Begraafplaats met RK gedeelte;1568;nee;toewijzing op naam, plaats en afstand
+zh-0186;Hellevoetsluis;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats De Stoofweg;1569;ja;toewijzing op naam, plaats en afstand
+zh-0319;Hellevoetsluis;NH kerkhof Nieuw Helvoet;NH Kerkhof Nieuw Helvoet;121;ja;toewijzing op naam, plaats en afstand
+zh-0288;Hendrik-Ido-Ambacht;Begraafplaats Waelhof;Begraafplaats Waelhof;2242;nee;toewijzing op naam, plaats en afstand
+zh-0287;Hendrik-Ido-Ambacht;Gemeentelijke Begraafplaats Achterambacht;Gemeentelijke Begraafplaats Achterambacht;4126;nee;toewijzing op naam, plaats en afstand
+zh-0436;Hendrik-Ido-Ambacht;NH kerkhof;NH Kerkhof;152;ja;toewijzing op naam, plaats en afstand
+zh-0221;Herkingen;Gem. begraafplaats;Gemeentelijke Begraafplaats;1922;ja;toewijzing op naam, plaats en afstand
+zh-0155;Hillegom;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;4188;ja;toewijzing op naam, plaats en afstand
+zh-0156;Hillegom;H. Jozefbegraafplaats;H. Jozefbegraafplaats;1470;nee;toewijzing op naam, plaats en afstand
+zh-0029;Hillegom;NH Maartenskerkhof;NH Maartenskerkhof;1372;nee;toewijzing op naam, plaats en afstand
+zh-0154;Hillegom;RK Begraafplaats St. Martinus;RK Begraafplaats St. Martinus;1471;nee;toewijzing op naam, plaats en afstand
+zh-0080;Hoek van Holland;Gem. begraafplaats;Gemeentelijke Begraafplaats;1566;ja;toewijzing op naam, plaats en afstand
+zh-0449;Hoek van Holland;Natuurbegraafplaats Staelduinen;Natuurbegraafplaats Staelduinen;4391;nee;toewijzing op naam, plaats en afstand
+zh-0191;Hoogblokland;Gem. begraafplaats;Begraafplaats;1814;ja;toewijzing op naam, plaats en afstand
+zh-0425;Hoogblokland;NH kerkhof;NH kerkhof;241;nee;toewijzing op naam, plaats en afstand
+zh-0203;Hoogmade;Onze Lieve Vrouw Geboortebegraafplaats;Onze Lieve Vrouw Geboortebegraafplaats;1350;nee;toewijzing op naam, plaats en afstand
+zh-0361;Hoogvliet;Begraafplaats OudHoogvliet;Begraafplaats OudHoogvliet;3527;nee;toewijzing op naam, plaats en afstand
+zh-0362;Hoogvliet;Begraafplaats Oudeland;Begraafplaats Oudeland;3390;nee;toewijzing op naam, plaats en afstand
+zh-0192;Hoornaar;Gem. begraafplaats;Gemeentelijk kerkhof;1817;ja;toewijzing op naam, plaats en afstand
+zh-0280;Kaag;Algemene begraafplaats;Algemene Begraafplaats;512;ja;toewijzing op naam, plaats en afstand
+zh-0187;Katwijk;NH Kerkhof;NH Kerkhof;120;nee;toewijzing op naam, plaats en afstand
+zh-0343;Katwijk aan Zee;Gem. begraafplaats Duinrust;Gemeentelijke Begraafplaats Duinrust;2998;ja;toewijzing op naam, plaats en afstand
+zh-0039;Katwijk aan Zee;NH begraafplaats Duinrust;NH Begraafplaats Duinrust;3157;ja;toewijzing op naam, plaats en afstand
+zh-0040;Katwijk aan Zee;Hervormde begraafplaats;Oude NH Begraafplaats;2469;ja;toewijzing op naam, plaats en afstand
+zh-0033;Katwijk aan den Rijn;RK begraafplaats Verpleeghuis Wilbert;Begraafplaats Verpleegtehuis Wilbert;4191;ja;toewijzing op naam, plaats en afstand
+zh-0038;Katwijk aan den Rijn;Gem. begraafplaats De Bleekerij;Begraafplaats de Bleekerij;1409;ja;toewijzing op naam, plaats en afstand
+zh-0035;Katwijk aan den Rijn;NH Kerkhof;Gemeentelijk Kerkhof;1386;ja;toewijzing op naam, plaats en afstand
+zh-0034;Katwijk aan den Rijn;Grafkelder Van Wassenaar;Grafkelder Van Wassenaar;1363;nee;toewijzing op naam, plaats en afstand
+zh-0036;Katwijk aan den Rijn;Joodse begraafplaats;Joodse Begraafplaats;4189;ja;toewijzing op naam, plaats en afstand
+zh-0037;Katwijk aan den Rijn;RK Kerkhof;Kerkhof van de Heilige Joannes de Doper;4190;ja;toewijzing op naam, plaats en afstand
+zh-0348;Kerkbuurt;HH Jacobus en Martinusbegraafplaats;HH Jacobus en Martinusbegraafplaats;1547;nee;toewijzing op naam, plaats en afstand
+zh-0347;Kethel;NH Kerkhof;NH kerkhof;3385;ja;toewijzing op naam, plaats en afstand
+zh-0291;Klaaswaal;Gem. begraafplaats;Gemeentelijke Begraafplaats;1928;ja;toewijzing op naam, plaats en afstand
+zh-0438;Klaaswaal;NH kerkhof;NH kerkhof;279;nee;toewijzing op naam, plaats en afstand
+zh-0075;Koudekerk aan den Rijn;Gem. begraafplaats;Begraafplaats;1626;ja;toewijzing op naam, plaats en afstand
+zh-0074;Koudekerk aan den Rijn;NH Kerkhof;NH Kerkhof (geruimd);319;ja;toewijzing op naam, plaats en afstand
+zh-0113;Krimpen aan de Lek;Gem. begraafplaats;Algemene Begraafplaats;4156;ja;toewijzing op naam, plaats en afstand
+zh-0112;Krimpen aan de Lek;Oude alg. begraafplaats;Oude Algemene Begraafplaats;1453;ja;toewijzing op naam, plaats en afstand
+zh-0393;Krimpen aan den IJssel;Gem. begraafplaats IJsseldijk;Algemene Begraafplaats IJsseldijk;2245;ja;toewijzing op naam, plaats en afstand
+zh-0199;Krimpen aan den IJssel;Gem. begraafplaats Waalhoven;Begraafplaats Waalhoven;4153;ja;toewijzing op naam, plaats en afstand
+zh-0200;Krimpen aan den IJssel;Oude alg. begraafplaats;Oude Algemene Begraafplaats;4136;ja;toewijzing op naam, plaats en afstand
+zh-0249;Kwintsheul;H. Andreasbegraafplaats;H Andreaskerkhof;1662;ja;toewijzing op naam, plaats en afstand
+zh-0151;Langeraar;H Adrianusbegraafplaats;H Adrianusbegraafplaats;1579;nee;toewijzing op naam, plaats en afstand
+zh-0117;Langerak;Gem. begraafplaats;Gemeentelijk kerkhof;1754;ja;toewijzing op naam, plaats en afstand
+zh-0046;Leiden;Gem. begraafplaats Groenesteeg;Begraafplaats Groene Steeg;4128;ja;toewijzing op naam, plaats en afstand
+zh-0048;Leiden;Rhijnhof;Begraafplaats Rhijnhof;1346;ja;toewijzing op naam, plaats en afstand
+zh-0047;Leiden;RK begraafplaats Zijlpoort;RK Begraafplaats Zijlpoort;1347;ja;toewijzing op naam, plaats en afstand
+zh-0173;Leiderdorp;Nieuwe gem. begraafplaats;Nieuwe Algemene Begraafplaats met RK gedeelte;1338;ja;vastgezet door ons (excel_nr)
+zh-0175;Leiderdorp;Gem. kerkhof;Oude Algemene kerkhof;670;ja;toewijzing op naam, plaats en afstand
+zh-0174;Leiderdorp;Uitbreiding nw. Gem. begraafplaats (overzijde weg);Uitbreiding nw. Gemeentelijke Begraafplaats (overzijde weg);741;ja;toewijzing op naam, plaats en afstand
+zh-0176;Leidschendam;Begraafplaats Wilsveen;Begraafplaats Wilsveen;1697;nee;toewijzing op naam, plaats en afstand
+zh-0181;Leidschendam;Gem. begraafplaats Noorthey;Gemeentelijke Begraafplaats Noorthey;2457;ja;toewijzing op naam, plaats en afstand
+zh-0180;Leidschendam;RK Agathabegraafplaats;St Agathabegraafplaats;3465;ja;toewijzing op naam, plaats en afstand
+zh-0031;Leimuiden;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;1575;ja;toewijzing op naam, plaats en afstand
+zh-0030;Leimuiden;RK Kerkhof;H Johannes de Doperkerkhof;1586;ja;toewijzing op naam, plaats en afstand
+zh-0114;Lekkerkerk;Gem. begraafplaats;Gemeentelijke begraafplaats;4152;ja;toewijzing op naam, plaats en afstand
+zh-0392;Lekkerkerk;Joodse begraafplaats;Joodse Begraafplaats;3452;ja;toewijzing op naam, plaats en afstand
+zh-0055;Lisse;HH Engelbewaarders;Begraafplaats H Engelbewaarders;1345;ja;toewijzing op naam, plaats en afstand
+zh-0157;Lisse;Kerkhof Onbevlekt Hart van Maria;Kerkhof Onbevlekt Hart van Maria;3399;nee;toewijzing op naam, plaats en afstand
+zh-0057;Lisse;NH Kerkhof;NH Kerkhof bij de Grote kerk;1328;ja;toewijzing op naam, plaats en afstand
+zh-0054;Lisse;Protestantse begraafplaats Duinhof;Protestantse Begraafplaats Duinhof;3011;ja;toewijzing op naam, plaats en afstand
+zh-0056;Lisse;RK Kerkhof St. Agatha;RK Kerkhof St. Agatha;1348;nee;toewijzing op naam, plaats en afstand
+zh-0338;Maasdam;Gemeentelijk kerkhof St. Anthonie-Polder;Gemeentelijk kerkhof St. Anthonie-Polder;800;nee;toewijzing op naam, plaats en afstand
+zh-0387;Maasdam;NH Kerkhof;NH Kerkhof;1939;nee;toewijzing op naam, plaats en afstand
+zh-0252;Maasdijk;Gem. begraafplaats;Gemeentelijke Begraafplaats;1656;ja;toewijzing op naam, plaats en afstand
+zh-0331;Maasland;RK begraafplaats;H Maria Magdalenabegraafplaats;4157;ja;toewijzing op naam, plaats en afstand
+zh-0334;Maasland;Nieuwe gemeentelijke Begraafplaats;Nieuwe Algemene Begraafplaats;1657;ja;toewijzing op naam, plaats en afstand
+zh-0333;Maasland;Oude gemeentelijke Begraafplaats;Oude gemeentelijke Begraafplaats;4141;nee;toewijzing op naam, plaats en afstand
+zh-0332;Maasland;Vm. NH kerkhof;Voormalig Kerkhof;26;ja;toewijzing op naam, plaats en afstand
+zh-0329;Maassluis;Begraafplaats De Dijk;De Dijk;1050;ja;toewijzing op naam, plaats en afstand
+zh-0059;Maassluis;Gemeentelijke begraafplaats;Gemeentelijke + Joodse Begraafplaats;1389;ja;toewijzing op naam, plaats en afstand
+zh-0058;Maassluis;Joodse begraafplaats;Joodse Begraafplaats op Algemene Begraafplaats;4140;ja;toewijzing op naam, plaats en afstand
+zh-0330;Maassluis;St. Barbarabegraafplaats;RK Begraafplaats St. Barbara;1665;ja;toewijzing op naam, plaats en afstand
+zh-0318;Melissant;Gem. begraafplaats;Nieuwe gemeentelijke Begraafplaats;1929;ja;toewijzing op naam, plaats en afstand
+zh-0317;Melissant;Oude gem. begraafplaats;Oude Algemene Begraafplaats;1920;ja;toewijzing op naam, plaats en afstand
+zh-0226;Middelharnis;RK begraafplaats;Begraafplaats Onze Lieve Vrouw Hemelvaart;2156;ja;toewijzing op naam, plaats en afstand
+zh-0230;Middelharnis;Gem. Begraafplaats Vrederust;Gemeentelijke Begraafplaats Vrederust;2147;ja;toewijzing op naam, plaats en afstand
+zh-0228;Middelharnis;Joodse begraafplaats;Joodse Begraafplaats;1944;ja;toewijzing op naam, plaats en afstand
+zh-0229;Middelharnis;NH Kerkhof;NH Kerkhof;75;nee;toewijzing op naam, plaats en afstand
+zh-0227;Middelharnis;Oude gem. begraafplaats;Oude Algemene Begraafplaats;2150;ja;toewijzing op naam, plaats en afstand
+zh-0293;Mijnsheerenland;Gem. begraafplaats;Gemeentelijke begraafplaats;1942;ja;toewijzing op naam, plaats en afstand
+zh-0442;Mijnsheerenland;NH kerkhof;NH Kerkhof;303;ja;toewijzing op naam, plaats en afstand
+zh-0296;Moerkapelle;Gem. begraafplaat Moerhage;Gemeentelijke Begraafplaats Moerhage;3401;ja;toewijzing op naam, plaats en afstand
+zh-0295;Moerkapelle;Gem. begraafplaat Westhage;Gemeentelijke Begraafplaats Westhage;1404;ja;toewijzing op naam, plaats en afstand
+zh-0341;Molenaarsgraaf;Gem. kerkhof;Kerkhof bij de NH Kerk;4129;ja;toewijzing op naam, plaats en afstand
+zh-0105;Monster;Gem. begraafplaats Molenlande;Gemeentelijke Begraafplaats Molenlande;1663;ja;toewijzing op naam, plaats en afstand
+zh-0106;Monster;Grafkelder Herkenrath;Grafkelder familie Herckenrath;733;ja;toewijzing op naam, plaats en afstand
+zh-0107;Monster;RK kerkhof H. Machutus;Kerkhof H. Machutus;1654;ja;toewijzing op naam, plaats en afstand
+zh-0417;Monster;Oude gem. begraafplaats;Oude gemeentelijke begraafplaats;207;ja;toewijzing op naam, plaats en afstand
+zh-0373;Moordrecht;Gem. begraafplaats Middelweg;Gemeentelijke Begraafplaats Middelweg;1698;ja;toewijzing op naam, plaats en afstand
+zh-0370;Moordrecht;Grafkelder Drost-IJserman;Grafkelder Drost-IJserman;2642;nee;toewijzing op naam, plaats en afstand
+zh-0372;Moordrecht;RK Kerkhof H. Johannes Onthoofding;Kerkhof H. Johannes' Onthoofding;1687;ja;toewijzing op naam, plaats en afstand
+zh-0414;Moordrecht;NH Kerkhof;NH Kerkhof;166;nee;toewijzing op naam, plaats en afstand
+zh-0371;Moordrecht;Oude gem. begraafplaats;Oude gemeentelijke Begraafplaats;1694;ja;toewijzing op naam, plaats en afstand
+zh-0109;Naaldwijk;Gemeentelijke begraafplaats;Algemene Begraafplaats;4145;ja;toewijzing op naam, plaats en afstand
+zh-0108;Naaldwijk;Joodse begraafplaats;Joodse Begraafplaats;1660;ja;toewijzing op naam, plaats en afstand
+zh-0110;Naaldwijk;RK begraafplaats St. Adrianus;St Adrianusbegraafplaats;1655;ja;toewijzing op naam, plaats en afstand
+zh-0409;Nieuw Beijerland;Nieuwe gem. begraafplaats;Nieuwe gemeentelijke Begraafplaats;1925;ja;toewijzing op naam, plaats en afstand
+zh-0403;Nieuw-Beijerland;NH Kerkhof;NH Kerkhof;176;nee;toewijzing op naam, plaats en afstand
+zh-0408;Nieuw-Beijerland;Oude gem. begraafplaats;Oude Begraafplaats;4137;ja;toewijzing op naam, plaats en afstand
+zh-0063;Nieuw-Lekkerland;Gemeentelijke begraafplaats;Algemene Begraafplaats;4132;ja;toewijzing op naam, plaats en afstand
+zh-0064;Nieuw-Lekkerland;Oude gemeentelijke begraafplaats;Oude Algemene Begraafplaats;2235;ja;toewijzing op naam, plaats en afstand
+zh-0220;Nieuwe-Tonge;Gem. begraafplaats;Algemene Begraafplaats;2152;ja;toewijzing op naam, plaats en afstand
+zh-0422;Nieuwe-Tonge;NH kerkhof;NH kerkhof;234;nee;toewijzing op naam, plaats en afstand
+zh-0003;Nieuwerkerk aan den IJssel;NH Kerkhof;NH Kerkhof;321;nee;toewijzing op naam, plaats en afstand
+zh-0367;Nieuwerkerk aan den IJssel;Nieuwe gem. begraafplaats Essenhof;Nieuwe gemeentelijke Begraafplaats Essenhof;1686;ja;toewijzing op naam, plaats en afstand
+zh-0368;Nieuwerkerk aan den IJssel;Oude gem. begraafplaats;Oude Algemene Begraafplaats;1699;ja;toewijzing op naam, plaats en afstand
+zh-0369;Nieuwerkerk aan den IJssel;RK begraafplaats;RK Begraafplaats;320;ja;toewijzing op naam, plaats en afstand
+zh-0211;Nieuwkoop;Gem. kerkhof;Gemeentelijk kerkhof bij de NH kerk;1595;ja;toewijzing op naam, plaats en afstand
+zh-0210;Nieuwkoop;RK begraafplaats;Onze Lieve Vrouw Hemelvaartbegraafplaats;169;ja;toewijzing op naam, plaats en afstand
+zh-0116;Nieuwpoort;Gem. begraafplaats;Gemeentelijke Begraafplaats;1788;ja;toewijzing op naam, plaats en afstand
+zh-0147;Nieuwveen;H. Nicolaasbegraafplaats;H Nicolaasbegraafplaats;1599;ja;toewijzing op naam, plaats en afstand
+zh-0148;Nieuwveen;Oud NH Kerkhof (nu gem.);Oud NH Kerkhof;1608;ja;toewijzing op naam, plaats en afstand
+zh-0246;Noordeinde;RK begraafplaats;H Johannes' Geboortebegraafplaats;1607;ja;toewijzing op naam, plaats en afstand
+zh-0376;Noordeloos;NH Kerkhof;NH Kerkhof;4138;nee;toewijzing op naam, plaats en afstand
+zh-0061;Noorden;RK Kerkhof;H Martinusbegraafplaats;1601;ja;toewijzing op naam, plaats en afstand
+zh-0062;Noorden;NH Kerkhof;NH Kerkhof;1610;nee;toewijzing op naam, plaats en afstand
+zh-0279;Noordwijk;Begraafplaats Sancta Maria;Begraafplaats Sancta Maria centrum voor Psychiatrie;4193;ja;toewijzing op naam, plaats en afstand
+zh-0065;Noordwijk;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;1592;ja;toewijzing op naam, plaats en afstand
+zh-0450;Noordwijk;NH Kerkhof;NH Kerkhof;318;nee;toewijzing op naam, plaats en afstand
+zh-0164;Noordwijk;RK begraafplaats;RK Begraafplaats a/d Gooweg;3386;ja;toewijzing op naam, plaats en afstand
+zh-0068;Noordwijkerhout;H. Jozefkerkhof;H Jozefkerkhof;4192;ja;toewijzing op naam, plaats en afstand
+zh-0067;Noordwijkerhout;NH begraafplaats;NH Begraafplaats;4195;ja;toewijzing op naam, plaats en afstand
+zh-0415;Noordwijkerhout;NH kerkhof;NH Kerkhof;130;ja;toewijzing op naam, plaats en afstand
+zh-0165;Noordwijkerhout;St. Victorbegraafplaats;St Victorbegraafplaats;1373;ja;toewijzing op naam, plaats en afstand
+zh-0166;Noordwijkerhout;St. Bavobegraafplaats;St. Bavobegraafplaats (Psychiatrische inrichting);330;ja;toewijzing op naam, plaats en afstand
+zh-0256;Nootdorp;Gem. begraafplaats Sint Janshof;Algemene Begraafplaats Sint Janshof;2456;ja;toewijzing op naam, plaats en afstand
+zh-0257;Nootdorp;NH Kerkhof;NH Kerkhof;3553;nee;toewijzing op naam, plaats en afstand
+zh-0258;Nootdorp;RK begraafplaats;St Bartholomeusbegraafplaats;1693;ja;toewijzing op naam, plaats en afstand
+zh-0219;Numansdorp;Nieuwe gem. begraafplaats;Nieuwe Begraafplaats;1923;ja;toewijzing op naam, plaats en afstand
+zh-0218;Numansdorp;Oude alg. begraafplaats;Oude Algemene Begraafplaats;1932;ja;toewijzing op naam, plaats en afstand
+zh-0069;Oegstgeest;Grafmonument Wyttenbach;Grafmonument Wyttenbach;861;nee;toewijzing op naam, plaats en afstand
+zh-0070;Oegstgeest;H. Willibrordbegraafplaats;H Willibrordbegraafplaats;1355;ja;toewijzing op naam, plaats en afstand
+zh-0265;Oegstgeest;Kerkhof Groene Kerkje;Kerkhof bij het Groene Kerkje;1332;ja;toewijzing op naam, plaats en afstand
+zh-0269;Oegstgeest;Nieuwe begraafplaats;Nieuwe Begraafplaats;525;ja;toewijzing op naam, plaats en afstand
+zh-0130;Ooltgensplaat;Gem. begraafplaats;Gemeentelijke Begraafplaats;182;ja;toewijzing op naam, plaats en afstand
+zh-0129;Ooltgensplaat;Oud NH Kerkhof;Oude NH Kerkhof;188;ja;toewijzing op naam, plaats en afstand
+zh-0189;Oostvoorne;Gem. begraafplaats Westvoorne;Algemene Begraafplaats Westvoorne;1570;ja;toewijzing op naam, plaats en afstand
+zh-0448;Oostvoorne;NH Kerkhof;NH kerkhof;314;ja;toewijzing op naam, plaats en afstand
+zh-0302;Ottoland;Gem. kerkhof;Gemeentelijk kerkhof bij de Hervormde kerk;4162;ja;toewijzing op naam, plaats en afstand
+zh-0233;Oud Ade;H. Bavokerkhof;H Bavokerkhof;1369;ja;toewijzing op naam, plaats en afstand
+zh-0071;Oud Beijerland;Joodse begraafplaats;Joodse Begraafplaats;1397;ja;toewijzing op naam, plaats en afstand
+zh-0299;Oud-Alblas;Gem. begraafplaats;Gemeentelijke Begraafplaats;2240;ja;toewijzing op naam, plaats en afstand
+zh-0446;Oud-Alblas;NH Kerkhof;NH kerkhof;313;ja;toewijzing op naam, plaats en afstand
+zh-0401;Oud-Beijerland;Gem. begraafplaats;Gemeentelijke begraafplaats;3022;ja;toewijzing op naam, plaats en afstand
+zh-0439;Oud-Beijerland;NH kerkhof;NH Kerkhof;177;ja;toewijzing op naam, plaats en afstand
+zh-0402;Oud-Beijerland;RK Kerkhof;RK Kerkhof;1398;nee;toewijzing op naam, plaats en afstand
+zh-0314;Ouddorp;Gem. begraafplaats;Gemeentelijke Begraafplaats;1915;ja;toewijzing op naam, plaats en afstand
+zh-0443;Ouddorp;Gemeentelijke begraafplaats Kleistee;Gemeentelijke begraafplaats Kleistee;4377;nee;toewijzing op naam, plaats en afstand
+zh-0315;Ouddorp;NH kerkhof;NH Kerkhof;5;ja;toewijzing op naam, plaats en afstand
+zh-0127;Oude Tonge;Begraafplaats Slachtoffers Watersnoodramp 1953;Begraafplaats Slachtoffers Watersnoodramp 1953;66;nee;toewijzing op naam, plaats en afstand
+zh-0124;Oude Tonge;Gem. begraafplaats;Nieuwe Algemene Begraafplaats;67;ja;vastgezet door ons (excel_nr)
+zh-0126;Oude Tonge;Oude alg. begraafplaats;Oude Algemene Begraafplaats;73;ja;toewijzing op naam, plaats en afstand
+zh-0125;Oude Tonge;RK begraafplaats;RK Begraafplaats;74;ja;toewijzing op naam, plaats en afstand
+zh-0002;Oude Wetering;NH Kerkhof;NH Kerkhof Oude en Nieuwe Wetering;1582;ja;toewijzing op naam, plaats en afstand
+zh-0001;Oude Wetering;Vm. Geref. kerkhof;Vm. Gereformeerd kerkhof;1583;ja;toewijzing op naam, plaats en afstand
+zh-0424;Oude-Tonge;NH kerkhof;NH kerkhof;237;nee;toewijzing op naam, plaats en afstand
+zh-0354;Oudenhoorn;Gem. begraafplaats;Begraafplaats;1712;ja;toewijzing op naam, plaats en afstand
+zh-0353;Oudenhoorn;NH Kerkhof;NH Kerkhof;162;nee;toewijzing op naam, plaats en afstand
+zh-0169;Ouderkerk aan de IJssel;Gem. begraafplaats Lageweg;Gemeentelijke Begraafplaats Lageweg;546;ja;toewijzing op naam, plaats en afstand
+zh-0170;Ouderkerk aan den IJssel;Nieuwe gem. begraafplaats;Gemeentelijke Begraafplaats;1702;ja;toewijzing op naam, plaats en afstand
+zh-0171;Ouderkerk aan den IJssel;Oude alg. begraafplaats;Oude Algemene Begraafplaats;1690;ja;toewijzing op naam, plaats en afstand
+zh-0289;Papendrecht;Gem. begraafplaats;Gemeentelijke Begraafplaats;2239;ja;toewijzing op naam, plaats en afstand
+zh-0322;Pernis;Gem. begraafplaats;Gemeentelijke Begraafplaats Pernis;3460;ja;toewijzing op naam, plaats en afstand
+zh-0321;Pernis;Oud gem. kerkhof;Kerkhof Oud Pernis;1417;ja;toewijzing op naam, plaats en afstand
+zh-0411;Piershil;Gem. kerkhof;Kerkhof;1931;ja;toewijzing op naam, plaats en afstand
+zh-0410;Piershil;Nieuwe gem. begraafplaats;Nieuwe gemeentelijke begraafplaats;1930;ja;toewijzing op naam, plaats en afstand
+zh-0262;Pijnacker;Johannes de Doperbegraafplaats;H Johannes de Doperbegraafplaats;1540;ja;toewijzing op naam, plaats en afstand
+zh-0261;Pijnacker;NH kerkhof Koningshof;NH Kerkhof Koningshof;1335;ja;toewijzing op naam, plaats en afstand
+zh-0250;Poeldijk;RK begraafplaats;St Bartholomeusbegraafplaats;1664;ja;toewijzing op naam, plaats en afstand
+zh-0363;Poortugaal;Gem. kerkhof;Gemeentelijk kerkhof Groene Kruisweg;4155;ja;toewijzing op naam, plaats en afstand
+zh-0388;Puttershoek;Begraafplaats De Essenhof;De Essenhof;1940;ja;toewijzing op naam, plaats en afstand
+zh-0426;Puttershoek;NH kerkhof;NH kerkhof;245;nee;toewijzing op naam, plaats en afstand
+zh-0390;Puttershoek;Nieuwe gemeentelijke begraafplaats;Nieuwe gemeentelijke begraafplaats;1943;nee;toewijzing op naam, plaats en afstand
+zh-0389;Puttershoek;Oude alg. begraafplaats;Oude gemeentelijke begraafplaats;1948;ja;toewijzing op naam, plaats en afstand
+zh-0310;Reeuwijk;Gem. begraafplaats Tempel;Begraafplaats Tempel;1628;ja;toewijzing op naam, plaats en afstand
+zh-0309;Reeuwijk;NH Kerkhof Sluipwijk;NH Kerkhof Sluipwijk;805;nee;toewijzing op naam, plaats en afstand
+zh-0312;Reeuwijk-Dorp;RK begraafplaats;HH Petrus en Paulusbegraafplaats;1631;ja;toewijzing op naam, plaats en afstand
+zh-0311;Reeuwijk-Dorp;NH kerkhof;NH Kerkhof;2863;ja;toewijzing op naam, plaats en afstand
+zh-0132;Rhoon;Gem. begraafplaats;Algemene Begraafplaats achter NH kerk;4187;ja;toewijzing op naam, plaats en afstand
+zh-0131;Rhoon;RK Kerkhof;St Willibrordkerkhof;1916;ja;toewijzing op naam, plaats en afstand
+zh-0286;Ridderkerk;Begraafplaats Vredehof;Begraafplaats Vredehof;4165;nee;toewijzing op naam, plaats en afstand
+zh-0285;Ridderkerk;Grafkelder Groeninx van Zoelen;Grafkelder Groeninx van Zoelen;2237;nee;toewijzing op naam, plaats en afstand
+zh-0435;Ridderkerk;NH kerkhof;NH Kerkhof;220;ja;toewijzing op naam, plaats en afstand
+zh-0178;Ridderkerk;Oude Algemene begraafplaats Rusthof;Oude Algemene Begraafplaats Rusthof;4154;ja;toewijzing op naam, plaats en afstand
+zh-0032;Rijnsaterwoude;Gemeentelijk kerkhof;Gemeentelijk kerkhof bij de NH kerk;1615;ja;toewijzing op naam, plaats en afstand
+zh-0043;Rijnsburg;Gereformeerde en algemene begraafplaats;Gereformeerde en algemene Begraafplaats;3400;ja;toewijzing op naam, plaats en afstand
+zh-0042;Rijnsburg;Mausoleum Floris V;Mausoleum Floris V;1620;nee;toewijzing op naam, plaats en afstand
+zh-0041;Rijnsburg;NH Kerkhof;NH Kerkhof;1365;nee;toewijzing op naam, plaats en afstand
+zh-0204;Rijpwetering;Onze Lieve Vrouwe Geboortekerkhof;Onze Lieve Vrouw Geboortekerkhof;1580;ja;toewijzing op naam, plaats en afstand
+zh-0077;Rijswijk;Begraafplaats Oud-Rijswijk;Begraafplaats Oud-Rijswijk (oude gemeentelijke);3023;ja;toewijzing op naam, plaats en afstand
+zh-0238;Rijswijk;Gem. kerkhof;Gemeentelijk kerkhof bij de NH Kerk;338;ja;toewijzing op naam, plaats en afstand
+zh-0076;Rijswijk;Joods deel op Oud Rijswijk;Joodse Begraafplaats op Algemene Begraafplaats;874;ja;toewijzing op naam, plaats en afstand
+zh-0078;Rijswijk;Liberaal Joodse begraafplaats;Liberaal Joodse Begraafplaats Beth Hachaim;243;ja;toewijzing op naam, plaats en afstand
+zh-0237;Rijswijk;Bonifatiusbegraafplaats;St Bonifatiusbegraafplaats;4160;ja;toewijzing op naam, plaats en afstand
+zh-0079;Rijswijk;Gem. begraafplaats Eikelenburg;Yardenhuis van Rijswijk;3245;ja;toewijzing op naam, plaats en afstand
+zh-0182;Rockanje;Begraafplaats Maria Rust;Begraafplaats Maria Rust;1567;nee;toewijzing op naam, plaats en afstand
+zh-0183;Rockanje;Nieuwe begraafplaats;Nieuwe Begraafplaats;232;ja;toewijzing op naam, plaats en afstand
+zh-0158;Roelofarendsveen;Kerkhof Onze Lieve Vrouw Presentatie;Kerkhof Onze Lieve Vrouw Presentatie;1572;nee;toewijzing op naam, plaats en afstand
+zh-0159;Roelofarendsveen;Sint Petrus' Bandenbegraafplaats;St Petrus' Bandenbegraafplaats;1576;ja;toewijzing op naam, plaats en afstand
+zh-0281;Rotterdam;Gem. begraafplaats Hofwijk;Begraafplaats Hofwijk;1525;ja;toewijzing op naam, plaats en afstand
+zh-0177;Rotterdam;Begraafplaats Oud-Kralingen;Begraafplaats Oud Kralingen;1329;ja;toewijzing op naam, plaats en afstand
+zh-0084;Rotterdam;Joodse begraafplaats Het Toepad;Begraafplaats Toepad;4200;ja;toewijzing op naam, plaats en afstand
+zh-0082;Rotterdam;Gem. begraafplaats Crooswijk;Gemeentelijke begraafplaats Crooswijk;1327;ja;toewijzing op naam, plaats en afstand
+zh-0283;Rotterdam;Joodse begraafplaats Delfshaven;Joodse Begraafplaats Delfshaven;3618;ja;toewijzing op naam, plaats en afstand
+zh-0345;Rotterdam;Joodse begraafplaats Oostzeedijk;Joodse Begraafplaats Oostzeedijk (gemengd);1478;ja;toewijzing op naam, plaats en afstand
+zh-0179;Rotterdam;NH Begraafplaats Ijsselmonde;NH Begraafplaats Ijsselmonde;3454;nee;toewijzing op naam, plaats en afstand
+zh-0282;Rotterdam;NH begraafplaats Overschie;NH Begraafplaats Overschie;1341;ja;toewijzing op naam, plaats en afstand
+zh-0259;Rotterdam;NH Kerkhof Hilligersberg;NH Kerkhof Hillegersberg;1326;ja;toewijzing op naam, plaats en afstand
+zh-0260;Rotterdam;Begraafplaats Schiebroek;Oude Begraafplaats Schiebroek;2886;ja;toewijzing op naam, plaats en afstand
+zh-0344;Rotterdam;Portugees-Joodse Begraafplaats;Portugees-Joodse Begraafplaats;3439;nee;toewijzing op naam, plaats en afstand
+zh-0284;Rotterdam;NH begraafplaats Charlois;Protestantse Begraafplaats Charlois;1475;ja;toewijzing op naam, plaats en afstand
+zh-0083;Rotterdam;RK Kerkhof Kralingen;RK Begraafplaats Kralingen;4196;ja;toewijzing op naam, plaats en afstand
+zh-0202;Rotterdam;RK begraafplaats Overschie;RK Begraafplaats Oud Overschie;1526;ja;toewijzing op naam, plaats en afstand
+zh-0081;Rotterdam;RK St. Laurentius;RK Begraafplaats St. Laurentius;1325;ja;toewijzing op naam, plaats en afstand
+zh-0320;Rotterdam;Zuiderbegraafplaats;Zuiderbegraafplaats;1472;nee;toewijzing op naam, plaats en afstand
+zh-0188;Rozenburg;Gem. begraafplaats;Begraafplaats;1724;ja;toewijzing op naam, plaats en afstand
+zh-0263;Sassenheim;Hervormd kerkhof;Hervormd kerkhof;1340;nee;toewijzing op naam, plaats en afstand
+zh-0093;Sassenheim;St. Pancratiuskerkhof;St Pancratiuskerkhof;1337;ja;toewijzing op naam, plaats en afstand
+zh-0198;Schelluinen;Gem. begraafplaats Nolweg;Begraafplaats Nolweg;1842;ja;toewijzing op naam, plaats en afstand
+zh-0023;Schelluinen;NH Kerkhof;Oud kerkhof;1806;ja;toewijzing op naam, plaats en afstand
+zh-0416;Scheveningen;NH kerkhof;Oude kerkhof Scheveningen;170;ja;vastgezet door ons (excel_nr)
+zh-0086;Schiedam;Gem. begraafplaats Beukenhof;Begraafplaats De Beukenhof;1399;ja;toewijzing op naam, plaats en afstand
+zh-0444;Schiedam;Nieuwe Joodse begraafplaats;Nieuwe Joodse begraafplaats;64;nee;toewijzing op naam, plaats en afstand
+zh-0085;Schiedam;RK begraafplaats Schiedam;RK Begraafplaats;4232;ja;toewijzing op naam, plaats en afstand
+zh-0271;Schipluiden;Gem. begraafplaats;Gemeentelijke Begraafplaats;1703;ja;toewijzing op naam, plaats en afstand
+zh-0430;Schipluiden;NH kerkhof;Hervormd Kerkhof;277;ja;toewijzing op naam, plaats en afstand
+zh-0270;Schipluiden;RK begraafplaats;RK Begraafplaats;1705;ja;toewijzing op naam, plaats en afstand
+zh-0089;Schoonhoven;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;4115;ja;toewijzing op naam, plaats en afstand
+zh-0090;Schoonhoven;RK begraafplaats;H Bartholomeusbegraafplaats;4133;ja;toewijzing op naam, plaats en afstand
+zh-0088;Schoonhoven;Joodse begraafplaats;Joodse Begraafplaats;4116;ja;toewijzing op naam, plaats en afstand
+zh-0091;Schoonhoven;NH Kerkhof Willige Langerak;NH Kerkhof;1689;ja;toewijzing op naam, plaats en afstand
+zh-0087;Schoonhoven;Oud NH kerkhof;Oud NH Kerkhof;82;ja;toewijzing op naam, plaats en afstand
+zh-0357;Simonshaven;NH Kerkhof;NH Kerkhof;1729;nee;toewijzing op naam, plaats en afstand
+zh-0340;Sliedrecht;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;2248;ja;toewijzing op naam, plaats en afstand
+zh-0225;Sommelsdijk;Begraafplaats Molenweg;Begraafplaats Molenweg;1921;nee;toewijzing op naam, plaats en afstand
+zh-0060;Sommelsdijk;NH Kerkhof;NH Kerkhof;1937;nee;toewijzing op naam, plaats en afstand
+zh-0359;Spijkenisse;Gem. begraafplaats Vredehof;Algemene Begraafplaats Vredehof;1476;ja;toewijzing op naam, plaats en afstand
+zh-0360;Spijkenisse;Gem. begraafplaats De Ommering;Begraafplaats De Ommering;1416;ja;toewijzing op naam, plaats en afstand
+zh-0421;Spijkenisse;NH kerkhof;NH Kerkhof;165;ja;toewijzing op naam, plaats en afstand
+zh-0231;Stad aan 't Haringvliet;Gem. Begraafplaats;Algemene Begraafplaats;2153;ja;toewijzing op naam, plaats en afstand
+zh-0434;Stad aan 't Haringvliet;NH kerkhof;NH kerkhof;280;nee;toewijzing op naam, plaats en afstand
+zh-0316;Stellendam;Gem. begraafplaats;Algemene Begraafplaats;1919;ja;toewijzing op naam, plaats en afstand
+zh-0413;Stellendam;Nieuwe begraafplaats;Nieuwe Begraafplaats Statendam;4246;ja;toewijzing op naam, plaats en afstand
+zh-0207;Stolwijk;Gemeentelijke begraafplaats;Algemene Begraafplaats;1757;ja;toewijzing op naam, plaats en afstand
+zh-0142;Stompwijk;St Laurentiuskerkhof;St Laurentiuskerkhof;3389;nee;toewijzing op naam, plaats en afstand
+zh-0052;Streefkerk;Gem. begraafplaats;Gemeentelijke Begraafplaats;2249;ja;toewijzing op naam, plaats en afstand
+zh-0053;Streefkerk;NH Kerkhof;NH Kerkhof;4161;nee;toewijzing op naam, plaats en afstand
+zh-0336;Strijen;Alg. begraafplaats;Gemeentelijke Begraafplaats;1949;ja;toewijzing op naam, plaats en afstand
+zh-0092;Strijen;Joodse begraafplaats;Joodse Begraafplaats;1945;ja;toewijzing op naam, plaats en afstand
+zh-0441;Strijen;NH Kerkhof Cillaarshoek;NH kerkhof Cillaarshoek;302;ja;toewijzing op naam, plaats en afstand
+zh-0335;Strijensas;Alg. begraafplaats;Gemeentelijke Begraafplaats;2241;ja;toewijzing op naam, plaats en afstand
+zh-0149;Ter Aar;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;1578;ja;toewijzing op naam, plaats en afstand
+zh-0150;Ter Aar;Oude algemene kerkhof;Oude algemene kerkhof;1577;nee;toewijzing op naam, plaats en afstand
+zh-0104;Ter Heijde;NH Kerkhof;NH Kerkhof;1659;nee;toewijzing op naam, plaats en afstand
+zh-0044;Valkenburg;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats;2999;ja;toewijzing op naam, plaats en afstand
+zh-0045;Valkenburg;Militair Ereveld;Militair Erehof achter de NH kerk;99;ja;toewijzing op naam, plaats en afstand
+zh-0349;Vierpolders;NH Kerkhof;NH Kerkhof;1734;nee;toewijzing op naam, plaats en afstand
+zh-0096;Vlaardingen;Gem. begraafplaats Emmaus;Gemeentelijke Begraafplaats Emaus;3565;ja;toewijzing op naam, plaats en afstand
+zh-0346;Vlaardingen;Gem. begraafplaats Holy;Gemeentelijke Begraafplaats Holy;1521;ja;toewijzing op naam, plaats en afstand
+zh-0097;Vlaardingen;Joodse begraafplaats;Joodse Begraafplaats;1405;ja;toewijzing op naam, plaats en afstand
+zh-0095;Vlaardingen;Rk St. Barbara;St. Barbarabegraafplaats;1402;ja;toewijzing op naam, plaats en afstand
+zh-0049;Voorburg;NH Kerkhof;Kerkhof Oude Kerk;346;ja;vastgezet door ons (excel_nr)
+zh-0297;Voorburg;Oosterbegraafplaats;Oosterbegraafplaats;1420;nee;toewijzing op naam, plaats en afstand
+zh-0050;Voorburg;Oude gem. begraafplaats;Oude Algemene Begraafplaats;3000;ja;vastgezet door ons (excel_nr)
+zh-0051;Voorburg;St. Martinuskerkhof;St Martinuskerkhof;3010;ja;toewijzing op naam, plaats en afstand
+zh-0162;Voorhout;Particuliere alg. begraafplaats;Algemene particuliere Begraafplaats;1483;ja;toewijzing op naam, plaats en afstand
+zh-0160;Voorhout;NH Kerkhof;Hervormd kerkhof;250;ja;toewijzing op naam, plaats en afstand
+zh-0161;Voorhout;RK Kerkhof;Kerkhof St Bartholomeus;1349;ja;toewijzing op naam, plaats en afstand
+zh-0163;Voorhout;Begraafplaats Broederhuis Nieuw Schoonoord;Kloosterbegraafplaats Broederhuis Nieuw Schoonoord;1342;ja;toewijzing op naam, plaats en afstand
+zh-0298;Voorschoten;Gemeentelijke begraafplaats Rosenburgh;Gemeentelijke Begraafplaats Rosenburgh;1688;ja;toewijzing op naam, plaats en afstand
+zh-0445;Voorschoten;Grafmonument juffrouw Begeer;Graf juffrouw Begeer op landgoed Berbice;4353;ja;toewijzing op naam, plaats en afstand
+zh-0268;Voorschoten;Kloosterbegraafplaats Bijdorp;Kloosterbegraafplaats Dominicanessen Huize Bijdorp;1378;ja;toewijzing op naam, plaats en afstand
+zh-0267;Voorschoten;NH Kerkhof;NH Kerkhof;3406;nee;toewijzing op naam, plaats en afstand
+zh-0266;Voorschoten;Laurentiuskerkhof;St Laurentiuskerkhof;3393;ja;toewijzing op naam, plaats en afstand
+zh-0323;Waarder;Gem. begraafplaats;Gemeentelijke Begraafplaats;1589;ja;toewijzing op naam, plaats en afstand
+zh-0305;Waddinxveen;Gem. begraafplaats Thijmhof;Nieuwe algemene Begraafplaats Thijmhof;1619;ja;toewijzing op naam, plaats en afstand
+zh-0306;Waddinxveen;Oude alg. begraafplaats;Oude algemene Begraafplaats;1630;ja;toewijzing op naam, plaats en afstand
+zh-0307;Waddinxveen;RK begraafplaats;RK Begraafplaats St. Victor;1695;ja;toewijzing op naam, plaats en afstand
+zh-0264;Warmond;H. Matthiasbegraafplaats;H. Matthiasbegraafplaats;1339;nee;toewijzing op naam, plaats en afstand
+zh-0094;Warmond;NH Kerkhof Oude Toren;Ned Herv kerkhof Oude Toren;1344;ja;toewijzing op naam, plaats en afstand
+zh-0431;Wassenaar;Asurn Hazelhoff Roelfsema bij monument gevallenen Wassenaarseslag;Asurn Hazelhoff Roelfsema bij monument gevallenen Wassenaarseslag;4337;nee;toewijzing op naam, plaats en afstand
+zh-0391;Wassenaar;Familiebegraafplaats Van Ommeren;Familiebegraafplaats Van Ommeren;3466;nee;toewijzing op naam, plaats en afstand
+zh-0099;Wassenaar;Gem. begraafplaats Persijnhof;Gemeentelijke Begraafplaats Persijnhof met RK deel;3415;ja;toewijzing op naam, plaats en afstand
+zh-0100;Wassenaar;Joodse begraafplaats;Joodse Begraafplaats;1343;ja;toewijzing op naam, plaats en afstand
+zh-0103;Wassenaar;NH Kerkhof;NH Kerkhof Wassenaar;4013;ja;toewijzing op naam, plaats en afstand
+zh-0102;Wassenaar;RK Kerkhof St. Willibrordus;RK Kerkhof St. Willibrordus;1401;nee;toewijzing op naam, plaats en afstand
+zh-0101;Wassenaar;RK kerkhof De Goede Herder;RK kerkhof De Goede Herder;1407;nee;toewijzing op naam, plaats en afstand
+zh-0248;Wateringen;Gem. begraafplaats;Gemeentelijke Begraafplaats;1658;ja;toewijzing op naam, plaats en afstand
+zh-0247;Wateringen;St Jan de Doperbegraafplaats;St Jan de Doperbegraafplaats;1661;nee;toewijzing op naam, plaats en afstand
+zh-0292;Westmaas;Gem. begraafplaats;Gemeentelijke Begraafplaats;1946;ja;toewijzing op naam, plaats en afstand
+zh-0437;Westmaas;NH kerkhof;NH Kerkhof;281;ja;toewijzing op naam, plaats en afstand
+zh-0152;Wijngaarden;Nieuwe algemene begraafplaats;Nieuwe algemene Begraafplaats;2261;ja;toewijzing op naam, plaats en afstand
+zh-0153;Wijngaarden;Oude algemene kerkhof;Oude algemene Kerkhof;2260;ja;toewijzing op naam, plaats en afstand
+zh-0239;Woubrugge;Gem. begraafplaats;Gemeentelijke Begraafplaats Gedenkt te Sterven;1574;ja;toewijzing op naam, plaats en afstand
+zh-0440;Woubrugge;NH kerkhof;Oude Kerkhof;128;ja;toewijzing op naam, plaats en afstand
+zh-0245;Zevenhoven;Gem. kerkhof;Gemeentelijk kerkhof;1609;ja;toewijzing op naam, plaats en afstand
+zh-0294;Zevenhuizen;Gem. begraafplaats;Gemeentelijke Begraafplaats;3384;ja;toewijzing op naam, plaats en afstand
+zh-0374;Zevenhuizen;NH kerkhof;NH Kerkhof;70;ja;toewijzing op naam, plaats en afstand
+zh-0146;Zoetermeer;Gem. begraafplaats Binnenweg;Gemeentelijke Begraafplaats Binnenweg;3396;ja;toewijzing op naam, plaats en afstand
+zh-0143;Zoetermeer;Gemeentelijke begraafplaats;Gemeentelijke Begraafplaats Hoflaan;3380;ja;toewijzing op naam, plaats en afstand
+zh-0144;Zoetermeer;Nicolaaskerkhof;H Nicolaaskerkhof;3394;ja;toewijzing op naam, plaats en afstand
+zh-0145;Zoetermeer;Oude alg. kerkhof;Oude algemene kerkhof;1584;ja;toewijzing op naam, plaats en afstand
+zh-0120;Zoeterwoude-Dorp;NH Kerkhof;NH Kerkhof;1375;nee;toewijzing op naam, plaats en afstand
+zh-0119;Zoeterwoude-Rijndijk;Part. begraafplaats Meerburg;Begraafplaats Meerburg;1393;ja;toewijzing op naam, plaats en afstand
+zh-0405;Zuid-Beijerland;Gem. begraafplaats;Gemeentelijke Begraafplaats;1926;ja;toewijzing op naam, plaats en afstand
+zh-0404;Zuid-Beijerland;Oude gem. begraafplaats;Oude Algemene Begraafplaats;1933;ja;toewijzing op naam, plaats en afstand
+zh-0141;Zuidbuurt;Begraafplaats St. Jans Onthoofding;Begraafplaats St. Jans Onthoofding;3392;nee;toewijzing op naam, plaats en afstand
+zh-0356;Zuidland;Oude gem. begraafplaats;Algemene Begraafplaats;1728;ja;toewijzing op naam, plaats en afstand
+zh-0009;Zuidland;Joodse begraafplaats;Joodse Begraafplaats;1713;ja;toewijzing op naam, plaats en afstand
+zh-0420;Zuidland;NH kerkhof;NH Kerkhof;164;ja;toewijzing op naam, plaats en afstand
+zh-0355;Zuidland;Gem. begraafplaats;Nieuwe Algemene Begraafplaats;1732;ja;toewijzing op naam, plaats en afstand
+zh-0214;Zwammerdam;Begraafplaats Buitendorp;Begraafplaats Buitendorp;704;nee;toewijzing op naam, plaats en afstand
+zh-0213;Zwammerdam;NH Kerkhof;NH Kerkhof;66;nee;toewijzing op naam, plaats en afstand
+zh-0350;Zwartewaal;Gem. begraafplaats;Begraafplaats;1730;ja;toewijzing op naam, plaats en afstand
+zh-0419;Zwartewaal;NH kerkhof;NH Kerkhof;203;ja;toewijzing op naam, plaats en afstand
+zh-0273;Zwijndrecht;Algemene begraafplaats Groote Lindt;Algemene Begraafplaats Groote Lindt;4127;ja;toewijzing op naam, plaats en afstand
+zh-0274;Zwijndrecht;Gem. begraafplaats Jeroen Boschlaan;Gemeentelijke Begraafplaats Zwijndrecht;2244;ja;toewijzing op naam, plaats en afstand
+zh-0277;Zwijndrecht;Kerkhof Kijfhoek;Kerkhof Kijfhoek;2233;nee;toewijzing op naam, plaats en afstand
+zh-0272;Zwijndrecht;Kerkhof oude kerk;Kerkhof Oude Kerk;2234;ja;toewijzing op naam, plaats en afstand
+zh-0275;Zwijndrecht;Pietermankerkhof;Kerkhof Pietermankerk;2232;ja;toewijzing op naam, plaats en afstand
+zh-0276;Zwijndrecht;Gem. begraafplaats Munnekesteeg;Nieuwe Gemeentelijke Begraafplaats;2238;ja;toewijzing op naam, plaats en afstand

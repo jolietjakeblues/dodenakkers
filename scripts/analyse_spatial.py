@@ -38,6 +38,7 @@ from shapely.ops import transform
 from shapely.strtree import STRtree
 
 from excel_koppeling import koppel_terreinen, load_excel_rijen
+from plaatsnamen import officiele_plaats
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "data" / "generated"
@@ -458,6 +459,21 @@ def main() -> None:
         # dus onbekend, geen gok). `gemeentelijk_monument` staat plat zodat de
         # viewer erop kan filteren; de rest zit in `excel`.
         props["gemeentelijk_monument"] = excel_rij["gemeentelijk_monument"] if excel_rij else None
+        # Namen gelijkgetrokken met de Excel (2026-12-14, punt 23 van de
+        # wijzigingenlijst van de domeinexpert: de namen in de Excel zijn de
+        # juiste). De naam uit de KML/bron-CSV blijft bewaard als `naam_kaart`
+        # (herkomst, en de viewer zoekt er ook op). De bron-CSV zelf houdt de
+        # oude naam: die is de sleutel tussen terrein- en ingangrij. Zonder
+        # Excel-rij blijft de kaartnaam staan.
+        # Plaatsnaam in officiele spelling (BAG-woonplaatsen, zie
+        # scripts/plaatsnamen.py); de schrijfwijze uit de bron blijft bewaard
+        # als `plaats_kaart`. De Excel-koppeling hierboven werkt nog met de
+        # bronnaam (feature["properties"]), dus die verandert hier niet door.
+        props["plaats_kaart"] = props["plaats"]
+        props["plaats"], props["plaats_spelling"] = officiele_plaats(props["plaats"])
+        props["naam_kaart"] = props["naam"]
+        if excel_rij:
+            props["naam"] = excel_rij["naam"]
         props["excel"] = (
             {
                 "nr": excel_rij["nr"],

@@ -1,0 +1,929 @@
+{
+ "woonplaatsen": [
+  {
+   "woonplaats": "'s-Gravendeel",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2380"
+  },
+  {
+   "woonplaats": "'s-Gravenhage",
+   "gemeente": "'s-Gravenhage",
+   "identificatie": "1245"
+  },
+  {
+   "woonplaats": "'s-Gravenzande",
+   "gemeente": "Westland",
+   "identificatie": "2662"
+  },
+  {
+   "woonplaats": "Aarlanderveen",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "1079"
+  },
+  {
+   "woonplaats": "Abbenbroek",
+   "gemeente": "Nissewaard",
+   "identificatie": "1385"
+  },
+  {
+   "woonplaats": "Achthuizen",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2131"
+  },
+  {
+   "woonplaats": "Alblasserdam",
+   "gemeente": "Alblasserdam",
+   "identificatie": "2386"
+  },
+  {
+   "woonplaats": "Alphen aan den Rijn",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "1080"
+  },
+  {
+   "woonplaats": "Ammerstol",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2367"
+  },
+  {
+   "woonplaats": "Arkel",
+   "gemeente": "Molenlanden",
+   "identificatie": "1432"
+  },
+  {
+   "woonplaats": "Barendrecht",
+   "gemeente": "Barendrecht",
+   "identificatie": "1594"
+  },
+  {
+   "woonplaats": "Benthuizen",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "2853"
+  },
+  {
+   "woonplaats": "Bergambacht",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2365"
+  },
+  {
+   "woonplaats": "Bergschenhoek",
+   "gemeente": "Lansingerland",
+   "identificatie": "1688"
+  },
+  {
+   "woonplaats": "Berkel en Rodenrijs",
+   "gemeente": "Lansingerland",
+   "identificatie": "1687"
+  },
+  {
+   "woonplaats": "Berkenwoude",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2366"
+  },
+  {
+   "woonplaats": "Bleiswijk",
+   "gemeente": "Lansingerland",
+   "identificatie": "1689"
+  },
+  {
+   "woonplaats": "Bleskensgraaf ca",
+   "gemeente": "Molenlanden",
+   "identificatie": "1980"
+  },
+  {
+   "woonplaats": "Bodegraven",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "identificatie": "2665"
+  },
+  {
+   "woonplaats": "Boskoop",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "2998"
+  },
+  {
+   "woonplaats": "Botlek Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3080"
+  },
+  {
+   "woonplaats": "Brandwijk",
+   "gemeente": "Molenlanden",
+   "identificatie": "1981"
+  },
+  {
+   "woonplaats": "Brielle",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "2368"
+  },
+  {
+   "woonplaats": "Capelle aan den IJssel",
+   "gemeente": "Capelle aan den IJssel",
+   "identificatie": "1105"
+  },
+  {
+   "woonplaats": "Cortelande",
+   "gemeente": "Zuidplas",
+   "identificatie": "3578"
+  },
+  {
+   "woonplaats": "Dalem",
+   "gemeente": "Gorinchem",
+   "identificatie": "2300"
+  },
+  {
+   "woonplaats": "De Lier",
+   "gemeente": "Westland",
+   "identificatie": "2655"
+  },
+  {
+   "woonplaats": "De Zilk",
+   "gemeente": "Noordwijk",
+   "identificatie": "1928"
+  },
+  {
+   "woonplaats": "Delfgauw",
+   "gemeente": "Pijnacker-Nootdorp",
+   "identificatie": "1143"
+  },
+  {
+   "woonplaats": "Delft",
+   "gemeente": "Delft",
+   "identificatie": "2138"
+  },
+  {
+   "woonplaats": "Den Bommel",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2132"
+  },
+  {
+   "woonplaats": "Den Hoorn",
+   "gemeente": "Midden-Delfland",
+   "identificatie": "2807"
+  },
+  {
+   "woonplaats": "Dirksland",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2377"
+  },
+  {
+   "woonplaats": "Dordrecht",
+   "gemeente": "Dordrecht",
+   "identificatie": "2351"
+  },
+  {
+   "woonplaats": "Driebruggen",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "identificatie": "2477"
+  },
+  {
+   "woonplaats": "Europoort Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3081"
+  },
+  {
+   "woonplaats": "Geervliet",
+   "gemeente": "Nissewaard",
+   "identificatie": "1386"
+  },
+  {
+   "woonplaats": "Gelderswoude",
+   "gemeente": "Zoeterwoude",
+   "identificatie": "2645"
+  },
+  {
+   "woonplaats": "Giessenburg",
+   "gemeente": "Molenlanden",
+   "identificatie": "1433"
+  },
+  {
+   "woonplaats": "Goedereede",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2931"
+  },
+  {
+   "woonplaats": "Gorinchem",
+   "gemeente": "Gorinchem",
+   "identificatie": "2299"
+  },
+  {
+   "woonplaats": "Gouda",
+   "gemeente": "Gouda",
+   "identificatie": "1005"
+  },
+  {
+   "woonplaats": "Gouderak",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2374"
+  },
+  {
+   "woonplaats": "Goudriaan",
+   "gemeente": "Molenlanden",
+   "identificatie": "3627"
+  },
+  {
+   "woonplaats": "Goudswaard",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2886"
+  },
+  {
+   "woonplaats": "Groot-Ammers",
+   "gemeente": "Molenlanden",
+   "identificatie": "1806"
+  },
+  {
+   "woonplaats": "Haastrecht",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2387"
+  },
+  {
+   "woonplaats": "Hardinxveld-Giessendam",
+   "gemeente": "Hardinxveld-Giessendam",
+   "identificatie": "3031"
+  },
+  {
+   "woonplaats": "Hazerswoude-Dorp",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "2852"
+  },
+  {
+   "woonplaats": "Hazerswoude-Rijndijk",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "2851"
+  },
+  {
+   "woonplaats": "Heenvliet",
+   "gemeente": "Nissewaard",
+   "identificatie": "1387"
+  },
+  {
+   "woonplaats": "Heerjansdam",
+   "gemeente": "Zwijndrecht",
+   "identificatie": "2398"
+  },
+  {
+   "woonplaats": "Heinenoord",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2381"
+  },
+  {
+   "woonplaats": "Hekelingen",
+   "gemeente": "Nissewaard",
+   "identificatie": "3033"
+  },
+  {
+   "woonplaats": "Hellevoetsluis",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "2137"
+  },
+  {
+   "woonplaats": "Hendrik-Ido-Ambacht",
+   "gemeente": "Hendrik-Ido-Ambacht",
+   "identificatie": "2352"
+  },
+  {
+   "woonplaats": "Herkingen",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2378"
+  },
+  {
+   "woonplaats": "Hillegom",
+   "gemeente": "Hillegom",
+   "identificatie": "3535"
+  },
+  {
+   "woonplaats": "Hoek van Holland",
+   "gemeente": "Rotterdam",
+   "identificatie": "3082"
+  },
+  {
+   "woonplaats": "Honselersdijk",
+   "gemeente": "Westland",
+   "identificatie": "2656"
+  },
+  {
+   "woonplaats": "Hoogblokland",
+   "gemeente": "Molenlanden",
+   "identificatie": "1434"
+  },
+  {
+   "woonplaats": "Hoogmade",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3034"
+  },
+  {
+   "woonplaats": "Hoogvliet Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3083"
+  },
+  {
+   "woonplaats": "Hoornaar",
+   "gemeente": "Molenlanden",
+   "identificatie": "1435"
+  },
+  {
+   "woonplaats": "Kaag",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3035"
+  },
+  {
+   "woonplaats": "Katwijk",
+   "gemeente": "Katwijk",
+   "identificatie": "1707"
+  },
+  {
+   "woonplaats": "Kinderdijk",
+   "gemeente": "Molenlanden",
+   "identificatie": "2794"
+  },
+  {
+   "woonplaats": "Klaaswaal",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2371"
+  },
+  {
+   "woonplaats": "Koudekerk aan den Rijn",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "2850"
+  },
+  {
+   "woonplaats": "Krimpen aan de Lek",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2375"
+  },
+  {
+   "woonplaats": "Krimpen aan den IJssel",
+   "gemeente": "Krimpen aan den IJssel",
+   "identificatie": "1144"
+  },
+  {
+   "woonplaats": "Kwintsheul",
+   "gemeente": "Westland",
+   "identificatie": "2657"
+  },
+  {
+   "woonplaats": "Langerak",
+   "gemeente": "Molenlanden",
+   "identificatie": "1808"
+  },
+  {
+   "woonplaats": "Leiden",
+   "gemeente": "Leiden",
+   "identificatie": "2088"
+  },
+  {
+   "woonplaats": "Leiderdorp",
+   "gemeente": "Leiderdorp",
+   "identificatie": "2112"
+  },
+  {
+   "woonplaats": "Leidschendam",
+   "gemeente": "Leidschendam-Voorburg",
+   "identificatie": "1621"
+  },
+  {
+   "woonplaats": "Leimuiden",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3541"
+  },
+  {
+   "woonplaats": "Lekkerkerk",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2376"
+  },
+  {
+   "woonplaats": "Lisse",
+   "gemeente": "Lisse",
+   "identificatie": "1466"
+  },
+  {
+   "woonplaats": "Maasdam",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2382"
+  },
+  {
+   "woonplaats": "Maasdijk",
+   "gemeente": "Westland",
+   "identificatie": "2658"
+  },
+  {
+   "woonplaats": "Maasland",
+   "gemeente": "Midden-Delfland",
+   "identificatie": "2806"
+  },
+  {
+   "woonplaats": "Maassluis",
+   "gemeente": "Maassluis",
+   "identificatie": "1069"
+  },
+  {
+   "woonplaats": "Maasvlakte Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3084"
+  },
+  {
+   "woonplaats": "Melissant",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2379"
+  },
+  {
+   "woonplaats": "Middelharnis",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "3143"
+  },
+  {
+   "woonplaats": "Mijnsheerenland",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2383"
+  },
+  {
+   "woonplaats": "Moerkapelle",
+   "gemeente": "Zuidplas",
+   "identificatie": "1212"
+  },
+  {
+   "woonplaats": "Molenaarsgraaf",
+   "gemeente": "Molenlanden",
+   "identificatie": "1983"
+  },
+  {
+   "woonplaats": "Monster",
+   "gemeente": "Westland",
+   "identificatie": "2659"
+  },
+  {
+   "woonplaats": "Mookhoek",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2796"
+  },
+  {
+   "woonplaats": "Moordrecht",
+   "gemeente": "Zuidplas",
+   "identificatie": "1244"
+  },
+  {
+   "woonplaats": "Naaldwijk",
+   "gemeente": "Westland",
+   "identificatie": "2660"
+  },
+  {
+   "woonplaats": "Nieuw-Beijerland",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2887"
+  },
+  {
+   "woonplaats": "Nieuw-Lekkerland",
+   "gemeente": "Molenlanden",
+   "identificatie": "2795"
+  },
+  {
+   "woonplaats": "Nieuwe Wetering",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3037"
+  },
+  {
+   "woonplaats": "Nieuwe-Tonge",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "3144"
+  },
+  {
+   "woonplaats": "Nieuwerbrug aan den Rijn",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "identificatie": "2666"
+  },
+  {
+   "woonplaats": "Nieuwerkerk aan den IJssel",
+   "gemeente": "Zuidplas",
+   "identificatie": "1016"
+  },
+  {
+   "woonplaats": "Nieuwkoop",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2667"
+  },
+  {
+   "woonplaats": "Nieuwpoort",
+   "gemeente": "Molenlanden",
+   "identificatie": "1807"
+  },
+  {
+   "woonplaats": "Nieuwveen",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2670"
+  },
+  {
+   "woonplaats": "Noordeloos",
+   "gemeente": "Molenlanden",
+   "identificatie": "1436"
+  },
+  {
+   "woonplaats": "Noorden",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2668"
+  },
+  {
+   "woonplaats": "Noordwijk",
+   "gemeente": "Noordwijk",
+   "identificatie": "2061"
+  },
+  {
+   "woonplaats": "Noordwijkerhout",
+   "gemeente": "Noordwijk",
+   "identificatie": "1927"
+  },
+  {
+   "woonplaats": "Nootdorp",
+   "gemeente": "Pijnacker-Nootdorp",
+   "identificatie": "1142"
+  },
+  {
+   "woonplaats": "Numansdorp",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2372"
+  },
+  {
+   "woonplaats": "Oegstgeest",
+   "gemeente": "Oegstgeest",
+   "identificatie": "2744"
+  },
+  {
+   "woonplaats": "Ooltgensplaat",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2133"
+  },
+  {
+   "woonplaats": "Oostvoorne",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "1209"
+  },
+  {
+   "woonplaats": "Ottoland",
+   "gemeente": "Molenlanden",
+   "identificatie": "3628"
+  },
+  {
+   "woonplaats": "Oud Ade",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3540"
+  },
+  {
+   "woonplaats": "Oud-Alblas",
+   "gemeente": "Molenlanden",
+   "identificatie": "1985"
+  },
+  {
+   "woonplaats": "Oud-Beijerland",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2793"
+  },
+  {
+   "woonplaats": "Ouddorp",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2932"
+  },
+  {
+   "woonplaats": "Oude Wetering",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3039"
+  },
+  {
+   "woonplaats": "Oude-Tonge",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2134"
+  },
+  {
+   "woonplaats": "Oudenhoorn",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "1388"
+  },
+  {
+   "woonplaats": "Ouderkerk aan den IJssel",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2373"
+  },
+  {
+   "woonplaats": "Papendrecht",
+   "gemeente": "Papendrecht",
+   "identificatie": "1477"
+  },
+  {
+   "woonplaats": "Pernis Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3085"
+  },
+  {
+   "woonplaats": "Piershil",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2888"
+  },
+  {
+   "woonplaats": "Pijnacker",
+   "gemeente": "Pijnacker-Nootdorp",
+   "identificatie": "1141"
+  },
+  {
+   "woonplaats": "Poeldijk",
+   "gemeente": "Westland",
+   "identificatie": "2661"
+  },
+  {
+   "woonplaats": "Poortugaal",
+   "gemeente": "Albrandswaard",
+   "identificatie": "2363"
+  },
+  {
+   "woonplaats": "Puttershoek",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2384"
+  },
+  {
+   "woonplaats": "Reeuwijk",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "identificatie": "2476"
+  },
+  {
+   "woonplaats": "Rhoon",
+   "gemeente": "Albrandswaard",
+   "identificatie": "2362"
+  },
+  {
+   "woonplaats": "Ridderkerk",
+   "gemeente": "Ridderkerk",
+   "identificatie": "2562"
+  },
+  {
+   "woonplaats": "Rijnsaterwoude",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3040"
+  },
+  {
+   "woonplaats": "Rijnsburg",
+   "gemeente": "Katwijk",
+   "identificatie": "1708"
+  },
+  {
+   "woonplaats": "Rijpwetering",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3546"
+  },
+  {
+   "woonplaats": "Rijswijk",
+   "gemeente": "Rijswijk",
+   "identificatie": "2459"
+  },
+  {
+   "woonplaats": "Rockanje",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "1210"
+  },
+  {
+   "woonplaats": "Roelofarendsveen",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3042"
+  },
+  {
+   "woonplaats": "Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3086"
+  },
+  {
+   "woonplaats": "Rotterdam-Albrandswaard",
+   "gemeente": "Albrandswaard",
+   "identificatie": "2364"
+  },
+  {
+   "woonplaats": "Rozenburg",
+   "gemeente": "Rotterdam",
+   "identificatie": "2437"
+  },
+  {
+   "woonplaats": "Sassenheim",
+   "gemeente": "Teylingen",
+   "identificatie": "2003"
+  },
+  {
+   "woonplaats": "Schelluinen",
+   "gemeente": "Molenlanden",
+   "identificatie": "1437"
+  },
+  {
+   "woonplaats": "Schiedam",
+   "gemeente": "Schiedam",
+   "identificatie": "1935"
+  },
+  {
+   "woonplaats": "Schipluiden",
+   "gemeente": "Midden-Delfland",
+   "identificatie": "2805"
+  },
+  {
+   "woonplaats": "Schoonhoven",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2390"
+  },
+  {
+   "woonplaats": "Simonshaven",
+   "gemeente": "Nissewaard",
+   "identificatie": "1389"
+  },
+  {
+   "woonplaats": "Sliedrecht",
+   "gemeente": "Sliedrecht",
+   "identificatie": "2438"
+  },
+  {
+   "woonplaats": "Sommelsdijk",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "3145"
+  },
+  {
+   "woonplaats": "Spijkenisse",
+   "gemeente": "Nissewaard",
+   "identificatie": "3032"
+  },
+  {
+   "woonplaats": "Stad aan 't Haringvliet",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "3146"
+  },
+  {
+   "woonplaats": "Stellendam",
+   "gemeente": "Goeree-Overflakkee",
+   "identificatie": "2933"
+  },
+  {
+   "woonplaats": "Stolwijk",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2388"
+  },
+  {
+   "woonplaats": "Streefkerk",
+   "gemeente": "Molenlanden",
+   "identificatie": "1805"
+  },
+  {
+   "woonplaats": "Strijen",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2797"
+  },
+  {
+   "woonplaats": "Strijensas",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2798"
+  },
+  {
+   "woonplaats": "Ter Aar",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2673"
+  },
+  {
+   "woonplaats": "Ter Heijde",
+   "gemeente": "Westland",
+   "identificatie": "2663"
+  },
+  {
+   "woonplaats": "Tinte",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "1211"
+  },
+  {
+   "woonplaats": "Valkenburg",
+   "gemeente": "Katwijk",
+   "identificatie": "1709"
+  },
+  {
+   "woonplaats": "Vierpolders",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "2369"
+  },
+  {
+   "woonplaats": "Vlaardingen",
+   "gemeente": "Vlaardingen",
+   "identificatie": "1015"
+  },
+  {
+   "woonplaats": "Vlist",
+   "gemeente": "Krimpenerwaard",
+   "identificatie": "2389"
+  },
+  {
+   "woonplaats": "Vondelingenplaat Rotterdam",
+   "gemeente": "Rotterdam",
+   "identificatie": "3087"
+  },
+  {
+   "woonplaats": "Voorburg",
+   "gemeente": "Leidschendam-Voorburg",
+   "identificatie": "1622"
+  },
+  {
+   "woonplaats": "Voorhout",
+   "gemeente": "Teylingen",
+   "identificatie": "2004"
+  },
+  {
+   "woonplaats": "Voorschoten",
+   "gemeente": "Voorschoten",
+   "identificatie": "3231"
+  },
+  {
+   "woonplaats": "Vrouwenakker",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2672"
+  },
+  {
+   "woonplaats": "Waal",
+   "gemeente": "Molenlanden",
+   "identificatie": "1809"
+  },
+  {
+   "woonplaats": "Waarder",
+   "gemeente": "Bodegraven-Reeuwijk",
+   "identificatie": "2478"
+  },
+  {
+   "woonplaats": "Waddinxveen",
+   "gemeente": "Waddinxveen",
+   "identificatie": "3051"
+  },
+  {
+   "woonplaats": "Warmond",
+   "gemeente": "Teylingen",
+   "identificatie": "3542"
+  },
+  {
+   "woonplaats": "Wassenaar",
+   "gemeente": "Wassenaar",
+   "identificatie": "1821"
+  },
+  {
+   "woonplaats": "Wateringen",
+   "gemeente": "Westland",
+   "identificatie": "2664"
+  },
+  {
+   "woonplaats": "Westmaas",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2385"
+  },
+  {
+   "woonplaats": "Wijngaarden",
+   "gemeente": "Molenlanden",
+   "identificatie": "1986"
+  },
+  {
+   "woonplaats": "Woerdense Verlaat",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2669"
+  },
+  {
+   "woonplaats": "Woubrugge",
+   "gemeente": "Kaag en Braassem",
+   "identificatie": "3043"
+  },
+  {
+   "woonplaats": "Zevenhoven",
+   "gemeente": "Nieuwkoop",
+   "identificatie": "2671"
+  },
+  {
+   "woonplaats": "Zevenhuizen",
+   "gemeente": "Zuidplas",
+   "identificatie": "1213"
+  },
+  {
+   "woonplaats": "Zoetermeer",
+   "gemeente": "Zoetermeer",
+   "identificatie": "2293"
+  },
+  {
+   "woonplaats": "Zoeterwoude",
+   "gemeente": "Zoeterwoude",
+   "identificatie": "2644"
+  },
+  {
+   "woonplaats": "Zuid-Beijerland",
+   "gemeente": "Hoeksche Waard",
+   "identificatie": "2889"
+  },
+  {
+   "woonplaats": "Zuidland",
+   "gemeente": "Nissewaard",
+   "identificatie": "1390"
+  },
+  {
+   "woonplaats": "Zwammerdam",
+   "gemeente": "Alphen aan den Rijn",
+   "identificatie": "1081"
+  },
+  {
+   "woonplaats": "Zwartewaal",
+   "gemeente": "Voorne aan Zee",
+   "identificatie": "2370"
+  },
+  {
+   "woonplaats": "Zwijndrecht",
+   "gemeente": "Zwijndrecht",
+   "identificatie": "2399"
+  }
+ ]
+}

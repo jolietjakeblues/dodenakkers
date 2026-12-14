@@ -1,0 +1,120 @@
+Kaart Begraafplaatsen Zuid-Holland: verwerkte wijzigingen van 14 december 2026
+
+Hieronder staat wat er is verwerkt uit de kmz met wijzigingen en de nieuwe
+Excel. Het staat nog niet online; dat volgt na jullie akkoord. Onderaan staan
+de punten waar we graag een reactie op krijgen.
+
+
+1. Wijzigingen uit de kmz (punten 24 en 25 van de lijst)
+
+Het aantal begraafplaatsen op de kaart blijft 450: er is er een bijgekomen en
+een naar de verdwenen begraafplaatsen gegaan.
+
+- NH Kerkhof, Nieuwerkerk aan den IJssel (geruimd): nieuw, met terrein en ingang.
+- Laurentiuskerkhof, Voorschoten: terrein aangepast (1.908 naar 2.222 m2).
+- Sint Petrus' Bandenbegraafplaats, Roelofarendsveen: terrein aangepast
+  (2.584 naar 6.813 m2).
+- Begraafplaats Neder-Hardinxveld, Giessendam: terrein aangepast
+  (22.241 naar 23.059 m2).
+- Gemeentelijke begraafplaats, Leimuiden: ingang 38 meter verplaatst.
+- RK begraafplaats, Oude Wetering: van de kaart als terrein, nu bij de
+  verdwenen begraafplaatsen. Er was geen punt aangeleverd; het punt staat
+  midden op het oude terrein.
+
+
+2. Verdwenen begraafplaatsen: van 92 naar 99
+
+Nieuw uit de kmz:
+- NH Kerkhof, Bleiswijk
+- NH Kerkhof, Nieuwenhoorn
+- NH Kerkhof, Monster
+- Eerste RK Kerkhof, Poeldijk
+- Oude kerkhof, Boven-Hardinxveld
+- NH Kerkhof, Hardinxveld-Giessendam
+En daarbij RK begraafplaats, Oude Wetering (zie punt 1).
+
+Bij alle zeven zijn oude kaarten beschikbaar (17 tot 26 per punt).
+
+
+3. Jaartallen uit de nieuwe Excel
+
+Elke begraafplaats heeft nu een jaartal of een periode:
+- 334 met een jaartal;
+- 116 met alleen de periode Middeleeuwen;
+- 0 zonder (was 27).
+
+De 26 cellen die in de vorige Excel leeg waren zijn overgenomen. Vier
+jaartallen zijn gewijzigd ten opzichte van de vorige Excel:
+- Onze Lieve Vrouw Geboortebegraafplaats, Hoogmade: 1900 naar 1847
+- Begraafplaats Molenlande, Monster: circa 1830 naar 1927
+- RK begraafplaats (St Bartholomeus), Poeldijk: 1827 naar circa 1925
+- Gemeentelijke begraafplaats, Maasdijk: circa 1932 naar 1930
+
+Verder uit de Excel overgenomen: Joodse begraafplaats Schoonhoven is nu
+gemeentelijk monument.
+
+
+4. Status geruimd
+
+De Excel zet twee begraafplaatsen op Geruimd die op de kaart nog als niet
+geruimd stonden. De Excel is gevolgd:
+- NH Kerkhof, Koudekerk aan den Rijn (Nr 319)
+- RK Begraafplaats, Nieuwerkerk aan den IJssel (Nr 320)
+
+Kaart en Excel tellen nu allebei 52 geruimde begraafplaatsen.
+
+
+5. Namen gelijkgetrokken met de Excel (punt 23)
+
+De kaart toont nu bij elke begraafplaats de naam uit de Excel. Bij 353 van de
+450 is de naam daardoor gewijzigd; bij 97 was die al gelijk. Wie in het
+zoekveld de oude naam intikt, vindt de begraafplaats nog.
+
+In de bijlage (namen_kaart_excel.csv) staan per begraafplaats de oude en de
+nieuwe naam naast elkaar.
+
+
+6. Plaatsnamen in officiele spelling
+
+De plaatsnamen volgen de officiele schrijfwijze van de woonplaatsen
+(Basisregistratie Adressen en Gebouwen). Gewijzigd:
+- Oude Tonge naar Oude-Tonge (4 begraafplaatsen)
+- Hazerswoude Dorp naar Hazerswoude-Dorp (2)
+- Oud Beijerland naar Oud-Beijerland
+- Nieuw Beijerland naar Nieuw-Beijerland
+- Ouderkerk aan de IJssel naar Ouderkerk aan den IJssel
+- Berkel en Rodenrijd naar Berkel en Rodenrijs (tikfout)
+- Groot Ammers naar Groot-Ammers (bij de verdwenen begraafplaatsen)
+
+Niet gewijzigd:
+- Den Haag blijft Den Haag (officieel 's-Gravenhage).
+- Dorpen, buurtschappen en wijken die zelf geen officiele woonplaats zijn
+  blijven staan zoals ze stonden, bijvoorbeeld Katwijk aan Zee, Katwijk aan
+  den Rijn, Scheveningen, Stompwijk, Kethel, Boven-Hardinxveld en
+  Reeuwijk-Dorp.
+- Bleskensgraaf, Hoogvliet en Pernis houden hun gangbare naam (officieel
+  "Bleskensgraaf ca", "Hoogvliet Rotterdam" en "Pernis Rotterdam").
+
+
+Graag jullie reactie op het volgende
+
+a. Boven-Hardinxveld: de kmz noemt het verdwenen kerkhof "Oude kerkhof", de
+   wijzigingenlijst "NH Kerkhof". De kaart volgt nu de kmz. Welke naam is juist?
+
+b. Roelofarendsveen, Sint Petrus' Bandenbegraafplaats: het nieuwe terrein is
+   ruim tweeenhalf keer zo groot als het oude (2.584 naar 6.813 m2). Klopt dat?
+
+c. Nieuwerkerk aan den IJssel: de RK Begraafplaats (Nr 320) staat in de Excel
+   op Geruimd, direct naast het nieuwe, geruimde NH Kerkhof (Nr 321). Klopt het
+   dat ze allebei geruimd zijn?
+
+d. Namen: de naam op de kaart komt uit de Excel-rij die bij het terrein is
+   gezocht. Bij deze vijf lijken oude en nieuwe naam het minst op elkaar.
+   Horen ze bij elkaar?
+   - Rijswijk: "Gem. begraafplaats Eikelenburg" is nu "Yardenhuis van Rijswijk"
+   - Katwijk aan den Rijn: "NH Kerkhof" is nu "Gemeentelijk Kerkhof"
+   - Brandwijk: "Gem. kerkhof" is nu "NH Kerkhof"
+   - Heinenoord: "Gem. begraafplaats" is nu "Oude Begraafplaats"
+   - Barendrecht: "Begraafplaats Scheldestraat" is nu "Oude Begraafplaats"
+
+e. In de Excel komen de nummers 66 en 74 elk twee keer voor. Is dat de bedoeling?

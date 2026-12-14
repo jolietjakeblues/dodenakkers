@@ -29,11 +29,23 @@ geverifieerde locaties, geen kandidaat-indicatie zoals de kandidatenpagina.
 Ook wanneer zo'n punt vlak bij een bestaand restant ligt, staat het op
 zichzelf. Alle 92 punten tonen dus nu gelijk, zonder onderscheid.
 
+Aanvullingen (2026-12-14, wijzigingenlijst van de domeinexpert, punten 24 en 25):
+  - data/Wijzigingen 2026-12-14 Zuid-Holland.kmz: 6 nieuwe verdwenen kerkhoven
+    ("Verdwenen 0925/0929/0930/0931/0932/0933": Bleiswijk, Nieuwenhoorn,
+    Monster, Poeldijk, Boven-Hardinxveld, Hardinxveld-Giessendam). Alleen de
+    placemarks met een description tellen mee; de terreinen/ingangen in
+    dezelfde kmz horen bij de hoofddataset (scripts/fix_wijzigingen_2026_12_14.py).
+  - data/verdwenen-aanvullingen.csv: punten zonder kmz-bron, met reden en
+    herkomst per rij. Nu 1: RK begraafplaats, Oude Wetering (was een geruimd
+    terrein in de hoofddataset, inmiddels bebouwd).
+Samen 92 -> 99 in Zuid-Holland.
+
 Output:
   data/generated/verdwenen-begraafplaatsen.geojson
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import unicodedata
@@ -43,20 +55,24 @@ from xml.etree import ElementTree as ET
 
 from shapely.geometry import Point, shape
 
+from plaatsnamen import officiele_plaats
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "data" / "generated"
 PDOK_DIR = REPO_ROOT / "data" / "pdok"
 KMZ_PATH = REPO_ROOT / "data" / "Verdwenen.kmz"
+# Nagestuurde kmz's met extra verdwenen punten (zelfde opzet als Verdwenen.kmz).
+AANVULLENDE_KMZS = [REPO_ROOT / "data" / "Wijzigingen 2026-12-14 Zuid-Holland.kmz"]
+AANVULLINGEN_CSV = REPO_ROOT / "data" / "verdwenen-aanvullingen.csv"
 OUT_PATH = GENERATED_DIR / "verdwenen-begraafplaatsen.geojson"
 
 KML_NS = {"kml": "http://www.opengis.net/kml/2.2"}
 
 STATUS_PATTERN = re.compile(r"\((geruimd|verdwenen)\)", re.IGNORECASE)
 
-# De KMZ van de domeinexpert gebruikt af en toe een historische/alternatieve plaatsnaam die
-# niet overeenkomt met de schrijfwijze die de hoofddataset zelf aanhoudt
-# (die noemt de plaats zelf "Den Haag", nooit "'s-Gravenhage") -- puur een
-# schrijfwijze-normalisatie voor de weergave, geen matching-logica.
+# Alleen voor de sleutel (id): de id's zijn ooit gemaakt met "Den Haag" voor
+# "'s-Gravenhage" en moeten gelijk blijven (oude_kaarten.json, permalinks). De
+# getoonde plaatsnaam volgt daarna de officiele spelling, zie main().
 PLAATS_ALIASEN = {"'s-gravenhage": "Den Haag"}
 
 
@@ -83,6 +99,14 @@ def parse_kmz(path: Path) -> list[dict]:
     return items
 
 
+def load_aanvullingen(path: Path) -> list[dict]:
+    with path.open(encoding="utf-8", newline="") as f:
+        return [
+            {"omschrijving": r["omschrijving"].strip(), "lon": float(r["lon"]), "lat": float(r["lat"])}
+            for r in csv.DictReader(f)
+        ]
+
+
 def split_naam_plaats(omschrijving: str) -> tuple[str, str, str | None]:
     status_match = STATUS_PATTERN.search(omschrijving)
     status = status_match.group(1).lower() if status_match else None
@@ -96,7 +120,13 @@ def split_naam_plaats(omschrijving: str) -> tuple[str, str, str | None]:
 
 
 def main() -> None:
-    alle_items = parse_kmz(KMZ_PATH)
+    landelijk = parse_kmz(KMZ_PATH)
+    assert len(landelijk) == 907, f"Verdwenen.kmz: verwacht 907 punten, gevonden {len(landelijk)}"
+    aanvullend = [item for kmz in AANVULLENDE_KMZS for item in parse_kmz(kmz)]
+    assert len(aanvullend) == 6, f"aanvullende kmz's: verwacht 6 verdwenen punten, gevonden {len(aanvullend)}"
+    handmatig = load_aanvullingen(AANVULLINGEN_CSV)
+    assert len(handmatig) == 1, f"{AANVULLINGEN_CSV.name}: verwacht 1 rij, gevonden {len(handmatig)}"
+    alle_items = landelijk + aanvullend + handmatig
 
     provincie = json.load(open(PDOK_DIR / "provincie-zuid-holland.geojson", encoding="utf-8"))
     provincie_geom = shape(provincie["features"][0]["geometry"])
@@ -116,6 +146,10 @@ def main() -> None:
             "lat": round(item["lat"], 6),
         })
 
+    # Aanvullingen liggen per definitie in Zuid-Holland: valt er een buiten de
+    # provinciepolygoon, dan klopt een coordinaat niet.
+    assert len(punten) == 99, f"verdwenen in Zuid-Holland: verwacht 99 (92 + 6 + 1), gevonden {len(punten)}"
+
     punten.sort(key=lambda k: (k["plaats"], k["naam"]))
 
     # Leesbare, stabiele sleutel (voor oude_kaarten.json en permalinks): plaats + naam.
@@ -123,17 +157,26 @@ def main() -> None:
         punt["id"] = "vd-" + slug(f"{punt['plaats']} {punt['naam']}")
     assert len({p["id"] for p in punten}) == len(punten), "dubbele sleutel bij verdwenen begraafplaatsen"
 
+    # Plaatsnaam in officiele spelling (BAG-woonplaatsen, scripts/plaatsnamen.py),
+    # pas NA het maken van de sleutel: de id's (en daarmee oude_kaarten.json en
+    # permalinks) blijven op de oude schrijfwijze gebaseerd en dus gelijk.
+    for punt in punten:
+        punt["plaats_kaart"] = punt["plaats"]
+        punt["plaats"], _ = officiele_plaats(punt["plaats"])
+    punten.sort(key=lambda k: (k["plaats"], k["naam"]))
+
     out = {
         "type": "FeatureCollection",
         "waarschuwing": (
-            "Bron: de domeinexpert (data/Verdwenen.kmz), niet de automatische "
+            "Bron: de domeinexpert (data/Verdwenen.kmz en latere aanvullingen), niet de automatische "
             "kandidaat-signalen op kandidaten.html. Dit zijn geverifieerde "
             "locaties, geen kandidaat-indicatie -- ook een punt vlak bij een "
             "bestaand restant staat op zichzelf. Punten, geen "
             "terreinpolygoon: de begraafplaats bestaat niet meer, alleen de "
             "historische locatie is bekend."
         ),
-        "aantal_landelijk": len(alle_items),
+        "aantal_landelijk": len(landelijk),
+        "aantal_aanvullingen": len(aanvullend) + len(handmatig),
         "features": [
             {
                 "type": "Feature",
@@ -147,7 +190,7 @@ def main() -> None:
     OUT_PATH.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
 
     print(f"verdwenen begraafplaatsen geschreven -> {OUT_PATH}")
-    print(f"  {len(alle_items)} landelijk, {len(punten)} in Zuid-Holland")
+    print(f"  {len(landelijk)} landelijk + {len(aanvullend) + len(handmatig)} aanvullingen, {len(punten)} in Zuid-Holland")
 
 
 if __name__ == "__main__":
