@@ -19,25 +19,24 @@ koppeling").
 
 Van de 450 begraafplaatsen:
 
-- **310** hebben een exact jaartal;
-- **113** hebben alleen een periode ("Middeleeuwen"), geen jaartal;
-- **27** hebben geen van beide (de Excel heeft er geen jaartal of periode
-  voor ingevuld).
+- **334** hebben een exact jaartal;
+- **116** hebben alleen een periode ("Middeleeuwen"), geen jaartal;
+- **0** hebben geen van beide.
 
-Samen dus **423 van de 450 (94%)** met een jaartal of periode. Elke
-begraafplaats heeft een koppeling met de Excel; de 27 zijn echte lege
-waarden in de bron, geen matchingprobleem.
+Sinds de Excel van 2026-12-14 heeft elke rij een jaartal of periode, en elke
+begraafplaats heeft een koppeling met de Excel: **450 van de 450**. (Met de
+Excel van 2026-10-16 waren dat er 423: 27 rijen waren toen nog leeg.)
 
 ## Verdeling over de tijd
 
 | Periode | Aantal |
 |---|---|
-| Middeleeuws (periode bekend, geen jaartal) | 113 |
-| voor 1829 | 61 |
-| 1829-1849 | 39 |
-| 1850-1899 | 79 |
-| 1900-1949 | 62 |
-| 1950-1999 | 55 |
+| Middeleeuws (periode bekend, geen jaartal) | 116 |
+| voor 1829 | 63 |
+| 1829-1849 | 42 |
+| 1850-1899 | 92 |
+| 1900-1949 | 67 |
+| 1950-1999 | 56 |
 | 2000-heden | 14 |
 
 Dezelfde tabel staat als klikbare filter in het paneel en als balkjesgrafiek

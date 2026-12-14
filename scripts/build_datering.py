@@ -57,18 +57,11 @@ OUT_PATH = GENERATED_DIR / "datering.geojson"
 GEOCODE_URL = "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free"
 POINT_PATTERN = re.compile(r"POINT\(([-\d.]+) ([-\d.]+)\)")
 
-# Kolomindexen (0-based) in de bron-CSV -- "Plaats" komt twee keer voor
-# (bezoekadres en postadres van de eigenaar), dus positioneel gebruiken
-# i.p.v. op kolomnaam opzoeken.
-COL_NAAM = 1
-COL_BEZOEKADRES = 4
-COL_HUISNUMMER = 5
-COL_PC = 7
-COL_PLAATS = 8
-COL_GEMEENTE = 9
-COL_JAARTAL = 23
-COL_CIRCA = 24
-COL_PERIODE = 25
+# Kolommen worden op naam opgezocht: de indeling van de Excel verandert per
+# levering (zie scripts/extract_datering_csv.py). "Plaats" kwam in oudere
+# extracties twee keer voor (bezoekadres en eigenaar); de eerste is het
+# bezoekadres.
+KOLOMMEN = ("Naam", "Bezoekadres", "Huisnummer", "PC", "Plaats", "Gemeente", "Jaartal", "Circa", "Periode")
 
 
 def geocode(adres: str | None, huisnummer, postcode: str | None, plaats: str | None) -> tuple[float, float] | None:
@@ -92,6 +85,10 @@ def main() -> None:
     with CSV_PATH.open(encoding="utf-8-sig") as f:
         rows = list(csv.reader(f, delimiter="|"))
     data_rows = rows[1:]
+    kol = {n: rows[0].index(n) for n in KOLOMMEN}
+    COL_NAAM, COL_BEZOEKADRES, COL_HUISNUMMER = kol["Naam"], kol["Bezoekadres"], kol["Huisnummer"]
+    COL_PC, COL_PLAATS, COL_GEMEENTE = kol["PC"], kol["Plaats"], kol["Gemeente"]
+    COL_JAARTAL, COL_CIRCA, COL_PERIODE = kol["Jaartal"], kol["Circa"], kol["Periode"]
 
     punten = []
     geocode_mislukt = []

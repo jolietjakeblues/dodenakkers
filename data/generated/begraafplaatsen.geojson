@@ -150,30 +150,30 @@
       "type": "Feature",
       "properties": {
         "id": "zh-0003",
-        "naam": "RK begraafplaats",
-        "plaats_origineel": "Oude Wetering (geruimd)",
-        "plaats": "Oude Wetering",
+        "naam": "NH Kerkhof",
+        "plaats_origineel": "Nieuwerkerk aan den IJssel (geruimd)",
+        "plaats": "Nieuwerkerk aan den IJssel",
         "geruimd": true,
         "geruimd_bron_terrein": true,
         "geruimd_bron_ingang": true,
         "status_conflict": false,
-        "oppervlakte_m2": 498.15,
-        "oppervlakte_ha": 0.0498,
-        "omtrek_m": 89.96,
+        "oppervlakte_m2": 1513.08,
+        "oppervlakte_ha": 0.1513,
+        "omtrek_m": 145.19,
         "ingang": {
           "type": "Point",
           "coordinates": [
-            4.646465,
-            52.208892
+            4.605268239370068,
+            51.97055726273663
           ]
         },
-        "ingang_lon": 4.646465,
-        "ingang_lat": 52.208892,
+        "ingang_lon": 4.605268239370068,
+        "ingang_lat": 51.97055726273663,
         "ingang_koppelwijze": "exact_name_place",
-        "ingang_afstand_tot_terrein_m": 7.58,
+        "ingang_afstand_tot_terrein_m": 0.0,
         "ingang_gedeeld": false,
-        "naam_bron_terrein": "RK begraafplaats",
-        "naam_bron_ingang": "RK begraafplaats",
+        "naam_bron_terrein": "NH Kerkhof",
+        "naam_bron_ingang": "NH Kerkhof",
         "bron_rij_terrein": 4,
         "bron_rij_ingang": 20,
         "bron": "Begraafplaatsen Zuid-Holland",
@@ -184,24 +184,36 @@
         "coordinates": [
           [
             [
-              4.646562,
-              52.2092
+              4.605164008176272,
+              51.97062142545665
             ],
             [
-              4.646276,
-              52.20917
+              4.604854674334291,
+              51.97053580473995
             ],
             [
-              4.646317,
-              52.208947
+              4.604715524098618,
+              51.97032325037696
             ],
             [
-              4.646604,
-              52.208974
+              4.604923578959196,
+              51.97021146818993
             ],
             [
-              4.646562,
-              52.2092
+              4.605260763159757,
+              51.97026148142666
+            ],
+            [
+              4.605414383314235,
+              51.97039808737643
+            ],
+            [
+              4.605411797305528,
+              51.97054051507376
+            ],
+            [
+              4.605164008176272,
+              51.97062142545665
             ]
           ]
         ]
@@ -2811,14 +2823,14 @@
         "ingang": {
           "type": "Point",
           "coordinates": [
-            4.67313,
-            52.223875
+            4.673462474874475,
+            52.22414382401685
           ]
         },
-        "ingang_lon": 4.67313,
-        "ingang_lat": 52.223875,
+        "ingang_lon": 4.673462474874475,
+        "ingang_lat": 52.22414382401685,
         "ingang_koppelwijze": "exact_name_place",
-        "ingang_afstand_tot_terrein_m": 0.08,
+        "ingang_afstand_tot_terrein_m": 0.42,
         "ingang_gedeeld": false,
         "naam_bron_terrein": "Gemeentelijke begraafplaats",
         "naam_bron_ingang": "Gemeentelijke begraafplaats",
@@ -6662,11 +6674,11 @@
       "properties": {
         "id": "zh-0074",
         "naam": "NH Kerkhof",
-        "plaats_origineel": "Koudekerk aan den Rijn",
+        "plaats_origineel": "Koudekerk aan den Rijn (geruimd)",
         "plaats": "Koudekerk aan den Rijn",
-        "geruimd": false,
-        "geruimd_bron_terrein": false,
-        "geruimd_bron_ingang": false,
+        "geruimd": true,
+        "geruimd_bron_terrein": true,
+        "geruimd_bron_ingang": true,
         "status_conflict": false,
         "oppervlakte_m2": 1780.37,
         "oppervlakte_ha": 0.178,
@@ -14797,9 +14809,9 @@
         "geruimd_bron_terrein": false,
         "geruimd_bron_ingang": false,
         "status_conflict": false,
-        "oppervlakte_m2": 2584.47,
-        "oppervlakte_ha": 0.2584,
-        "omtrek_m": 284.29,
+        "oppervlakte_m2": 6812.51,
+        "oppervlakte_ha": 0.6813,
+        "omtrek_m": 568.18,
         "ingang": {
           "type": "Point",
           "coordinates": [
@@ -14824,76 +14836,120 @@
         "coordinates": [
           [
             [
-              4.629482,
-              52.195726
+              4.629481759660314,
+              52.1957259001686
             ],
             [
-              4.629522,
-              52.195516
+              4.629522059975939,
+              52.19551632143759
             ],
             [
-              4.629561,
-              52.195522
+              4.629561127625614,
+              52.19552187523132
             ],
             [
-              4.629585,
-              52.195451
+              4.629584669923286,
+              52.1954510520699
             ],
             [
-              4.629563,
-              52.195448
+              4.629562512617136,
+              52.19544785156367
             ],
             [
-              4.629519,
-              52.195439
+              4.629519490049567,
+              52.19543906673743
             ],
             [
-              4.629542,
-              52.195133
+              4.629541597948919,
+              52.1951329679422
             ],
             [
-              4.630279,
-              52.195139
+              4.630279148328929,
+              52.1951389286474
             ],
             [
-              4.630284,
-              52.195431
+              4.630283645168749,
+              52.1954314288615
             ],
             [
-              4.630266,
-              52.195459
+              4.630251381262783,
+              52.19545569906471
             ],
             [
-              4.630142,
-              52.19548
+              4.630284562593985,
+              52.19549550722523
             ],
             [
-              4.630036,
-              52.195499
+              4.630352700638271,
+              52.19548224282727
             ],
             [
-              4.629629,
-              52.195456
+              4.630408480507155,
+              52.19522166054394
             ],
             [
-              4.629611,
-              52.195535
+              4.630881465985639,
+              52.19527462907204
             ],
             [
-              4.629978,
-              52.195577
+              4.630656101145149,
+              52.19606766150881
             ],
             [
-              4.629944,
-              52.195689
+              4.629889850814404,
+              52.19598394115336
             ],
             [
-              4.629789,
-              52.195743
+              4.629782812355687,
+              52.19595127902643
             ],
             [
-              4.629482,
-              52.195726
+              4.629812948084179,
+              52.19575560586918
+            ],
+            [
+              4.629963816220264,
+              52.19569119976737
+            ],
+            [
+              4.630103127039664,
+              52.19556068434815
+            ],
+            [
+              4.630221814396267,
+              52.19550433698215
+            ],
+            [
+              4.630188235891211,
+              52.19547116351546
+            ],
+            [
+              4.630035723336984,
+              52.19549863314736
+            ],
+            [
+              4.629629014461467,
+              52.19545566667026
+            ],
+            [
+              4.629610573912599,
+              52.19553455041748
+            ],
+            [
+              4.629977578175419,
+              52.19557720123892
+            ],
+            [
+              4.629944123695832,
+              52.1956885957755
+            ],
+            [
+              4.62978854259505,
+              52.1957427299216
+            ],
+            [
+              4.629481759660314,
+              52.1957259001686
             ]
           ]
         ]
@@ -24164,9 +24220,9 @@
         "geruimd_bron_terrein": false,
         "geruimd_bron_ingang": false,
         "status_conflict": false,
-        "oppervlakte_m2": 1907.91,
-        "oppervlakte_ha": 0.1908,
-        "omtrek_m": 258.95,
+        "oppervlakte_m2": 2221.59,
+        "oppervlakte_ha": 0.2222,
+        "omtrek_m": 284.49,
         "ingang": {
           "type": "Point",
           "coordinates": [
@@ -24177,7 +24233,7 @@
         "ingang_lon": 4.454849,
         "ingang_lat": 52.130175,
         "ingang_koppelwijze": "exact_name_place",
-        "ingang_afstand_tot_terrein_m": 0.19,
+        "ingang_afstand_tot_terrein_m": 0.18,
         "ingang_gedeeld": false,
         "naam_bron_terrein": "Laurentiuskerkhof",
         "naam_bron_ingang": "Laurentiuskerkhof",
@@ -24191,32 +24247,32 @@
         "coordinates": [
           [
             [
-              4.454832,
-              52.13016
+              4.454831572009614,
+              52.13015984295504
             ],
             [
-              4.455894,
-              52.129514
+              4.45604070195758,
+              52.12944078706033
             ],
             [
-              4.456149,
-              52.129665
+              4.456294216803056,
+              52.12959473956008
             ],
             [
-              4.455534,
-              52.130085
+              4.455534464878303,
+              52.13008466590961
             ],
             [
-              4.455294,
-              52.12995
+              4.45529435166677,
+              52.12995016408176
             ],
             [
-              4.454905,
-              52.130213
+              4.454904858253888,
+              52.13021329129298
             ],
             [
-              4.454832,
-              52.13016
+              4.454831572009614,
+              52.13015984295504
             ]
           ]
         ]
@@ -30493,9 +30549,9 @@
         "geruimd_bron_terrein": false,
         "geruimd_bron_ingang": false,
         "status_conflict": false,
-        "oppervlakte_m2": 22241.15,
-        "oppervlakte_ha": 2.2241,
-        "omtrek_m": 624.5,
+        "oppervlakte_m2": 23059.04,
+        "oppervlakte_ha": 2.3059,
+        "omtrek_m": 644.59,
         "ingang": {
           "type": "Point",
           "coordinates": [
@@ -30520,60 +30576,76 @@
         "coordinates": [
           [
             [
-              4.83602,
-              51.828669
+              4.836019887044079,
+              51.82866913676233
             ],
             [
-              4.836001,
-              51.828656
+              4.836000681662174,
+              51.82865566961969
             ],
             [
-              4.835985,
-              51.82836
+              4.835985414172141,
+              51.82836022465698
             ],
             [
-              4.836009,
-              51.828175
+              4.836009220219555,
+              51.8281753410974
             ],
             [
-              4.83599,
-              51.827275
+              4.835977187586488,
+              51.8272797146218
             ],
             [
-              4.838202,
-              51.827267
+              4.838336256109177,
+              51.82724456753267
             ],
             [
-              4.838227,
-              51.827872
+              4.838383221994478,
+              51.82726826612566
             ],
             [
-              4.838166,
-              51.827895
+              4.838395159850322,
+              51.82771769860619
             ],
             [
-              4.838181,
-              51.828474
+              4.838193347160981,
+              51.8277791663033
             ],
             [
-              4.83694,
-              51.828491
+              4.83818745285266,
+              51.82781898596318
             ],
             [
-              4.836943,
-              51.82875
+              4.838178569150006,
+              51.82786429256947
             ],
             [
-              4.836541,
-              51.828761
+              4.838165971166831,
+              51.82789494105825
             ],
             [
-              4.836312,
-              51.828737
+              4.838180615309408,
+              51.82847367379776
             ],
             [
-              4.83602,
-              51.828669
+              4.836940062167936,
+              51.82849100023014
+            ],
+            [
+              4.836942503710024,
+              51.82875021406524
+            ],
+            [
+              4.836540847565061,
+              51.82876082308595
+            ],
+            [
+              4.836311565696509,
+              51.82873720816671
+            ],
+            [
+              4.836019887044079,
+              51.82866913676233
             ]
           ]
         ]
@@ -33249,11 +33321,11 @@
       "properties": {
         "id": "zh-0369",
         "naam": "RK begraafplaats",
-        "plaats_origineel": "Nieuwerkerk aan den IJssel",
+        "plaats_origineel": "Nieuwerkerk aan den IJssel (geruimd)",
         "plaats": "Nieuwerkerk aan den IJssel",
-        "geruimd": false,
-        "geruimd_bron_terrein": false,
-        "geruimd_bron_ingang": false,
+        "geruimd": true,
+        "geruimd_bron_terrein": true,
+        "geruimd_bron_ingang": true,
         "status_conflict": false,
         "oppervlakte_m2": 390.61,
         "oppervlakte_ha": 0.0391,

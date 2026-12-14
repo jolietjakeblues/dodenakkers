@@ -9,3 +9,5 @@ __pycache__/
 # opgeschoonde versies (zoals data/Noordwijk Zuid-Holland.kmz) horen in git.
 data/*.xlsx
 data/Voor Joop*.kmz
+# Ruwe levering in een eigen map (bv. data/data_14-12/): zelfde reden.
+data/data_*/

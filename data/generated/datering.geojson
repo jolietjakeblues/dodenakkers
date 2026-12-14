@@ -2,8 +2,8 @@
   "type": "FeatureCollection",
   "waarschuwing": "Bron: de domeinexpert (data/Begraafplaatsen Zuid-Holland - datering.csv). Zelfstandige laag, geen 1-op-1 koppeling aan de 448 begraafplaatsen van de hoofddataset -- zie de toelichting in scripts/build_datering.py en methode.html. Locatie is gegeocodeerd op het bezoekadres (PDOK Locatieserver), meestal postcode-nauwkeurig.",
   "aantal": 450,
-  "aantal_met_jaartal": 309,
-  "aantal_met_alleen_periode": 113,
+  "aantal_met_jaartal": 334,
+  "aantal_met_alleen_periode": 116,
   "features": [
     {
       "type": "Feature",
@@ -702,8 +702,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.498721,
-          51.984406
+          4.49829,
+          51.98318
         ]
       }
     },
@@ -839,7 +839,7 @@
         "naam": "Onze lieve Vrouw Visitatiekerkhof",
         "plaats": "Bleiswijk",
         "gemeente": "Lansingerland",
-        "jaartal": null,
+        "jaartal": 1866,
         "jaartal_circa": false,
         "periode": null
       },
@@ -893,7 +893,7 @@
         "naam": "H Willibrordbegraafplaats",
         "plaats": "Bodegraven",
         "gemeente": "Bodegraven-Reeuwijk",
-        "jaartal": null,
+        "jaartal": 1830,
         "jaartal_circa": false,
         "periode": null
       },
@@ -936,8 +936,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.63436,
-          52.077542
+          4.633454,
+          52.077092
         ]
       }
     },
@@ -1001,7 +1001,7 @@
         "naam": "Begraafplaats Tiendweg",
         "plaats": "Boven-Hardinxveld",
         "gemeente": "Hardinxveld-Giessendam",
-        "jaartal": null,
+        "jaartal": 1983,
         "jaartal_circa": false,
         "periode": null
       },
@@ -1073,8 +1073,8 @@
         "naam": "Nieuwe Begraafplaats",
         "plaats": "Brielle",
         "gemeente": "Voorne aan Zee",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1994,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -1142,6 +1142,24 @@
     {
       "type": "Feature",
       "properties": {
+        "naam": "Oude Algemene Begraafplaats Capelle-West",
+        "plaats": "Capelle aan den IJssel",
+        "gemeente": "Capelle aan den IJssel",
+        "jaartal": 1874,
+        "jaartal_circa": false,
+        "periode": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.576037,
+          51.915926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "naam": "NH Kerkhof",
         "plaats": "Capelle aan den Ijssel",
         "gemeente": "Capelle aan den IJssel",
@@ -1154,24 +1172,6 @@
         "coordinates": [
           4.595744,
           51.926269
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "naam": "Oude Algemene Begraafplaats",
-        "plaats": "Capelle-West",
-        "gemeente": "Capelle aan den IJssel",
-        "jaartal": 1874,
-        "jaartal_circa": false,
-        "periode": null
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.576037,
-          51.915926
         ]
       }
     },
@@ -1484,7 +1484,7 @@
     {
       "type": "Feature",
       "properties": {
-        "naam": "NH kerkkhof",
+        "naam": "NH kerkhof",
         "plaats": "Dirksland",
         "gemeente": "Goeree-Overflakkee",
         "jaartal": null,
@@ -1721,8 +1721,8 @@
         "naam": "Begraafplaats Neder-Hardinxveld",
         "plaats": "Giessendam",
         "gemeente": "Hardinxveld-Giessendam",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1844,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -1854,8 +1854,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.983847,
-          51.840359
+          4.982698,
+          51.839625
         ]
       }
     },
@@ -1944,8 +1944,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.887632,
-          51.903089
+          4.888082,
+          51.90345
         ]
       }
     },
@@ -2016,8 +2016,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.801582,
-          52.012191
+          4.801667,
+          52.012168
         ]
       }
     },
@@ -2263,7 +2263,7 @@
         "gemeente": "Nissewaard",
         "jaartal": null,
         "jaartal_circa": false,
-        "periode": null
+        "periode": "ME"
       },
       "geometry": {
         "type": "Point",
@@ -2315,7 +2315,7 @@
         "naam": "Gemeentelijke Begraafplaats De Stoofweg",
         "plaats": "Hellevoetsluis",
         "gemeente": "Voorne aan Zee",
-        "jaartal": null,
+        "jaartal": 1877,
         "jaartal_circa": false,
         "periode": null
       },
@@ -2567,7 +2567,7 @@
         "naam": "Onze Lieve Vrouw Geboortebegraafplaats",
         "plaats": "Hoogmade",
         "gemeente": "Kaag en Braassem",
-        "jaartal": 1900,
+        "jaartal": 1847,
         "jaartal_circa": false,
         "periode": null
       },
@@ -2585,8 +2585,8 @@
         "naam": "Begraafplaats OudHoogvliet",
         "plaats": "Hoogvliet",
         "gemeente": "Rotterdam",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1872,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -2744,8 +2744,26 @@
     {
       "type": "Feature",
       "properties": {
+        "naam": "Begraafplaats Verpleegtehuis Wilbert",
+        "plaats": "Katwijk aan den Rijn",
+        "gemeente": "Katwijk",
+        "jaartal": 1929,
+        "jaartal_circa": true,
+        "periode": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.428106,
+          52.191704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "naam": "Begraafplaats de Bleekerij",
-        "plaats": "Katwijk aan de Rijn",
+        "plaats": "Katwijk aan den Rijn",
         "gemeente": "Katwijk",
         "jaartal": 2010,
         "jaartal_circa": false,
@@ -2762,18 +2780,18 @@
     {
       "type": "Feature",
       "properties": {
-        "naam": "Begraafplaats Verpleegtehuis Wilbert",
+        "naam": "Gemeentelijk Kerkhof",
         "plaats": "Katwijk aan den Rijn",
         "gemeente": "Katwijk",
         "jaartal": null,
         "jaartal_circa": false,
-        "periode": null
+        "periode": "ME"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.428106,
-          52.191704
+          4.423857,
+          52.196137
         ]
       }
     },
@@ -2808,26 +2826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.421069,
-          52.197193
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "naam": "NH Kerkhof",
-        "plaats": "Katwijk aan den Rijn",
-        "gemeente": "Katwijk",
-        "jaartal": null,
-        "jaartal_circa": false,
-        "periode": "ME"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.423857,
-          52.196137
+          4.420905,
+          52.197326
         ]
       }
     },
@@ -2837,8 +2837,8 @@
         "naam": "HH Jacobus en Martinusbegraafplaats",
         "plaats": "Kerkbuurt (Schiedam)",
         "gemeente": "Schiedam",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1822,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -2927,8 +2927,8 @@
         "naam": "Begraafplaats",
         "plaats": "Koudekerk aan den Rijn",
         "gemeente": "Alphen aan den Rijn",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1921,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -2942,7 +2942,7 @@
     {
       "type": "Feature",
       "properties": {
-        "naam": "Kerkhof",
+        "naam": "NH Kerkhof (geruimd)",
         "plaats": "Koudekerk aan den Rijn",
         "gemeente": "Alphen aan den Rijn",
         "jaartal": null,
@@ -3240,8 +3240,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.409247,
-          52.107825
+          4.404248,
+          52.105376
         ]
       }
     },
@@ -3413,8 +3413,8 @@
         "naam": "RK Kerkhof St. Agatha",
         "plaats": "Lisse",
         "gemeente": "Lisse",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1902,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -3467,8 +3467,8 @@
         "naam": "Gemeentelijke Begraafplaats",
         "plaats": "Maasdijk",
         "gemeente": "Westland",
-        "jaartal": 1932,
-        "jaartal_circa": true,
+        "jaartal": 1930,
+        "jaartal_circa": false,
         "periode": null
       },
       "geometry": {
@@ -3492,8 +3492,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.271522,
-          51.932722
+          4.272873,
+          51.933358
         ]
       }
     },
@@ -3860,29 +3860,11 @@
     {
       "type": "Feature",
       "properties": {
-        "naam": "Gem. begraafplaats",
-        "plaats": "Monster",
-        "gemeente": "Westland",
-        "jaartal": 1830,
-        "jaartal_circa": false,
-        "periode": null
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.174422,
-          52.026279
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "naam": "Gemeentelijke Begraafplaats Molenlande",
         "plaats": "Monster",
         "gemeente": "Westland",
-        "jaartal": 1830,
-        "jaartal_circa": true,
+        "jaartal": 1927,
+        "jaartal_circa": false,
         "periode": null
       },
       "geometry": {
@@ -3926,6 +3908,24 @@
         "coordinates": [
           4.177612,
           52.021558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "naam": "Oude gemeentelijke begraafplaats",
+        "plaats": "Monster",
+        "gemeente": "Westland",
+        "jaartal": 1830,
+        "jaartal_circa": false,
+        "periode": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.174422,
+          52.026279
         ]
       }
     },
@@ -4202,6 +4202,24 @@
     {
       "type": "Feature",
       "properties": {
+        "naam": "NH Kerkhof",
+        "plaats": "Nieuwerkerk aan den IJssel",
+        "gemeente": "Zuidplas",
+        "jaartal": null,
+        "jaartal_circa": false,
+        "periode": "ME"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.605208,
+          51.970323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "naam": "Nieuwe gemeentelijke Begraafplaats Essenhof",
         "plaats": "Nieuwerkerk aan den IJssel",
         "gemeente": "Zuidplas",
@@ -4277,7 +4295,7 @@
         "naam": "Onze Lieve Vrouw Hemelvaartbegraafplaats",
         "plaats": "Nieuwkoop",
         "gemeente": "Nieuwkoop",
-        "jaartal": null,
+        "jaartal": 1852,
         "jaartal_circa": false,
         "periode": null
       },
@@ -4295,7 +4313,7 @@
         "naam": "Gemeentelijke Begraafplaats",
         "plaats": "Nieuwpoort",
         "gemeente": "Molenlanden",
-        "jaartal": null,
+        "jaartal": 1829,
         "jaartal_circa": false,
         "periode": null
       },
@@ -4385,7 +4403,7 @@
         "naam": "H Martinusbegraafplaats",
         "plaats": "Noorden",
         "gemeente": "Nieuwkoop",
-        "jaartal": null,
+        "jaartal": 1819,
         "jaartal_circa": false,
         "periode": null
       },
@@ -4619,8 +4637,8 @@
         "naam": "St Bartholomeusbegraafplaats",
         "plaats": "Nootdorp",
         "gemeente": "Pijnacker-Nootdorp",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1871,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -4781,7 +4799,7 @@
         "naam": "Algemene Begraafplaats Westvoorne",
         "plaats": "Oostvoorne",
         "gemeente": "Voorne aan Zee",
-        "jaartal": null,
+        "jaartal": 1875,
         "jaartal_circa": false,
         "periode": null
       },
@@ -4835,8 +4853,8 @@
         "naam": "H Bavokerkhof",
         "plaats": "Oud Ade",
         "gemeente": "Kaag en Braassem",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1868,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -5012,24 +5030,6 @@
     {
       "type": "Feature",
       "properties": {
-        "naam": "H Jacobusbegraafplaats (later gemeentelijk)",
-        "plaats": "Oude Wetering",
-        "gemeente": "Kaag en Braassem",
-        "jaartal": null,
-        "jaartal_circa": false,
-        "periode": null
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.646455,
-          52.208763
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "naam": "NH Kerkhof Oude en Nieuwe Wetering",
         "plaats": "Oude Wetering",
         "gemeente": "Kaag en Braassem",
@@ -5158,8 +5158,8 @@
       "properties": {
         "naam": "Begraafplaats",
         "plaats": "Oudenhoorn",
-        "gemeente": "Nissewaard",
-        "jaartal": null,
+        "gemeente": "Voorne aan Zee",
+        "jaartal": 1874,
         "jaartal_circa": false,
         "periode": null
       },
@@ -5176,7 +5176,7 @@
       "properties": {
         "naam": "NH Kerkhof",
         "plaats": "Oudenhoorn",
-        "gemeente": "Nissewaard",
+        "gemeente": "Voorne aan Zee",
         "jaartal": null,
         "jaartal_circa": false,
         "periode": "ME"
@@ -5287,7 +5287,7 @@
         "gemeente": "Rotterdam",
         "jaartal": null,
         "jaartal_circa": false,
-        "periode": null
+        "periode": "ME"
       },
       "geometry": {
         "type": "Point",
@@ -5375,8 +5375,8 @@
         "naam": "St Bartholomeusbegraafplaats",
         "plaats": "Poeldijk",
         "gemeente": "Westland",
-        "jaartal": 1827,
-        "jaartal_circa": false,
+        "jaartal": 1925,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -5519,8 +5519,8 @@
         "naam": "HH Petrus en Paulusbegraafplaats",
         "plaats": "Reeuwijk-Dorp",
         "gemeente": "Bodegraven-Reeuwijk",
-        "jaartal": null,
-        "jaartal_circa": false,
+        "jaartal": 1889,
+        "jaartal_circa": true,
         "periode": null
       },
       "geometry": {
@@ -5580,8 +5580,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.421133,
-          51.850819
+          4.421143,
+          51.850787
         ]
       }
     },
@@ -6401,7 +6401,7 @@
         "naam": "RK Begraafplaats",
         "plaats": "Schipluiden",
         "gemeente": "Midden-Delfland",
-        "jaartal": null,
+        "jaartal": 1872,
         "jaartal_circa": false,
         "periode": null
       },
@@ -6563,7 +6563,7 @@
         "naam": "Algemene Begraafplaats Vredehof",
         "plaats": "Spijkenisse",
         "gemeente": "Nissewaard",
-        "jaartal": null,
+        "jaartal": 1878,
         "jaartal_circa": false,
         "periode": null
       },
@@ -6923,7 +6923,7 @@
         "naam": "NH Kerkhof",
         "plaats": "Vierpolders",
         "gemeente": "Voorne aan Zee",
-        "jaartal": null,
+        "jaartal": 1721,
         "jaartal_circa": false,
         "periode": null
       },
@@ -7301,7 +7301,7 @@
         "naam": "RK Begraafplaats St. Victor",
         "plaats": "Waddinxveen",
         "gemeente": "Waddinxveen",
-        "jaartal": null,
+        "jaartal": 1879,
         "jaartal_circa": false,
         "periode": null
       },
@@ -7488,8 +7488,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.270312,
-          52.026683
+          4.270275,
+          52.026684
         ]
       }
     },
@@ -7661,7 +7661,7 @@
         "naam": "Gemeentelijke Begraafplaats",
         "plaats": "Zevenhuizen",
         "gemeente": "Zuidplas",
-        "jaartal": null,
+        "jaartal": 1872,
         "jaartal_circa": false,
         "periode": null
       },
@@ -7967,7 +7967,7 @@
         "naam": "Begraafplaats",
         "plaats": "Zwartewaal",
         "gemeente": "Voorne aan Zee",
-        "jaartal": null,
+        "jaartal": 1920,
         "jaartal_circa": false,
         "periode": null
       },

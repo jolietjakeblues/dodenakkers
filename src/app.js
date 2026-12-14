@@ -31,7 +31,7 @@ const DATA = {
   // geen bbox-rand-effect (wens van de opdrachtgever, 2026-08-27, na het vinden van
   // https://data.overheid.nl/dataset/32677).
   chsArcheologie: "../data/zuid-holland/chs-archeologie-provinciaal-belang.geojson",
-  // Lazy, klein (92 punten): eigen KMZ van de domeinexpert met verdwenen begraafplaatsen
+  // Lazy, klein (99 punten): eigen KMZ van de domeinexpert met verdwenen begraafplaatsen
   // (data/Verdwenen.kmz, scripts/build_verdwenen_begraafplaatsen.py), wens
   // van de opdrachtgever (2026-08-27) nadat de domeinexpert de KMZ deelde.
   verdwenen: "../data/generated/verdwenen-begraafplaatsen.geojson",
@@ -504,7 +504,7 @@ async function main() {
     statusEl.textContent = `${chsArcheologie.features.length} archeologische terreinen van provinciaal belang geladen.`;
   });
 
-  // --- Verdwenen begraafplaatsen (lazy, klein: 92 punten) -- eigen KMZ
+  // --- Verdwenen begraafplaatsen (lazy, klein: 99 punten) -- eigen KMZ
   // van de domeinexpert (data/Verdwenen.kmz, scripts/build_verdwenen_begraafplaatsen.py),
   // andere aard dan de rest van de kaart: geen terrein meer (alleen de
   // historische locatie), en geen automatische heuristiek zoals de
@@ -1096,7 +1096,14 @@ async function main() {
   }
   function searchMatch(query, p) {
     if (!query) return true;
-    return (p.naam && p.naam.toLowerCase().includes(query)) || (p.plaats && p.plaats.toLowerCase().includes(query));
+    // naam_kaart = de naam van voor het gelijktrekken met de Excel (2026-12-14):
+    // wie de oude naam kent, vindt de begraafplaats nog.
+    return (
+      (p.naam && p.naam.toLowerCase().includes(query)) ||
+      (p.naam_kaart && p.naam_kaart.toLowerCase().includes(query)) ||
+      (p.plaats && p.plaats.toLowerCase().includes(query)) ||
+      (p.plaats_kaart && p.plaats_kaart.toLowerCase().includes(query))
+    );
   }
 
   // Bijgehouden voor de exportknoppen (zie verderop): de features die nu

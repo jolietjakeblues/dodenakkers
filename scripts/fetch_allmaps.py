@@ -5,7 +5,7 @@ begraafplaatsen en de kandidaat-begraafplaatsen: welke gegeorefereerde
 historische kaarten liggen over elk punt?
 
 Afgeleid van scripts/fetch_allmaps.py in het project Joodse Begraafplaatsen
-(zelfde selectieregels), maar met onze punten: de 92 verdwenen begraafplaatsen
+(zelfde selectieregels), maar met onze punten: de 99 verdwenen begraafplaatsen
 (data/generated/verdwenen-begraafplaatsen.geojson) en de kandidaten uit
 data/generated/kandidaat_begraafplaatsen.json (tekstzoek, kloosters,
 synagoges, kapellen, CHS-archeologie). Elk punt heeft daarin een `id`.

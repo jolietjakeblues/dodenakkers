@@ -101,6 +101,13 @@ def load_source() -> pd.DataFrame:
     # 897 -> 899 op 2026-10-16: 1 nieuwe begraafplaats (2 rijen: NH Kerkhof,
     # Noordwijk, geruimd) uit een kmz van de domeinexpert, zie
     # scripts/add_noordwijk_kerkhof.py (eenmalig gedraaid).
+    # Blijft 899 op 2026-12-14: NH Kerkhof, Nieuwerkerk aan den IJssel (geruimd)
+    # is nieuw, RK begraafplaats, Oude Wetering is vervallen (naar de verdwenen
+    # begraafplaatsen). De nieuwe rijen staan bewust op de plek van de
+    # vervallen rijen, zodat alle andere id's (zh-NNNN volgt de rijvolgorde)
+    # gelijk blijven; alleen zh-0003 heeft een andere betekenis gekregen. Ook
+    # 450 terreinen, 449 ingangen en 438 exact_name_place blijven daardoor
+    # gelijk. Zie scripts/fix_wijzigingen_2026_12_14.py (eenmalig gedraaid).
     assert len(df) == 899, f"bronrecords: verwacht 899, gevonden {len(df)}"
     return df.reset_index().rename(columns={"index": "orig_idx"})
 

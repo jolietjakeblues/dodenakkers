@@ -1,0 +1,8 @@
+{
+  "bron": "BAG-woonplaatsen via PDOK Locatieserver",
+  "endpoint": "https://api.pdok.nl/bzk/locatieserver/search/v3_1/free",
+  "filter": "type:woonplaats, provincienaam == Zuid-Holland (aan deze kant gefilterd)",
+  "retrieved_at": "2026-12-14T21:00:36+00:00",
+  "aantal_landelijk": 2503,
+  "aantal": 185
+}

@@ -270,6 +270,33 @@ Oude Wetering, NH Kerkhof 's-Gravendeel) komen uit een aparte lijst en zijn in d
 Excel geel gemarkeerd. Nr is dus geen unieke sleutel en wordt niet als zodanig
 gebruikt.
 
+### Wijzigingen van de domeinexpert (2026-12-14, bronwijziging)
+
+Kmz met 12 objecten (punten 24 en 25 van de wijzigingenlijst), verwerkt met
+`scripts/fix_wijzigingen_2026_12_14.py`:
+
+| Begraafplaats | Wijziging |
+|---|---|
+| NH Kerkhof, Nieuwerkerk aan den IJssel (geruimd) | nieuw: terrein + ingang |
+| Laurentiuskerkhof, Voorschoten | terrein vervangen (1.908 -> 2.222 m2) |
+| Sint Petrus' Bandenbegraafplaats, Roelofarendsveen | terrein vervangen (2.584 -> 6.813 m2) |
+| Begraafplaats Neder-Hardinxveld, Giessendam | terrein vervangen (22.241 -> 23.059 m2) |
+| Gemeentelijke begraafplaats, Leimuiden | ingang 38 m verplaatst |
+| RK begraafplaats, Oude Wetering (geruimd) | vervallen, naar de verdwenen begraafplaatsen |
+
+Het aantal bronrecords blijft 899 (450 terreinen, 449 ingangen). De rijen van
+Nieuwerkerk staan op de plek van de vervallen rijen van Oude Wetering, omdat de
+id's (`zh-NNNN`) de rijvolgorde volgen: een rij schrappen zou 447 id's
+verschuiven, en `data/datering-correcties.json` en permalinks hangen daaraan.
+Alleen `zh-0003` heeft dus een andere betekenis gekregen.
+
+De polygoon van Nieuwerkerk heet in de kmz "... (geruimd)", het punt niet; beide
+rijen zijn als geruimd opgenomen (de wijzigingenlijst zegt "geruimd").
+
+De 6 "Verdwenen NNNN"-punten in dezelfde kmz en het punt voor Oude Wetering
+(`data/verdwenen-aanvullingen.csv`, zwaartepunt van het oude terrein) worden
+gelezen door `scripts/build_verdwenen_begraafplaatsen.py`: 92 -> 99.
+
 ## Rol van de KML
 
 De KML blijft nuttig voor:
