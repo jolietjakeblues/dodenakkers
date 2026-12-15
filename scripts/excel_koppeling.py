@@ -58,7 +58,7 @@ def load_excel_rijen() -> list[dict]:
     with DATERING_CSV.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.reader(f, delimiter="|"))
     kop, data = rows[0], rows[1:]
-    i = {n: kop.index(n) for n in ("Nr", "Naam", "Plaats", "Gemeente", "Rijksmonument", "Gemeentelijk monument", "Rmonr.", "Beschermd deel", "Jaartal", "Circa", "Periode")}
+    i = {n: kop.index(n) for n in ("Nr", "Naam", "Plaats", "Gemeente", "Rijksmonument", "Gemeentelijk monument", "Rmonr.", "Beschermd deel", "Jaartal", "Circa", "Periode", "Sign", "Naam verordening", "Wijzigen")}
     rijen = []
     for r in data:
         rmonr = r[i["Rmonr."]].strip()
@@ -66,7 +66,16 @@ def load_excel_rijen() -> list[dict]:
         rijen.append(
             {
                 "nr": r[i["Nr"]].strip(),
+                # `naam` (kolom Naam) is de oude naam: die lijkt het meest op de naam
+                # in de KML en blijft daarom de invoer voor de koppeling. De naam die
+                # de kaart toont is `naam_verordening` (kolom AL, 2026-12-15); kolom
+                # AM (Wijzigen) zegt of die van de oude naam afwijkt.
                 "naam": r[i["Naam"]].strip(),
+                "naam_verordening": r[i["Naam verordening"]].strip() or r[i["Naam"]].strip(),
+                "naam_gewijzigd": r[i["Wijzigen"]].strip().lower() == "ja",
+                # Denominatie zoals de domeinexpert die zelf invult (kolom Sign:
+                # Gem, NH, RK, Part, Joods, Oorl) -- geen afleiding uit de naam.
+                "denominatie": r[i["Sign"]].strip() or None,
                 "plaats": r[i["Plaats"]].strip(),
                 "gemeente": r[i["Gemeente"]].strip(),
                 "rijksmonument": r[i["Rijksmonument"]].strip().lower() == "ja",

@@ -14,14 +14,14 @@
 
 - `zh-0007` Gemeentelijk kerkhof (Geervliet) - gezicht: Geervliet
 - `zh-0008` Joodse Begraafplaats van Voorne Putten (Geervliet) - gezicht: Geervliet
-- `zh-0010` Oude Algemene Begraafplaats Haagpoort (Delft) - gezicht: Delft
-- `zh-0011` Gemeentelijke Begraafplaats Jaffa (Delft) - gezicht: Delft - TU-Noord
-- `zh-0016` St Petrus' Banden (Den Haag) - gezicht: 's-Gravenhage - Archipelbuurt
+- `zh-0010` Oude Algemene begraafplaats Haagpoort (Delft) - gezicht: Delft
+- `zh-0011` Begraafplaats Jaffa (Delft) - gezicht: Delft - TU-Noord
+- `zh-0016` RK Begraafplaats St Petrus' Banden (Den Haag) - gezicht: 's-Gravenhage - Archipelbuurt
 - `zh-0018` Voormalig Kerkhof Nieuwe Kerk (Den Haag) - gezicht: 's-Gravenhage Uitbreiding
-- `zh-0019` Joodse Begraafplaats Scheveningen (gemengd) (Den Haag) - gezicht: 's-Gravenhage - Archipelbuurt
+- `zh-0019` Joodse Begraafplaats ‘s-Gravenhage (Den Haag) - gezicht: 's-Gravenhage - Archipelbuurt
 - `zh-0024` NH kerkhof Dalem (Dalem) - gezicht: Gorinchem
-- `zh-0046` Begraafplaats Groene Steeg (Leiden) - gezicht: Leiden
-- `zh-0047` RK Begraafplaats Zijlpoort (Leiden) - gezicht: Leiden
+- `zh-0046` Begraafplaats Groenesteeg (Leiden) - gezicht: Leiden
+- `zh-0047` RK Begraafplaats Zijlpoort Leiden (Leiden) - gezicht: Leiden
 
 ## Voorbeelden met archeologische overlap
 
@@ -32,15 +32,15 @@ Geen enkel terrein overlapt een archeologisch rijksmonument (zie 'Bijna-overlap'
 Geen overlap (dus niet in `archeologische_rm_relations`), maar wel de dichtstbijzijnde archeologische rijksmonumenten per terrein - puur informatief (`archeologische_rm_nearest`), om te laten zien wanneer 'geen overlap' een randgeval is in plaats van 'ver weg'.
 
 - `zh-0428` NH kerkhof (Heenvliet) - 6.2 m tot 45080
-- `zh-0115` Begraafplaats Gelkenes (Groot-Ammers) - 13.6 m tot 47106
-- `zh-0248` Gemeentelijke Begraafplaats (Wateringen) - 27.6 m tot 46175
-- `zh-0094` Ned Herv kerkhof Oude Toren (Warmond) - 46.9 m tot 46177
-- `zh-0045` Militair Erehof achter de NH kerk (Valkenburg) - 65.4 m tot 46140
-- `zh-0025` Algemene Begraafplaats (Dalem) - 114.4 m tot Dalemse Donk
-- `zh-0044` Gemeentelijke Begraafplaats (Valkenburg) - 122.3 m tot 46140
+- `zh-0115` Begraafplaats Groot-Ammers (Groot-Ammers) - 13.6 m tot 47106
+- `zh-0248` Algemene begraafplaats Wateringen (Wateringen) - 27.6 m tot 46175
+- `zh-0094` Begraafplaats de Oude Toren (Warmond) - 46.9 m tot 46177
+- `zh-0045` Militaire begraafplaats (Valkenburg) - 65.4 m tot 46140
+- `zh-0025` Begraafplaats aan de Merwededijk (Dalem) - 114.4 m tot Dalemse Donk
+- `zh-0044` Gemeentelijke begraafplaats Valkenburg (Valkenburg) - 122.3 m tot 46140
 - `zh-0024` NH kerkhof Dalem (Dalem) - 149.6 m tot Dalemse Donk
-- `zh-0174` Uitbreiding nw. Gemeentelijke Begraafplaats (overzijde weg) (Leiderdorp) - 151.0 m tot Nederzetting
-- `zh-0173` Nieuwe Algemene Begraafplaats met RK gedeelte (Leiderdorp) - 155.2 m tot Nederzetting
+- `zh-0174` Algemene begraafplaats (uitbreiding) (Leiderdorp) - 151.0 m tot Nederzetting
+- `zh-0173` Algemene begraafplaats (Leiderdorp) - 155.2 m tot Nederzetting
 
 ## Gegenereerde bestanden
 

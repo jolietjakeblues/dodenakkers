@@ -116,7 +116,8 @@ def beschermd_volgens_excel(begraafplaatsen: list[dict]) -> dict | None:
         afstanden = [afstand_per_nummer[n] for n in nummers if n in afstand_per_nummer]
         lijst.append({
             "nr": r["nr"],
-            "naam": r["naam"],
+            # naam van het gekoppelde terrein: daar zijn naamcorrecties al toegepast
+            "naam": terrein["naam"] if terrein else r["naam_verordening"],
             "plaats": r["plaats"],
             "gemeente": r["gemeente"],
             "rmonr": r["rmonr"],

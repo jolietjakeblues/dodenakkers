@@ -325,6 +325,21 @@ function excelBeschermingRegels(p) {
   ];
 }
 
+// Denominatie volgens de Excel van de domeinexpert (kolom Sign). De data
+// bevat de ruwe afkorting; hier alleen voluit geschreven. Een onbekende
+// afkorting wordt ongewijzigd getoond.
+const DENOMINATIE_LABELS = {
+  Gem: "Gemeentelijk",
+  NH: "Nederlands Hervormd",
+  RK: "Rooms-Katholiek",
+  Part: "Particulier",
+  Joods: "Joods",
+  Oorl: "Oorlogsbegraafplaats",
+};
+function denominatieLabel(p) {
+  return p.denominatie ? DENOMINATIE_LABELS[p.denominatie] || p.denominatie : null;
+}
+
 async function loadJson(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
@@ -820,6 +835,7 @@ async function main() {
         popupHtml(p.naam, [
           ["Plaats", p.plaats],
           ["Gemeente", p.gemeente],
+          ["Denominatie", denominatieLabel(p)],
           ["Geruimd", p.status_conflict ? "onbekend (statusconflict)" : p.geruimd ? "ja" : "nee"],
           ["Oppervlakte", `${p.oppervlakte_m2} m² (${p.oppervlakte_ha} ha)`],
           ["Jaartal", datering && datering.jaartal ? (datering.jaartal_circa ? `circa ${datering.jaartal}` : String(datering.jaartal)) : null],
@@ -1101,6 +1117,7 @@ async function main() {
     return (
       (p.naam && p.naam.toLowerCase().includes(query)) ||
       (p.naam_kaart && p.naam_kaart.toLowerCase().includes(query)) ||
+      (p.naam_excel_oud && p.naam_excel_oud.toLowerCase().includes(query)) ||
       (p.plaats && p.plaats.toLowerCase().includes(query)) ||
       (p.plaats_kaart && p.plaats_kaart.toLowerCase().includes(query))
     );
@@ -1144,6 +1161,7 @@ async function main() {
             popupHtml(p.naam, [
               ["Plaats", p.plaats],
               ["Gemeente", p.gemeente],
+              ["Denominatie", denominatieLabel(p)],
               ["Status", status],
               ["Oppervlakte", `${p.oppervlakte_m2} m² (${p.oppervlakte_ha} ha)`],
               ["Jaartal", p.datering && p.datering.jaartal ? (p.datering.jaartal_circa ? `circa ${p.datering.jaartal}` : String(p.datering.jaartal)) : null],
