@@ -490,7 +490,7 @@
     "gemiddeld_binnen_100m": 2.41,
     "meeste_binnen_100m": [
       {
-        "naam": "NH Kerkhof",
+        "naam": "NH kerkhof",
         "plaats": "Brielle",
         "aantal_100m": 72
       },
@@ -505,7 +505,7 @@
         "aantal_100m": 44
       },
       {
-        "naam": "Oud NH Kerkhof",
+        "naam": "Oud NH kerkhof",
         "plaats": "Schoonhoven",
         "aantal_100m": 39
       },
@@ -515,17 +515,17 @@
         "aantal_100m": 30
       },
       {
-        "naam": "Voormalig Kerkhof",
+        "naam": "Voormalig kerkhof",
         "plaats": "Maasland",
         "aantal_100m": 26
       },
       {
-        "naam": "Gemeentelijke Begraafplaats Den Haag",
+        "naam": "Gemeentelijke algemene begraafplaats Kerkhoflaan",
         "plaats": "Den Haag",
         "aantal_100m": 23
       },
       {
-        "naam": "St Petrus' Banden",
+        "naam": "RK Begraafplaats St Petrus' Banden",
         "plaats": "Den Haag",
         "aantal_100m": 23
       },
@@ -535,7 +535,7 @@
         "aantal_100m": 21
       },
       {
-        "naam": "NH Kerkhof Wassenaar",
+        "naam": "Kerkhof bij de Dorpskerk",
         "plaats": "Wassenaar",
         "aantal_100m": 20
       }
@@ -598,19 +598,14 @@
     "aantal": 22,
     "lijst": [
       {
-        "naam": "Algemene Begraafplaats",
-        "plaats": "Krimpen aan de Lek",
-        "functie": "Begraafplaatshek"
-      },
-      {
-        "naam": "Begraafplaats Oud-Rijswijk (oude gemeentelijke)",
-        "plaats": "Rijswijk",
+        "naam": "Begraafplaats Jaffa",
+        "plaats": "Delft",
         "functie": "Begraafplaats"
       },
       {
-        "naam": "Begraafplaats Toepad",
-        "plaats": "Rotterdam",
-        "functie": "Begraafplaats en -onderdelen"
+        "naam": "Begraafplaats Oud-Rijswijk",
+        "plaats": "Rijswijk",
+        "functie": "Begraafplaats"
       },
       {
         "naam": "Begraafplaats Wilsveen",
@@ -618,7 +613,12 @@
         "functie": "Begraafplaats"
       },
       {
-        "naam": "De Essenhof",
+        "naam": "Begraafplaats aan de Willem de Vries Robbéweg",
+        "plaats": "Gorinchem",
+        "functie": "Begraafplaatshek"
+      },
+      {
+        "naam": "Essenhof",
         "plaats": "Dordrecht",
         "functie": "Begraafplaats"
       },
@@ -628,29 +628,14 @@
         "functie": "Begraafplaatshek"
       },
       {
-        "naam": "Gemeentelijke Begraafplaats",
-        "plaats": "Noordwijk",
-        "functie": "Begraafplaats"
-      },
-      {
-        "naam": "Gemeentelijke Begraafplaats",
-        "plaats": "Schoonhoven",
-        "functie": "Begraafplaats en -onderdelen"
-      },
-      {
-        "naam": "Gemeentelijke Begraafplaats Den Haag",
+        "naam": "Gemeentelijke algemene begraafplaats Kerkhoflaan",
         "plaats": "Den Haag",
         "functie": "Begraafplaats en -onderdelen"
       },
       {
-        "naam": "Gemeentelijke Begraafplaats Jaffa",
-        "plaats": "Delft",
-        "functie": "Begraafplaats"
-      },
-      {
         "naam": "Gemeentelijke begraafplaats",
-        "plaats": "Hazerswoude-Dorp",
-        "functie": "Begraafplaatsaula"
+        "plaats": "Noordwijk",
+        "functie": "Begraafplaats"
       },
       {
         "naam": "Gemeentelijke begraafplaats Crooswijk",
@@ -658,6 +643,21 @@
         "functie": "Begraafplaats"
       },
       {
+        "naam": "Gemeentelijke begraafplaats Hazerswoude-Dorp",
+        "plaats": "Hazerswoude-Dorp",
+        "functie": "Begraafplaatsaula"
+      },
+      {
+        "naam": "Gemeentelijke begraafplaats Krimpen a/d Lek",
+        "plaats": "Krimpen aan de Lek",
+        "functie": "Begraafplaatshek"
+      },
+      {
+        "naam": "Gemeentelijke begraafplaats Schoonhoven",
+        "plaats": "Schoonhoven",
+        "functie": "Begraafplaats en -onderdelen"
+      },
+      {
         "naam": "Joodse Begraafplaats",
         "plaats": "Gorinchem",
         "functie": "Begraafplaatshek"
@@ -668,33 +668,33 @@
         "functie": "Begraafplaats"
       },
       {
-        "naam": "Joodse Begraafplaats Scheveningen (gemengd)",
-        "plaats": "Den Haag",
-        "functie": "Begraafplaats en -onderdelen"
-      },
-      {
-        "naam": "NH Kerkhof Hillegersberg",
+        "naam": "Joodse Begraafplaats Toepad",
         "plaats": "Rotterdam",
         "functie": "Begraafplaats en -onderdelen"
       },
       {
-        "naam": "Oude Algemene Begraafplaats",
-        "plaats": "Gorinchem",
-        "functie": "Begraafplaatshek"
+        "naam": "Joodse Begraafplaats ‘s-Gravenhage",
+        "plaats": "Den Haag",
+        "functie": "Begraafplaats en -onderdelen"
       },
       {
-        "naam": "Oude Algemene Begraafplaats Haagpoort",
+        "naam": "Kerkhof St. Willibrordus en St. Jozef",
+        "plaats": "Wassenaar",
+        "functie": "Begraafplaats"
+      },
+      {
+        "naam": "Oude Algemene begraafplaats Haagpoort",
         "plaats": "Delft",
         "functie": "Begraafplaats"
       },
       {
-        "naam": "RK Begraafplaats",
-        "plaats": "Schiedam",
-        "functie": "Begraafplaats"
+        "naam": "Protestantse begraafplaats Hilligersberg",
+        "plaats": "Rotterdam",
+        "functie": "Begraafplaats en -onderdelen"
       },
       {
-        "naam": "RK Kerkhof St. Willibrordus",
-        "plaats": "Wassenaar",
+        "naam": "RK Begraafplaats",
+        "plaats": "Schiedam",
         "functie": "Begraafplaats"
       },
       {
@@ -733,7 +733,7 @@
       },
       {
         "nr": "4164",
-        "naam": "Gemeentelijke Begraafplaats Den Haag",
+        "naam": "Gemeentelijke algemene begraafplaats Kerkhoflaan",
         "plaats": "'s-Gravenhage",
         "gemeente": "Den Haag",
         "rmonr": "17620",
@@ -748,7 +748,7 @@
       },
       {
         "nr": "3888",
-        "naam": "Joodse Begraafplaats Scheveningen (gemengd)",
+        "naam": "Joodse Begraafplaats ‘s-Gravenhage",
         "plaats": "'s-Gravenhage",
         "gemeente": "Den Haag",
         "rmonr": "18067",
@@ -763,7 +763,7 @@
       },
       {
         "nr": "4087",
-        "naam": "St Petrus' Banden",
+        "naam": "RK Begraafplaats St Petrus' Banden",
         "plaats": "'s-Gravenhage",
         "gemeente": "Den Haag",
         "rmonr": "17619",
@@ -808,7 +808,7 @@
       },
       {
         "nr": "1588",
-        "naam": "Gemeentelijke Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats Aarlanderveen",
         "plaats": "Aarlanderveen",
         "gemeente": "Alphen aan den Rijn",
         "rmonr": "516118",
@@ -852,6 +852,21 @@
         "beschermd_deel": "Toegangshek"
       },
       {
+        "nr": "1623",
+        "naam": "Begraafplaats Bonifaciuskerk",
+        "plaats": "Alphen aan den Rijn",
+        "gemeente": "Alphen aan den Rijn",
+        "rmonr": "516117",
+        "soort": "rijksmonument",
+        "complex_naam": null,
+        "onderdelen_aantal": 1,
+        "onderdelen_op_terrein": 0,
+        "onderdelen_binnen_50m": 1,
+        "dichtstbij_m": 13.1,
+        "terrein_gekoppeld": true,
+        "beschermd_deel": "Bidkapelletje"
+      },
+      {
         "nr": "787",
         "naam": "Grafkapel familie De Smeth",
         "plaats": "Alphen aan den Rijn",
@@ -867,23 +882,8 @@
         "beschermd_deel": "Grafkapel"
       },
       {
-        "nr": "1623",
-        "naam": "H Bonifatiuskerkhof",
-        "plaats": "Alphen aan den Rijn",
-        "gemeente": "Alphen aan den Rijn",
-        "rmonr": "516117",
-        "soort": "rijksmonument",
-        "complex_naam": null,
-        "onderdelen_aantal": 1,
-        "onderdelen_op_terrein": 0,
-        "onderdelen_binnen_50m": 1,
-        "dichtstbij_m": 13.1,
-        "terrein_gekoppeld": true,
-        "beschermd_deel": "Bidkapelletje"
-      },
-      {
         "nr": "1614",
-        "naam": "Gemeentelijke Begraafplaats Jaffa",
+        "naam": "Begraafplaats Jaffa",
         "plaats": "Delft",
         "gemeente": "Delft",
         "rmonr": "525265",
@@ -898,7 +898,7 @@
       },
       {
         "nr": "1556",
-        "naam": "Oude Algemene Begraafplaats Haagpoort",
+        "naam": "Oude Algemene begraafplaats Haagpoort",
         "plaats": "Delft",
         "gemeente": "Delft",
         "rmonr": "525248",
@@ -913,7 +913,7 @@
       },
       {
         "nr": "1903",
-        "naam": "De Essenhof",
+        "naam": "Essenhof",
         "plaats": "Dordrecht",
         "gemeente": "Dordrecht",
         "rmonr": "522269",
@@ -957,6 +957,21 @@
         "beschermd_deel": "Begraafplaats"
       },
       {
+        "nr": "1824",
+        "naam": "Begraafplaats aan de Willem de Vries Robbéweg",
+        "plaats": "Gorinchem",
+        "gemeente": "Gorinchem",
+        "rmonr": "525112",
+        "soort": "complex",
+        "complex_naam": "Algemene begraafplaats",
+        "onderdelen_aantal": 5,
+        "onderdelen_op_terrein": 5,
+        "onderdelen_binnen_50m": 5,
+        "dichtstbij_m": 0.0,
+        "terrein_gekoppeld": true,
+        "beschermd_deel": "Aanleg, toegangshek oude gedeelte, entreecomplex met dienstwoning en aula, toegangshek"
+      },
+      {
         "nr": "1844",
         "naam": "Joodse Begraafplaats",
         "plaats": "Gorinchem",
@@ -972,23 +987,8 @@
         "beschermd_deel": "Begraafplaats, aula en hek"
       },
       {
-        "nr": "1824",
-        "naam": "Oude Algemene Begraafplaats",
-        "plaats": "Gorinchem",
-        "gemeente": "Gorinchem",
-        "rmonr": "525112",
-        "soort": "complex",
-        "complex_naam": "Algemene begraafplaats",
-        "onderdelen_aantal": 5,
-        "onderdelen_op_terrein": 5,
-        "onderdelen_binnen_50m": 5,
-        "dichtstbij_m": 0.0,
-        "terrein_gekoppeld": true,
-        "beschermd_deel": "Aanleg, toegangshek oude gedeelte, entreecomplex met dienstwoning en aula, toegangshek"
-      },
-      {
         "nr": "1707",
-        "naam": "Oude Algemene Begraafplaats",
+        "naam": "Oude Algemene begraafplaats",
         "plaats": "Gouda",
         "gemeente": "Gouda",
         "rmonr": "333054",
@@ -1048,7 +1048,7 @@
       },
       {
         "nr": "1627",
-        "naam": "Gemeentelijke begraafplaats",
+        "naam": "Gemeentelijke begraafplaats Hazerswoude-Dorp",
         "plaats": "Hazerswoude Dorp",
         "gemeente": "Alphen aan den Rijn",
         "rmonr": "517876",
@@ -1063,7 +1063,7 @@
       },
       {
         "nr": "3449",
-        "naam": "Algemene Begraafplaats",
+        "naam": "Algemene begraafplaats Heerjansdam",
         "plaats": "Heerjansdam",
         "gemeente": "Zwijndrecht",
         "rmonr": "509912",
@@ -1093,7 +1093,7 @@
       },
       {
         "nr": "4189",
-        "naam": "Joodse Begraafplaats",
+        "naam": "Joodse begraafplaats",
         "plaats": "Katwijk",
         "gemeente": "Katwijk",
         "rmonr": "23527",
@@ -1123,7 +1123,7 @@
       },
       {
         "nr": "2469",
-        "naam": "Oude NH Begraafplaats",
+        "naam": "Oude Begraafplaats",
         "plaats": "Katwijk aan Zee",
         "gemeente": "Katwijk",
         "rmonr": "23541",
@@ -1138,7 +1138,7 @@
       },
       {
         "nr": "4156",
-        "naam": "Algemene Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats Krimpen a/d Lek",
         "plaats": "Krimpen aan de Lek",
         "gemeente": "Krimpenerwaard",
         "rmonr": "512459",
@@ -1153,7 +1153,7 @@
       },
       {
         "nr": "4128",
-        "naam": "Begraafplaats Groene Steeg",
+        "naam": "Begraafplaats Groenesteeg",
         "plaats": "Leiden",
         "gemeente": "Leiden",
         "rmonr": "24699",
@@ -1168,7 +1168,7 @@
       },
       {
         "nr": "1347",
-        "naam": "RK Begraafplaats Zijlpoort",
+        "naam": "RK Begraafplaats Zijlpoort Leiden",
         "plaats": "Leiden",
         "gemeente": "Leiden",
         "rmonr": "24732",
@@ -1228,7 +1228,7 @@
       },
       {
         "nr": "1592",
-        "naam": "Gemeentelijke Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats",
         "plaats": "Noordwijk",
         "gemeente": "Noordwijk",
         "rmonr": "511981",
@@ -1258,7 +1258,7 @@
       },
       {
         "nr": "5",
-        "naam": "NH Kerkhof",
+        "naam": "NH kerkhof",
         "plaats": "Ouddorp",
         "gemeente": "Goeree-Overflakkee",
         "rmonr": "16267",
@@ -1273,7 +1273,7 @@
       },
       {
         "nr": "74",
-        "naam": "RK Begraafplaats",
+        "naam": "Begraafplaats OLV Maria Hemelvaart",
         "plaats": "Oude-Tonge",
         "gemeente": "Goeree-Overflakkee",
         "rmonr": "521892",
@@ -1288,7 +1288,7 @@
       },
       {
         "nr": "1690",
-        "naam": "Oude Algemene Begraafplaats",
+        "naam": "Oude Gemeentelijke begraafplaats Ouderkerk aan den IJssel",
         "plaats": "Ouderkerk aan den IJssel",
         "gemeente": "Krimpenerwaard",
         "rmonr": "512186",
@@ -1318,7 +1318,7 @@
       },
       {
         "nr": "3023",
-        "naam": "Begraafplaats Oud-Rijswijk (oude gemeentelijke)",
+        "naam": "Begraafplaats Oud-Rijswijk",
         "plaats": "Rijswijk",
         "gemeente": "Rijswijk",
         "rmonr": "518123",
@@ -1347,21 +1347,6 @@
         "beschermd_deel": "Grafkapel Kruyff Bartholomeus"
       },
       {
-        "nr": "4200",
-        "naam": "Begraafplaats Toepad",
-        "plaats": "Rotterdam",
-        "gemeente": "Rotterdam",
-        "rmonr": "32923",
-        "soort": "rijksmonument",
-        "complex_naam": null,
-        "onderdelen_aantal": 1,
-        "onderdelen_op_terrein": 1,
-        "onderdelen_binnen_50m": 1,
-        "dichtstbij_m": 0.0,
-        "terrein_gekoppeld": true,
-        "beschermd_deel": "Begraafplaats"
-      },
-      {
         "nr": "1327",
         "naam": "Gemeentelijke begraafplaats Crooswijk",
         "plaats": "Rotterdam",
@@ -1377,8 +1362,23 @@
         "beschermd_deel": "Poortgebouw, drenkelingenhuis, wachtlokaal annex opzichterswoning, poortgebouw met hek, etc."
       },
       {
+        "nr": "4200",
+        "naam": "Joodse Begraafplaats Toepad",
+        "plaats": "Rotterdam",
+        "gemeente": "Rotterdam",
+        "rmonr": "32923",
+        "soort": "rijksmonument",
+        "complex_naam": null,
+        "onderdelen_aantal": 1,
+        "onderdelen_op_terrein": 1,
+        "onderdelen_binnen_50m": 1,
+        "dichtstbij_m": 0.0,
+        "terrein_gekoppeld": true,
+        "beschermd_deel": "Begraafplaats"
+      },
+      {
         "nr": "1326",
-        "naam": "NH Kerkhof Hillegersberg",
+        "naam": "Protestantse begraafplaats Hilligersberg",
         "plaats": "Rotterdam",
         "gemeente": "Rotterdam",
         "rmonr": "32898",
@@ -1408,7 +1408,7 @@
       },
       {
         "nr": "4115",
-        "naam": "Gemeentelijke Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats Schoonhoven",
         "plaats": "Schoonhoven",
         "gemeente": "Krimpenerwaard",
         "rmonr": "33540",
@@ -1438,7 +1438,7 @@
       },
       {
         "nr": "3000",
-        "naam": "Oude Algemene Begraafplaats",
+        "naam": "Algemene begraafplaats",
         "plaats": "Voorburg",
         "gemeente": "Leidschendam-Voorburg",
         "rmonr": "524448",
@@ -1453,7 +1453,7 @@
       },
       {
         "nr": "250",
-        "naam": "Hervormd kerkhof",
+        "naam": "Begraafplaats bij de Kleine Kerk",
         "plaats": "Voorhout",
         "gemeente": "Teylingen",
         "rmonr": "523429",
@@ -1468,7 +1468,7 @@
       },
       {
         "nr": "3393",
-        "naam": "St Laurentiuskerkhof",
+        "naam": "St Laurentius en de Moeder Gods kerkhof",
         "plaats": "Voorschoten",
         "gemeente": "Voorschoten",
         "rmonr": "515012",
@@ -1513,7 +1513,7 @@
       },
       {
         "nr": "1401",
-        "naam": "RK Kerkhof St. Willibrordus",
+        "naam": "Kerkhof St. Willibrordus en St. Jozef",
         "plaats": "Wassenaar",
         "gemeente": "Wassenaar",
         "rmonr": "524513",
@@ -1585,11 +1585,11 @@
         "aantal": 1
       },
       {
-        "tekst": "Begraafplaats, aula en hek",
+        "tekst": "Aanleg, toegangshek oude gedeelte, entreecomplex met dienstwoning en aula, toegangshek",
         "aantal": 1
       },
       {
-        "tekst": "Aanleg, toegangshek oude gedeelte, entreecomplex met dienstwoning en aula, toegangshek",
+        "tekst": "Begraafplaats, aula en hek",
         "aantal": 1
       },
       {
@@ -1703,7 +1703,7 @@
     },
     "dichtstbij": [
       {
-        "naam": "Algemene Begraafplaats Beukenhage",
+        "naam": "Algemene begraafplaats Beukenhage",
         "plaats": "'s-Gravenzande",
         "monument_naam": null,
         "distance_m": 15.2
@@ -1715,56 +1715,56 @@
         "distance_m": 32.3
       },
       {
-        "naam": "Gemeentelijke Begraafplaats Emaus",
+        "naam": "Gemeentelijke begraafplaats Emaus",
         "plaats": "Vlaardingen",
         "monument_naam": null,
         "distance_m": 32.7
       },
       {
-        "naam": "Gemeentelijke Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats",
         "plaats": "Ouddorp",
         "monument_naam": "De Zwaan",
         "distance_m": 35.5
       },
       {
-        "naam": "Gemeentelijke Begraafplaats Molenlande",
+        "naam": "Algemene begraafplaats Monster (Rustplaats Molenlande)",
         "plaats": "Monster",
         "monument_naam": null,
         "distance_m": 63.7
       },
       {
-        "naam": "Gemeentelijke Begraafplaats De Stoofweg",
+        "naam": "Begraafplaats Hellevoetsluis Stoofweg",
         "plaats": "Hellevoetsluis",
         "monument_naam": "Zeezicht",
         "distance_m": 73.2
       },
       {
-        "naam": "Kerkhof Onze Lieve Vrouw Hemelvaart",
+        "naam": "Kerkhof onze Lieve Vrouw Hemelvaart",
         "plaats": "Achthuizen",
         "monument_naam": null,
         "distance_m": 80.5
       },
       {
-        "naam": "NH Kerkhof Loosduinen",
+        "naam": "Abdijkerkhof",
         "plaats": "Den Haag",
         "monument_naam": "De Korenaer",
         "distance_m": 90.6
       },
       {
-        "naam": "RK Begraafplaats",
+        "naam": "Begraafplaats OLV Maria Hemelvaart",
         "plaats": "Oude-Tonge",
         "monument_naam": null,
         "distance_m": 118.2
       },
       {
-        "naam": "Gemeentelijk kerkhof met uitbreiding",
+        "naam": "Begraafplaats Goudriaan",
         "plaats": "Goudriaan",
         "monument_naam": null,
         "distance_m": 118.5
       }
     ],
     "verste": {
-      "naam": "Gemeentelijke Begraafplaats",
+      "naam": "Algemene begraafplaats",
       "plaats": "Strijensas",
       "monument_naam": "De Hoop",
       "distance_m": 7638.4
@@ -1779,7 +1779,7 @@
     },
     "dichtstbij": [
       {
-        "naam": "NH Kerkhof Hillegersberg",
+        "naam": "Protestantse begraafplaats Hilligersberg",
         "plaats": "Rotterdam",
         "monument_naam": null,
         "distance_m": 0.0
@@ -1791,31 +1791,31 @@
         "distance_m": 26.5
       },
       {
-        "naam": "NH Kerkhof Wassenaar",
+        "naam": "Kerkhof bij de Dorpskerk",
         "plaats": "Wassenaar",
         "monument_naam": null,
         "distance_m": 48.1
       },
       {
-        "naam": "Oud kerkhof",
+        "naam": "Begraafplaats Schelluinen Kerkplein",
         "plaats": "Schelluinen",
         "monument_naam": "Schelluinen",
         "distance_m": 56.8
       },
       {
-        "naam": "Begraafplaats",
+        "naam": "Gemeentelijke begraafplaats Koudekerk aan den Rijn",
         "plaats": "Koudekerk aan den Rijn",
         "monument_naam": null,
         "distance_m": 63.5
       },
       {
-        "naam": "Algemene Begraafplaats achter NH kerk",
+        "naam": "Gemeentelijke begraafplaats Rhoon",
         "plaats": "Rhoon",
         "monument_naam": "Kasteel Rhoon",
         "distance_m": 85.5
       },
       {
-        "naam": "Gemeentelijk kerkhof bij de NH kerk",
+        "naam": "Begraafplaats Nieuwkoop",
         "plaats": "Nieuwkoop",
         "monument_naam": null,
         "distance_m": 85.5
@@ -1833,7 +1833,7 @@
         "distance_m": 155.2
       },
       {
-        "naam": "Gemeentelijk kerkhof bij de NH Kerk",
+        "naam": "Algemene begraafplaats",
         "plaats": "Rijswijk",
         "monument_naam": null,
         "distance_m": 195.9
@@ -1861,7 +1861,7 @@
         "distance_m": 0.0
       },
       {
-        "naam": "St Petrus' Banden",
+        "naam": "RK Begraafplaats St Petrus' Banden",
         "plaats": "Den Haag",
         "monument_naam": null,
         "distance_m": 0.0
@@ -1873,13 +1873,13 @@
         "distance_m": 0.0
       },
       {
-        "naam": "NH Kerkhof",
+        "naam": "Hervormde begraafplaats",
         "plaats": "Rijnsburg",
         "monument_naam": null,
         "distance_m": 0.0
       },
       {
-        "naam": "NH Kerkhof bij de Grote kerk",
+        "naam": "Kerkhof bij de Grote kerk",
         "plaats": "Lisse",
         "monument_naam": null,
         "distance_m": 0.0
@@ -1891,19 +1891,19 @@
         "distance_m": 0.0
       },
       {
-        "naam": "Ned Herv kerkhof Oude Toren",
+        "naam": "Begraafplaats de Oude Toren",
         "plaats": "Warmond",
         "monument_naam": null,
         "distance_m": 0.0
       },
       {
-        "naam": "RK kerkhof De Goede Herder",
+        "naam": "Kerkhof De Goede Herder",
         "plaats": "Wassenaar",
         "monument_naam": null,
         "distance_m": 0.0
       },
       {
-        "naam": "NH Kerkhof",
+        "naam": "Protestantse begraafplaats",
         "plaats": "Zoeterwoude-Dorp",
         "monument_naam": null,
         "distance_m": 0.0
@@ -1916,7 +1916,7 @@
       }
     ],
     "verste": {
-      "naam": "Oude Algemene Begraafplaats",
+      "naam": "Oude begraafplaats",
       "plaats": "Zuid-Beijerland",
       "monument_naam": null,
       "distance_m": 5492.2
@@ -1931,22 +1931,22 @@
         "distance_m": 6.2
       },
       {
-        "naam": "Begraafplaats Gelkenes",
+        "naam": "Begraafplaats Groot-Ammers",
         "plaats": "Groot-Ammers",
         "distance_m": 13.6
       },
       {
-        "naam": "Gemeentelijke Begraafplaats",
+        "naam": "Algemene begraafplaats Wateringen",
         "plaats": "Wateringen",
         "distance_m": 27.6
       },
       {
-        "naam": "Ned Herv kerkhof Oude Toren",
+        "naam": "Begraafplaats de Oude Toren",
         "plaats": "Warmond",
         "distance_m": 46.9
       },
       {
-        "naam": "Militair Erehof achter de NH kerk",
+        "naam": "Militaire begraafplaats",
         "plaats": "Valkenburg",
         "distance_m": 65.4
       }
@@ -1956,7 +1956,7 @@
     "gedeeld_aantal": 2,
     "gemiddelde_afstand_m": 3.9,
     "verste": {
-      "naam": "St Bartholomeusbegraafplaats",
+      "naam": "R.K. Begraafplaats Nootdorp/Ypenburg",
       "plaats": "Nootdorp",
       "afstand_m": 153.61
     }
@@ -1998,7 +1998,7 @@
     ],
     "oudste": [
       {
-        "naam": "Kerkhof",
+        "naam": "Oude Begraafplaats",
         "plaats": "Piershil",
         "jaartal": 1524,
         "circa": false
@@ -2022,13 +2022,13 @@
         "circa": false
       },
       {
-        "naam": "Joodse Begraafplaats Scheveningen (gemengd)",
+        "naam": "Joodse Begraafplaats ‘s-Gravenhage",
         "plaats": "Den Haag",
         "jaartal": 1694,
         "circa": false
       },
       {
-        "naam": "Joodse Begraafplaats Oostzeedijk (gemengd)",
+        "naam": "Joodse Begraafplaats Oostzeedijk",
         "plaats": "Rotterdam",
         "jaartal": 1696,
         "circa": false
@@ -2040,19 +2040,19 @@
         "circa": false
       },
       {
-        "naam": "NH Kerkhof",
+        "naam": "Hervormde begraafplaats",
         "plaats": "Ter Heijde",
         "jaartal": 1720,
         "circa": false
       },
       {
-        "naam": "NH Kerkhof",
+        "naam": "Begraafplaats Vierpolders",
         "plaats": "Vierpolders",
         "jaartal": 1721,
         "circa": false
       },
       {
-        "naam": "Joodse Begraafplaats",
+        "naam": "Joodse begraafplaats",
         "plaats": "Katwijk aan den Rijn",
         "jaartal": 1758,
         "circa": false

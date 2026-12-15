@@ -471,13 +471,29 @@ def main() -> None:
         # bronnaam (feature["properties"]), dus die verandert hier niet door.
         props["plaats_kaart"] = props["plaats"]
         props["plaats"], props["plaats_spelling"] = officiele_plaats(props["plaats"])
+        # 2026-12-15: de juiste naam staat in kolom AL (Naam verordening), niet
+        # in kolom Naam; die oude Excel-naam blijft bewaard als `naam_excel_oud`
+        # (stond een dag als naam op de kaart, de viewer zoekt er ook op).
         props["naam_kaart"] = props["naam"]
         if excel_rij:
-            props["naam"] = excel_rij["naam"]
+            props["naam"] = excel_rij["naam_verordening"]
+        # Een bevestigde fout in de Excel-naam wordt hier hersteld, niet in de
+        # bron: `naam` in data/datering-correcties.json (met `naam_reden`). De
+        # naam zoals de Excel hem geeft blijft bewaard als `naam_excel`.
+        if correctie and correctie.get("naam"):
+            assert excel_rij, f"{props['id']}: naamcorrectie zonder Excel-rij"
+            props["naam_excel"] = props["naam"]
+            props["naam"] = correctie["naam"]
+            stats["met_naam_correctie"] = stats.get("met_naam_correctie", 0) + 1
+        props["naam_excel_oud"] = excel_rij["naam"] if excel_rij else None
+        # Denominatie uit de Excel (kolom Sign), ruwe waarde; plat zodat de
+        # viewer erop kan filteren. Akkoord domeinexpert 2026-12-15.
+        props["denominatie"] = excel_rij["denominatie"] if excel_rij else None
         props["excel"] = (
             {
                 "nr": excel_rij["nr"],
                 "koppeling": excel_via,
+                "naam_gewijzigd": excel_rij["naam_gewijzigd"],
                 "rijksmonument": excel_rij["rijksmonument"],
                 "rmonr": excel_rij["rmonr"],
                 "beschermd_deel": excel_rij["beschermd_deel"],
