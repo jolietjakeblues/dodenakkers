@@ -110,9 +110,10 @@
       "type": "Feature",
       "properties": {
         "id": "vd-boven-hardinxveld-oude-kerkhof",
-        "naam": "Oude kerkhof",
+        "naam": "NH Kerkhof",
         "plaats": "Boven-Hardinxveld",
         "status_vermeld": null,
+        "naam_bron": "Oude kerkhof",
         "plaats_kaart": "Boven-Hardinxveld"
       },
       "geometry": {

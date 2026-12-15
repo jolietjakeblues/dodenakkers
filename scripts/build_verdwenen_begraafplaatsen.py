@@ -64,6 +64,9 @@ KMZ_PATH = REPO_ROOT / "data" / "Verdwenen.kmz"
 # Nagestuurde kmz's met extra verdwenen punten (zelfde opzet als Verdwenen.kmz).
 AANVULLENDE_KMZS = [REPO_ROOT / "data" / "Wijzigingen 2026-12-14 Zuid-Holland.kmz"]
 AANVULLINGEN_CSV = REPO_ROOT / "data" / "verdwenen-aanvullingen.csv"
+# Bevestigde correcties op een naam uit de kmz (id, veld, oude_waarde,
+# nieuwe_waarde, reden, datum, bron). De id blijft die van de oude naam.
+CORRECTIES_CSV = REPO_ROOT / "data" / "verdwenen-correcties.csv"
 OUT_PATH = GENERATED_DIR / "verdwenen-begraafplaatsen.geojson"
 
 KML_NS = {"kml": "http://www.opengis.net/kml/2.2"}
@@ -156,6 +159,19 @@ def main() -> None:
     for punt in punten:
         punt["id"] = "vd-" + slug(f"{punt['plaats']} {punt['naam']}")
     assert len({p["id"] for p in punten}) == len(punten), "dubbele sleutel bij verdwenen begraafplaatsen"
+
+    # Naamcorrecties van de domeinexpert, NA het maken van de sleutel: de id
+    # (oude_kaarten.json, permalinks) blijft gelijk. De naam uit de kmz blijft
+    # bewaard als `naam_bron`. Een correctie die niet (meer) past is een fout.
+    per_id = {p["id"]: p for p in punten}
+    with CORRECTIES_CSV.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            assert r["veld"] == "naam", f"{CORRECTIES_CSV.name}: alleen het veld naam wordt ondersteund"
+            punt = per_id.get(r["id"])
+            assert punt is not None, f"{CORRECTIES_CSV.name}: onbekende id {r['id']}"
+            assert punt["naam"] == r["oude_waarde"], f"{r['id']}: naam is {punt['naam']!r}, verwacht {r['oude_waarde']!r}"
+            punt["naam_bron"] = punt["naam"]
+            punt["naam"] = r["nieuwe_waarde"]
 
     # Plaatsnaam in officiele spelling (BAG-woonplaatsen, scripts/plaatsnamen.py),
     # pas NA het maken van de sleutel: de id's (en daarmee oude_kaarten.json en
