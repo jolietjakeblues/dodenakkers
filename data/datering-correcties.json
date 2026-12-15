@@ -42,6 +42,8 @@
     "zh-0201": { "excel_nr": "3664" },
     "zh-0209": { "excel_nr": "2899" },
     "zh-0326": { "excel_nr": "2255" },
-    "zh-0416": { "excel_nr": "170" }
+    "zh-0416": { "excel_nr": "170" },
+    "zh-0363": { "naam": "Gemeentelijke begraafplaats Poortugaal", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." },
+    "zh-0132": { "naam": "Gemeentelijke begraafplaats Rhoon", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." }
   }
 }

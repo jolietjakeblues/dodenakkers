@@ -11,3 +11,6 @@ data/*.xlsx
 data/Voor Joop*.kmz
 # Ruwe levering in een eigen map (bv. data/data_14-12/): zelfde reden.
 data/data_*/
+overzicht-begraafplaatsen-website.xlsx
+data/generated/namen_kaart_excel.csv
+data/generated/namen_kaart_excel.csv
