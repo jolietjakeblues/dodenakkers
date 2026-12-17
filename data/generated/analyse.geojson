@@ -35433,7 +35433,7 @@
       "type": "Feature",
       "properties": {
         "id": "zh-0193",
-        "naam": "Begraafplaats Giessenburg C.M. van Houwelingenweg",
+        "naam": "Begraafplaats Giessenburg Kerkhoflaan",
         "plaats_origineel": "Giessenburg",
         "plaats": "Giessenburg",
         "geruimd": false,
@@ -35502,6 +35502,7 @@
         "plaats_kaart": "Giessenburg",
         "plaats_spelling": "bag",
         "naam_kaart": "NH begraafplaats",
+        "naam_excel": "Begraafplaats Giessenburg C.M. van Houwelingenweg",
         "naam_excel_oud": "vm. NH Begraafplaats",
         "denominatie": "Gem",
         "excel": {
@@ -35545,7 +35546,7 @@
       "type": "Feature",
       "properties": {
         "id": "zh-0194",
-        "naam": "Begraafplaats Giessenburg Kerkhoflaan",
+        "naam": "Begraafplaats Giessenburg C.M. van Houwelingenweg",
         "plaats_origineel": "Giessenburg",
         "plaats": "Giessenburg",
         "geruimd": false,
@@ -35599,6 +35600,7 @@
         "plaats_kaart": "Giessenburg",
         "plaats_spelling": "bag",
         "naam_kaart": "Gem. begraafplaats",
+        "naam_excel": "Begraafplaats Giessenburg Kerkhoflaan",
         "naam_excel_oud": "Gemeentelijke begraafplaats",
         "denominatie": "Gem",
         "excel": {
