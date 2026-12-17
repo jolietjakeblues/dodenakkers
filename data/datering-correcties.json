@@ -9,7 +9,7 @@
     "zh-0130": { "jaartal": 1960, "jaartal_circa": false },
     "zh-0279": { "jaartal": 1928, "jaartal_circa": false },
     "zh-0139": { "jaartal": 1842, "jaartal_circa": false },
-    "zh-0194": { "jaartal": 1977, "jaartal_circa": false },
+    "zh-0194": { "jaartal": 1977, "jaartal_circa": false, "naam": "Begraafplaats Giessenburg C.M. van Houwelingenweg", "naam_reden": "2026-12-17, wijzigingenlijst domeinexpert punt 26: in de Excel (kolom Naam verordening) zijn de namen van nr 1811 (bezoekadres C.M. van Houwelingweg) en nr 1815 (bezoekadres Kerkhoflaan) verwisseld." },
     "zh-0152": { "jaartal": 1984, "jaartal_circa": false },
     "zh-0372": { "jaartal": 1852, "jaartal_circa": false },
     "zh-0329": { "jaartal": 2015, "jaartal_circa": false },
@@ -44,6 +44,7 @@
     "zh-0326": { "excel_nr": "2255" },
     "zh-0416": { "excel_nr": "170" },
     "zh-0363": { "naam": "Gemeentelijke begraafplaats Poortugaal", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." },
-    "zh-0132": { "naam": "Gemeentelijke begraafplaats Rhoon", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." }
+    "zh-0132": { "naam": "Gemeentelijke begraafplaats Rhoon", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." },
+    "zh-0193": { "naam": "Begraafplaats Giessenburg Kerkhoflaan", "naam_reden": "2026-12-17, wijzigingenlijst domeinexpert punt 26: in de Excel (kolom Naam verordening) zijn de namen van nr 1811 (bezoekadres C.M. van Houwelingweg) en nr 1815 (bezoekadres Kerkhoflaan) verwisseld." }
   }
 }
