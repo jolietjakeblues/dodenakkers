@@ -486,6 +486,181 @@
       }
     ]
   },
+  "kroonjuwelen": {
+    "totaal": 17,
+    "pct": 3.8,
+    "gebieden": [
+      {
+        "nummer": "I",
+        "naam": "Landgoed Keukenhof en omgeving",
+        "begraafplaatsen": [
+          {
+            "naam": "Begraafplaats Duinhof",
+            "plaats": "Lisse",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "II",
+        "naam": "Kagerplassen en molens",
+        "begraafplaatsen": [
+          {
+            "naam": "Algemene begraafplaats Kaag",
+            "plaats": "Kaag",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "III",
+        "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+        "begraafplaatsen": [
+          {
+            "naam": "Algemene begraafplaats Noorthey",
+            "plaats": "Leidschendam",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Gemeentelijke begraafplaats Rosenburgh",
+            "plaats": "Voorschoten",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Algemene begraafplaats Persijnhof",
+            "plaats": "Wassenaar",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Familiebegraafplaats Van Ommeren",
+            "plaats": "Wassenaar",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Joodse Begraafplaats",
+            "plaats": "Wassenaar",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Kerkhof De Goede Herder",
+            "plaats": "Wassenaar",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Urngraf Hazelhoff Roelfsema",
+            "plaats": "Wassenaar",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "IV",
+        "naam": "Weipoort",
+        "begraafplaatsen": []
+      },
+      {
+        "nummer": "V",
+        "naam": "Aarlanderveen",
+        "begraafplaatsen": [
+          {
+            "naam": "Begraafplaats HH Petrus en Paulus",
+            "plaats": "Aarlanderveen",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Gemeentelijke begraafplaats Aarlanderveen",
+            "plaats": "Aarlanderveen",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Kerkhof",
+            "plaats": "Aarlanderveen",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "VI",
+        "naam": "Meije",
+        "begraafplaatsen": [
+          {
+            "naam": "Onze Lieve Vrouw Geboortebegraafplaats",
+            "plaats": "Bodegraven",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "VII",
+        "naam": "Oude Hollandse Waterlinie en Wierickerschans",
+        "begraafplaatsen": []
+      },
+      {
+        "nummer": "VIII",
+        "naam": "Vlietlanden / Duifpolder / Negenhuizen",
+        "begraafplaatsen": []
+      },
+      {
+        "nummer": "IX",
+        "naam": "Middengebied Krimpenerwaard",
+        "begraafplaatsen": [
+          {
+            "naam": "Gemeentelijke begraafplaats Berkenwoude",
+            "plaats": "Berkenwoude",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Oude Gemeentelijke begraafplaats Berkenwoude",
+            "plaats": "Berkenwoude",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "X",
+        "naam": "Panorama Kinderdijk",
+        "begraafplaatsen": []
+      },
+      {
+        "nummer": "XII",
+        "naam": "Schurvelingengebied",
+        "begraafplaatsen": [
+          {
+            "naam": "Gemeentelijke begraafplaats",
+            "plaats": "Ouddorp",
+            "deels": true,
+            "aandeel_binnen": 0.113
+          },
+          {
+            "naam": "Gemeentelijke begraafplaats Kleistee",
+            "plaats": "Ouddorp",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ]
+      },
+      {
+        "nummer": "XIII",
+        "naam": "Polder de Biesbosch",
+        "begraafplaatsen": []
+      }
+    ]
+  },
   "rijksmonumenten": {
     "gemiddeld_binnen_100m": 2.41,
     "meeste_binnen_100m": [

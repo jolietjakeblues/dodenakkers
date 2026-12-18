@@ -44,6 +44,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "data" / "generated"
 RCE_DIR = REPO_ROOT / "data" / "rce"
 PDOK_DIR = REPO_ROOT / "data" / "pdok"
+KROONJUWELEN_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson"
 
 # 100m was de eerste werkhypothese (sectie 18 van de briefing); de viewer
 # heeft nu een schuifregelaar (stappen van 50m) zodat de domeinexpert zelf kan
@@ -117,6 +118,34 @@ def load_features(path: Path) -> list[dict]:
 
 def to_rd_geom(feature: dict):
     return transform(to_rd, shape(feature["geometry"]))
+
+
+def classify_kroonjuweel(terrain_rd, kroon_index: STRtree, kroonjuwelen: list[dict], kroon_geoms: list):
+    """Kroonjuwelen cultureel erfgoed (CHS Provincie Zuid-Holland, 2026-12-18):
+    in welk gebied ligt het terrein? Zelfde indeling als bij de beschermde
+    gezichten (within / intersects / none). Alleen feitelijke overlap: een
+    terrein dat er net buiten ligt telt niet mee. `aandeel_binnen` bewaart hoe
+    groot de overlap is, zodat een randgeval herkenbaar blijft."""
+    matches = []
+    best = "none"
+    for i in kroon_index.query(terrain_rd):
+        geom = kroon_geoms[i]
+        if not terrain_rd.intersects(geom):
+            continue
+        aandeel = terrain_rd.intersection(geom).area / terrain_rd.area if terrain_rd.area else 0.0
+        relation = "within" if terrain_rd.within(geom) else "intersects"
+        props = kroonjuwelen[i]["properties"]
+        matches.append(
+            {
+                "nummer": props.get("Nummer"),
+                "naam": props.get("Naam"),
+                "relation": relation,
+                "aandeel_binnen": round(aandeel, 3),
+            }
+        )
+        if relation == "within" or best == "none":
+            best = relation
+    return best, matches
 
 
 def classify_gezicht(terrain_rd, gezichten_index: STRtree, gezichten: list[dict], gezichten_geoms: list):
@@ -312,6 +341,7 @@ def main() -> None:
     rijksmonumenten_all = load_features(RCE_DIR / "rijksmonumenten.geojson")
     archeologisch = load_features(RCE_DIR / "archeologische-rijksmonumenten.geojson")
     gemeenten = load_features(PDOK_DIR / "gemeenten-zuid-holland.geojson")
+    kroonjuwelen = load_features(KROONJUWELEN_PATH)
     datering_path = GENERATED_DIR / "datering.geojson"
     datering = load_features(datering_path) if datering_path.exists() else []
     datering_correcties = (
@@ -335,6 +365,9 @@ def main() -> None:
     datering_geoms = [to_rd_geom(f) for f in datering]
 
     gezichten_index = STRtree(gezichten_geoms)
+    # buffer(0): een enkele provinciale polygoon is niet geldig zoals geleverd
+    kroon_geoms = [to_rd_geom(f).buffer(0) for f in kroonjuwelen]
+    kroon_index = STRtree(kroon_geoms)
     arch_index = STRtree(arch_geoms)
     rm_index = STRtree(rm_geoms)
     gemeenten_index = STRtree(gemeenten_geoms)
@@ -382,6 +415,7 @@ def main() -> None:
         terrain_rd = to_rd_geom(feature)
 
         in_gezicht, gezicht_matches = classify_gezicht(terrain_rd, gezichten_index, gezichten, gezichten_geoms)
+        in_kroonjuweel, kroonjuweel_matches = classify_kroonjuweel(terrain_rd, kroon_index, kroonjuwelen, kroon_geoms)
         arch_relations = classify_archeologie(terrain_rd, arch_index, archeologisch, arch_geoms)
         arch_nearest = nearest_archeologie(terrain_rd, arch_index, archeologisch, arch_geoms)
         arch_nabij = archeologie_nabij(terrain_rd, arch_index, archeologisch, arch_geoms)
@@ -448,6 +482,8 @@ def main() -> None:
         props["gemeente"] = gemeente
         props["in_beschermd_gezicht"] = in_gezicht
         props["beschermd_gezicht_relaties"] = gezicht_matches
+        props["in_kroonjuweel"] = in_kroonjuweel
+        props["kroonjuweel_relaties"] = kroonjuweel_matches
         props["archeologische_rm_count"] = len(arch_relations)
         props["archeologische_rm_relations"] = arch_relations
         props["archeologische_rm_nearest"] = arch_nearest
@@ -515,6 +551,8 @@ def main() -> None:
     print(f"{len(out_features)} begraafplaatsen geanalyseerd -> {out_path}")
     print(f"  binnen beschermd gezicht: {stats['within_gezicht']}")
     print(f"  overlapt beschermd gezicht (intersects): {stats['intersects_gezicht']}")
+    in_kj = [f["properties"]["in_kroonjuweel"] for f in out_features]
+    print(f"  in een kroonjuweel (CHS provincie): {in_kj.count('within')} geheel, {in_kj.count('intersects')} deels")
     print(f"  overlapt archeologisch rijksmonument: {stats['met_archeologie']}")
     print(f"  rijksmonument binnen 100m: {stats['met_rijksmonument_100m']}")
     print(f"  rijksmonument binnen {RM_NEARBY_BUFFER_M}m (opgeslagen bereik voor de schuifregelaar): {stats['met_rijksmonument_250m']}")
@@ -601,7 +639,8 @@ def write_audit(features: list[dict], stats: dict, skipped_null_aard: int) -> No
         "## Gegenereerde bestanden",
         "",
         "- `data/generated/analyse.geojson` - `begraafplaatsen.geojson` verrijkt met "
-        "`in_beschermd_gezicht`, `beschermd_gezicht_relaties`, `archeologische_rm_*` en `rijksmonument_*`.",
+        "`in_beschermd_gezicht`, `beschermd_gezicht_relaties`, `in_kroonjuweel`, `kroonjuweel_relaties`, "
+        "`archeologische_rm_*` en `rijksmonument_*`.",
         "",
         "## Open punten",
         "",

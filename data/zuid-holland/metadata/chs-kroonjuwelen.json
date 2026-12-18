@@ -1,0 +1,8 @@
+{
+  "source": "Provincie Zuid-Holland, Cultuurhistorische Hoofdstructuur (CHS)",
+  "viewer": "https://apps.vertigisstudio.com/web/?app=9f054461f565485086e16b91240c01e3",
+  "endpoint": "https://geodata.zuid-holland.nl/geoserver/cultuur/wfs",
+  "layer": "cultuur:CHS_BELEID_KROONJUWELEN",
+  "retrieved_at": "2026-12-18T11:17:02.657488+00:00",
+  "aantal_features": 12
+}

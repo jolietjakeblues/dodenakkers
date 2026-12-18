@@ -44,7 +44,7 @@ Geen overlap (dus niet in `archeologische_rm_relations`), maar wel de dichtstbij
 
 ## Gegenereerde bestanden
 
-- `data/generated/analyse.geojson` - `begraafplaatsen.geojson` verrijkt met `in_beschermd_gezicht`, `beschermd_gezicht_relaties`, `archeologische_rm_*` en `rijksmonument_*`.
+- `data/generated/analyse.geojson` - `begraafplaatsen.geojson` verrijkt met `in_beschermd_gezicht`, `beschermd_gezicht_relaties`, `in_kroonjuweel`, `kroonjuweel_relaties`, `archeologische_rm_*` en `rijksmonument_*`.
 
 ## Open punten
 

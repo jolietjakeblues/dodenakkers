@@ -37,6 +37,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -172,6 +174,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -291,6 +295,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -415,6 +421,8 @@
         "gemeente": "Alblasserdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -627,6 +635,15 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "V",
+            "naam": "Aarlanderveen",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -757,6 +774,15 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "V",
+            "naam": "Aarlanderveen",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -869,6 +895,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -1117,6 +1145,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -1315,6 +1345,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -1483,6 +1515,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -1863,6 +1897,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -2073,6 +2109,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -2293,6 +2331,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -2473,6 +2513,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -2635,6 +2677,8 @@
             "relation": "intersects"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -2993,6 +3037,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -3355,6 +3401,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -3475,6 +3523,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -3767,6 +3817,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4048,6 +4100,8 @@
         "gemeente": "Dordrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4316,6 +4370,8 @@
         "gemeente": "Dordrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4464,6 +4520,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4635,6 +4693,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4759,6 +4819,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -4900,6 +4962,8 @@
         "gemeente": "Gorinchem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5050,6 +5114,8 @@
         "gemeente": "Gorinchem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5256,6 +5322,8 @@
         "gemeente": "Gorinchem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5463,6 +5531,8 @@
         "gemeente": "Gorinchem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5560,6 +5630,8 @@
         "gemeente": "Hillegom",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5733,6 +5805,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -5880,6 +5954,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6037,6 +6113,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6198,6 +6276,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6319,6 +6399,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6494,6 +6576,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6684,6 +6768,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -6824,6 +6910,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7035,6 +7123,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7174,6 +7264,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7359,6 +7451,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7483,6 +7577,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7663,6 +7759,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -7859,6 +7957,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -8020,6 +8120,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -8124,6 +8226,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -8255,6 +8359,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -9158,6 +9264,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -9394,6 +9502,8 @@
         "gemeente": "Leiden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -9580,6 +9690,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -9980,6 +10092,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10204,6 +10318,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10348,6 +10464,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10445,6 +10563,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10606,6 +10726,15 @@
         "gemeente": "Lisse",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "I",
+            "naam": "Landgoed Keukenhof en omgeving",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10727,6 +10856,8 @@
         "gemeente": "Lisse",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -10866,6 +10997,8 @@
         "gemeente": "Lisse",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -11043,6 +11176,8 @@
         "gemeente": "Lisse",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -11220,6 +11355,8 @@
         "gemeente": "Maassluis",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -11332,6 +11469,8 @@
         "gemeente": "Maassluis",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -11522,6 +11661,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12186,6 +12327,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12291,6 +12434,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12424,6 +12569,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12537,6 +12684,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12650,6 +12799,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12811,6 +12962,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -12924,6 +13077,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13021,6 +13176,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13158,6 +13315,8 @@
         "gemeente": "Oegstgeest",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13302,6 +13461,8 @@
         "gemeente": "Oegstgeest",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13440,6 +13601,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13537,6 +13700,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13687,6 +13852,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13815,6 +13982,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -13997,6 +14166,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14155,6 +14326,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14274,6 +14447,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14425,6 +14600,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14522,6 +14699,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14635,6 +14814,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14819,6 +15000,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -14952,6 +15135,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -15201,6 +15386,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -15341,6 +15528,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -15446,6 +15635,8 @@
         "gemeente": "Schiedam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -15574,6 +15765,8 @@
         "gemeente": "Schiedam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -15734,6 +15927,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -16680,6 +16875,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -17380,6 +17577,8 @@
             "relation": "intersects"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -17872,6 +18071,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18079,6 +18280,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18249,6 +18452,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18346,6 +18551,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18496,6 +18703,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18777,6 +18986,8 @@
         "gemeente": "Vlaardingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -18889,6 +19100,8 @@
             "relation": "intersects"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -19100,6 +19313,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -19220,6 +19435,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -19337,6 +19554,15 @@
             "naam": "Landgoederenzone Wassenaar-Voorschoten-Leidschendam-Voorburg",
             "gezicht_uri": "https://linkeddata.cultureelerfgoed.nl/cho-kennis/id/gezicht/10134591",
             "relation": "within"
+          }
+        ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
           }
         ],
         "archeologische_rm_count": 0,
@@ -19512,6 +19738,15 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -19674,6 +19909,15 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -19828,6 +20072,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20003,6 +20249,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20356,6 +20604,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20489,6 +20739,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20610,6 +20862,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20759,6 +21013,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -20908,6 +21164,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21017,6 +21275,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21174,6 +21434,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21377,6 +21639,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21602,6 +21866,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21699,6 +21965,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -21899,6 +22167,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -22059,6 +22329,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -22190,6 +22462,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -22599,6 +22873,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -22787,6 +23063,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23011,6 +23289,8 @@
         "gemeente": "Zoeterwoude",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23116,6 +23396,8 @@
         "gemeente": "Zoeterwoude",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23335,6 +23617,8 @@
         "gemeente": "Dordrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23455,6 +23739,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23556,6 +23842,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23720,6 +24008,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -23940,6 +24230,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24060,6 +24352,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24191,6 +24485,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24296,6 +24592,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24448,6 +24746,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24756,6 +25056,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -24921,6 +25223,8 @@
         "gemeente": "Albrandswaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -25034,6 +25338,8 @@
         "gemeente": "Albrandswaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -25284,6 +25590,8 @@
         "gemeente": "Delft",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -25381,6 +25689,8 @@
         "gemeente": "Delft",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -25510,6 +25820,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -25614,6 +25926,8 @@
             "relation": "intersects"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -26543,6 +26857,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -27372,6 +27688,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -27485,6 +27803,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -27682,6 +28002,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -27835,6 +28157,8 @@
         "gemeente": "Zoeterwoude",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -27987,6 +28311,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -28127,6 +28453,8 @@
         "gemeente": "Zoetermeer",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -28511,6 +28839,8 @@
         "gemeente": "Zoetermeer",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -28644,6 +28974,8 @@
         "gemeente": "Zoetermeer",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -28825,6 +29157,8 @@
         "gemeente": "Zoetermeer",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -28962,6 +29296,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29067,6 +29403,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29244,6 +29582,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29349,6 +29689,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29506,6 +29848,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29661,6 +30005,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29758,6 +30104,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -29875,6 +30223,8 @@
         "gemeente": "Hillegom",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30000,6 +30350,8 @@
         "gemeente": "Hillegom",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30161,6 +30513,8 @@
         "gemeente": "Hillegom",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30306,6 +30660,8 @@
         "gemeente": "Lisse",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30483,6 +30839,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30596,6 +30954,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30797,6 +31157,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -30968,6 +31330,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31099,6 +31463,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31234,6 +31600,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31363,6 +31731,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31562,6 +31932,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31659,6 +32031,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31756,6 +32130,8 @@
         "gemeente": "Gouda",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -31916,6 +32292,8 @@
         "gemeente": "Gouda",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32051,6 +32429,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32292,6 +32672,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32425,6 +32807,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32568,6 +32952,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32705,6 +33091,8 @@
         "gemeente": "Leiderdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32861,6 +33249,8 @@
         "gemeente": "Leiderdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -32965,6 +33355,8 @@
         "gemeente": "Leiderdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33157,6 +33549,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33286,6 +33680,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33407,6 +33803,8 @@
         "gemeente": "Ridderkerk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33576,6 +33974,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33696,6 +34096,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33824,6 +34226,15 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -33941,6 +34352,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34050,6 +34463,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34187,6 +34602,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34288,6 +34705,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34412,6 +34831,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34541,6 +34962,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34707,6 +35130,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -34859,6 +35284,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35048,6 +35475,8 @@
         "gemeente": "Gorinchem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35157,6 +35586,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35281,6 +35712,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35464,6 +35897,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35577,6 +36012,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35687,6 +36124,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35846,6 +36285,8 @@
         "gemeente": "Hardinxveld-Giessendam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -35955,6 +36396,8 @@
         "gemeente": "Hardinxveld-Giessendam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36052,6 +36495,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36165,6 +36610,8 @@
         "gemeente": "Krimpen aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36370,6 +36817,8 @@
         "gemeente": "Krimpen aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36541,6 +36990,8 @@
         "gemeente": "Capelle aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36654,6 +37105,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36780,6 +37233,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -36897,6 +37352,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37041,6 +37498,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37145,6 +37604,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37384,6 +37845,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37521,6 +37984,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37633,6 +38098,15 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "VI",
+            "naam": "Meije",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37742,6 +38216,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -37916,6 +38392,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38175,6 +38653,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38332,6 +38812,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38482,6 +38964,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38603,6 +39087,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38732,6 +39218,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38851,6 +39339,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -38964,6 +39454,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39094,6 +39586,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39211,6 +39705,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39340,6 +39836,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39457,6 +39955,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39669,6 +40169,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39766,6 +40268,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39878,6 +40382,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -39987,6 +40493,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -40114,6 +40622,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -40288,6 +40798,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -40498,6 +41010,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -40936,6 +41450,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41089,6 +41605,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41269,6 +41787,8 @@
         "gemeente": "Delft",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41524,6 +42044,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41645,6 +42167,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41774,6 +42298,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -41913,6 +42439,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42014,6 +42542,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42141,6 +42671,8 @@
         "gemeente": "Rijswijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42463,6 +42995,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42568,6 +43102,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42673,6 +43209,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -42879,6 +43417,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43066,6 +43606,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43171,6 +43713,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43512,6 +44056,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43693,6 +44239,8 @@
         "gemeente": "Nieuwkoop",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43790,6 +44338,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -43975,6 +44525,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44119,6 +44671,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44224,6 +44778,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44393,6 +44949,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44542,6 +45100,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44639,6 +45199,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44751,6 +45313,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -44906,6 +45470,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45003,6 +45569,8 @@
         "gemeente": "Pijnacker-Nootdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45136,6 +45704,8 @@
         "gemeente": "Pijnacker-Nootdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45315,6 +45885,8 @@
         "gemeente": "Pijnacker-Nootdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45443,6 +46015,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45658,6 +46232,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45755,6 +46331,8 @@
         "gemeente": "Pijnacker-Nootdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -45959,6 +46537,8 @@
         "gemeente": "Pijnacker-Nootdorp",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -46085,6 +46665,8 @@
         "gemeente": "Teylingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -46260,6 +46842,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -46477,6 +47061,8 @@
         "gemeente": "Oegstgeest",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -46624,6 +47210,8 @@
         "gemeente": "Voorschoten",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -46758,6 +47346,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47082,6 +47672,8 @@
         "gemeente": "Voorschoten",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47194,6 +47786,8 @@
         "gemeente": "Oegstgeest",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47311,6 +47905,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47430,6 +48026,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47591,6 +48189,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47727,6 +48327,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47832,6 +48434,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -47929,6 +48533,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48202,6 +48808,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48311,6 +48919,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48416,6 +49026,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48536,6 +49148,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48633,6 +49247,15 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "II",
+            "naam": "Kagerplassen en molens",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48759,6 +49382,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -48880,6 +49505,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49036,6 +49663,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49169,6 +49798,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49274,6 +49905,8 @@
         "gemeente": "Ridderkerk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49386,6 +50019,8 @@
         "gemeente": "Ridderkerk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49575,6 +50210,8 @@
         "gemeente": "Hendrik-Ido-Ambacht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49713,6 +50350,8 @@
         "gemeente": "Hendrik-Ido-Ambacht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -49865,6 +50504,8 @@
         "gemeente": "Papendrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50006,6 +50647,8 @@
         "gemeente": "Dordrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50139,6 +50782,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50248,6 +50893,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50369,6 +51016,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50466,6 +51115,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50595,6 +51246,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50700,6 +51353,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -50817,6 +51472,8 @@
         "gemeente": "Leidschendam-Voorburg",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51096,6 +51753,15 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51201,6 +51867,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51380,6 +52048,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51557,6 +52227,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51662,6 +52334,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51827,6 +52501,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -51988,6 +52664,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52089,6 +52767,8 @@
         "gemeente": "Waddinxveen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52246,6 +52926,8 @@
         "gemeente": "Waddinxveen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52347,6 +53029,8 @@
         "gemeente": "Waddinxveen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52448,6 +53132,8 @@
         "gemeente": "Gouda",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52705,6 +53391,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52810,6 +53498,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -52919,6 +53609,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53054,6 +53746,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53191,6 +53885,15 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "V",
+            "naam": "Aarlanderveen",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53353,6 +54056,15 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "intersects",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "XII",
+            "naam": "Schurvelingengebied",
+            "relation": "intersects",
+            "aandeel_binnen": 0.113
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53498,6 +54210,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53718,6 +54432,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53823,6 +54539,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -53924,6 +54642,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54029,6 +54749,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54149,6 +54871,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54278,6 +55002,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54390,6 +55116,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54511,6 +55239,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54628,6 +55358,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54737,6 +55469,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54850,6 +55584,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -54967,6 +55703,15 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "IX",
+            "naam": "Middengebied Krimpenerwaard",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55130,6 +55875,15 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "IX",
+            "naam": "Middengebied Krimpenerwaard",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55235,6 +55989,8 @@
         "gemeente": "Maassluis",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55332,6 +56088,8 @@
         "gemeente": "Maassluis",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55460,6 +56218,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55586,6 +56346,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -55961,6 +56723,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56192,6 +56956,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56352,6 +57118,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56477,6 +57245,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56752,6 +57522,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56864,6 +57636,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -56977,6 +57751,8 @@
         "gemeente": "Hardinxveld-Giessendam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57155,6 +57931,8 @@
         "gemeente": "Sliedrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57276,6 +58054,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57416,6 +58196,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57561,6 +58343,8 @@
         "gemeente": "Katwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57694,6 +58478,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57791,6 +58577,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57896,6 +58684,8 @@
         "gemeente": "Vlaardingen",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -57997,6 +58787,8 @@
         "gemeente": "Schiedam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58174,6 +58966,8 @@
         "gemeente": "Schiedam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58286,6 +59080,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58431,6 +59227,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58563,6 +59361,8 @@
             "relation": "intersects"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58732,6 +59532,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -58898,6 +59700,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59047,6 +59851,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59188,6 +59994,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59353,6 +60161,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59528,6 +60338,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59685,6 +60497,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59830,6 +60644,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -59939,6 +60755,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60076,6 +60894,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60177,6 +60997,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60370,6 +61192,8 @@
         "gemeente": "Albrandswaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60584,6 +61408,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60729,6 +61555,8 @@
         "gemeente": "Capelle aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -60949,6 +61777,8 @@
         "gemeente": "Capelle aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61062,6 +61892,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61207,6 +62039,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61308,6 +62142,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61412,6 +62248,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61552,6 +62390,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61707,6 +62547,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61819,6 +62661,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -61932,6 +62776,8 @@
         "gemeente": "Zuidplas",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62128,6 +62974,8 @@
         "gemeente": "Alphen aan den Rijn",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62263,6 +63111,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62448,6 +63298,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62637,6 +63489,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62734,6 +63588,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -62889,6 +63745,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63024,6 +63882,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63149,6 +64009,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63278,6 +64140,8 @@
         "gemeente": "Lansingerland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63383,6 +64247,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63521,6 +64387,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63630,6 +64498,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63779,6 +64649,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -63908,6 +64780,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64033,6 +64907,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64145,6 +65021,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64335,6 +65213,15 @@
             "naam": "Landgoederenzone Wassenaar-Voorschoten-Leidschendam-Voorburg",
             "gezicht_uri": "https://linkeddata.cultureelerfgoed.nl/cho-kennis/id/gezicht/10134591",
             "relation": "within"
+          }
+        ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
           }
         ],
         "archeologische_rm_count": 0,
@@ -64571,6 +65458,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64668,6 +65557,8 @@
         "gemeente": "Krimpen aan den IJssel",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64813,6 +65704,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -64996,6 +65889,8 @@
         "gemeente": "Barendrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -65161,6 +66056,8 @@
         "gemeente": "Barendrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -65368,6 +66265,8 @@
         "gemeente": "Barendrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -65547,6 +66446,8 @@
         "gemeente": "Zwijndrecht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -65703,6 +66604,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -65836,6 +66739,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66019,6 +66924,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66190,6 +67097,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66386,6 +67295,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66507,6 +67418,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66612,6 +67525,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66709,6 +67624,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66818,6 +67735,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -66927,6 +67846,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67032,6 +67953,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67173,6 +68096,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67306,6 +68231,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67483,6 +68410,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67616,6 +68545,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -67720,6 +68651,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -68006,6 +68939,8 @@
         "gemeente": "Noordwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -68209,6 +69144,8 @@
         "gemeente": "'s-Gravenhage",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -68432,6 +69369,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -68560,6 +69499,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -70017,6 +70958,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -70172,6 +71115,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -70399,6 +71344,8 @@
         "gemeente": "Nissewaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -70572,6 +71519,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -70797,6 +71746,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -71116,6 +72067,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -71343,6 +72296,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -71509,6 +72464,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -71670,6 +72627,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -71794,6 +72753,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -72135,6 +73096,8 @@
         "gemeente": "Krimpenerwaard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -72389,6 +73352,8 @@
         "gemeente": "Midden-Delfland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -72569,6 +73534,15 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -72716,6 +73690,8 @@
         "gemeente": "Bodegraven-Reeuwijk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -72901,6 +73877,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -73373,6 +74351,8 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -73541,6 +74521,8 @@
         "gemeente": "Ridderkerk",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -73861,6 +74843,8 @@
         "gemeente": "Hendrik-Ido-Ambacht",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -73989,6 +74973,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74108,6 +75094,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74221,6 +75209,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74446,6 +75436,8 @@
         "gemeente": "Kaag en Braassem",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74555,6 +75547,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74691,6 +75685,8 @@
         "gemeente": "Hoeksche Waard",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -74926,6 +75922,15 @@
         "gemeente": "Goeree-Overflakkee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "within",
+        "kroonjuweel_relaties": [
+          {
+            "nummer": "XII",
+            "naam": "Schurvelingengebied",
+            "relation": "within",
+            "aandeel_binnen": 1.0
+          }
+        ],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75039,6 +76044,8 @@
         "gemeente": "Schiedam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75136,6 +76143,8 @@
         "gemeente": "Voorschoten",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75325,6 +76334,8 @@
         "gemeente": "Molenlanden",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75485,6 +76496,8 @@
         "gemeente": "Westland",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75642,6 +76655,8 @@
         "gemeente": "Voorne aan Zee",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -75843,6 +76858,8 @@
         "gemeente": "Rotterdam",
         "in_beschermd_gezicht": "none",
         "beschermd_gezicht_relaties": [],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {
@@ -76011,6 +77028,8 @@
             "relation": "within"
           }
         ],
+        "in_kroonjuweel": "none",
+        "kroonjuweel_relaties": [],
         "archeologische_rm_count": 0,
         "archeologische_rm_relations": [],
         "archeologische_rm_nearest": {

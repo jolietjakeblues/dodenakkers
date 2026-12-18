@@ -62,6 +62,10 @@ FILES_TO_COPY = [
         SITE_DIR / "data" / "zuid-holland" / "chs-archeologie-provinciaal-belang.geojson",
     ),
     (
+        REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson",
+        SITE_DIR / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson",
+    ),
+    (
         REPO_ROOT / "images" / "Dodenakkers-logo-68015ff5.webp",
         SITE_DIR / "images" / "Dodenakkers-logo-68015ff5.webp",
     ),
