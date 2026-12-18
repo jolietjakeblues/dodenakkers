@@ -31,6 +31,9 @@ const DATA = {
   // geen bbox-rand-effect (wens van de opdrachtgever, 2026-08-27, na het vinden van
   // https://data.overheid.nl/dataset/32677).
   chsArcheologie: "../data/zuid-holland/chs-archeologie-provinciaal-belang.geojson",
+  // Lazy, klein (12 gebieden, ~50KB): kroonjuwelen cultureel erfgoed uit
+  // dezelfde provinciale CHS (scripts/fetch_chs_kroonjuwelen.py, 2026-12-18).
+  kroonjuwelen: "../data/zuid-holland/chs-kroonjuwelen.geojson",
   // Lazy, klein (99 punten): eigen KMZ van de domeinexpert met verdwenen begraafplaatsen
   // (data/Verdwenen.kmz, scripts/build_verdwenen_begraafplaatsen.py), wens
   // van de opdrachtgever (2026-08-27) nadat de domeinexpert de KMZ deelde.
@@ -340,6 +343,19 @@ function denominatieLabel(p) {
   return p.denominatie ? DENOMINATIE_LABELS[p.denominatie] || p.denominatie : null;
 }
 
+// Kroonjuwelen cultureel erfgoed (CHS Provincie Zuid-Holland) waarin het
+// terrein ligt, zie classify_kroonjuweel() in scripts/analyse_spatial.py.
+// In het MapLibre-klikpopup is de lijst een JSON-tekst, in de resultatenlijst
+// een array. Ligt een terrein er maar deels in, dan staat het aandeel erbij.
+function kroonjuweelTekst(p) {
+  const relaties =
+    typeof p.kroonjuweel_relaties === "string" ? JSON.parse(p.kroonjuweel_relaties || "[]") : p.kroonjuweel_relaties || [];
+  if (!relaties.length) return "nee";
+  return relaties
+    .map((r) => `${r.nummer} ${r.naam}${r.relation === "within" ? "" : ` (deels, ${Math.round(r.aandeel_binnen * 100)}% van het terrein)`}`)
+    .join(", ");
+}
+
 async function loadJson(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
@@ -517,6 +533,75 @@ async function main() {
     map.on("mouseleave", "chs-archeologie-fill", () => (map.getCanvas().style.cursor = ""));
     chsArcheologieLoaded = true;
     statusEl.textContent = `${chsArcheologie.features.length} archeologische terreinen van provinciaal belang geladen.`;
+  });
+
+  // --- Kroonjuwelen cultureel erfgoed (lazy, 12 gebieden) -- Provincie
+  // Zuid-Holland CHS, wens van de opdrachtgever 2026-12-18. Grote gebieden
+  // waar begraafplaatsen IN liggen: de laag komt daarom onder de terreinen
+  // (voor gezichten-fill) en een klik opent alleen het gebiedspopup als er
+  // op die plek geen begraafplaats of ingang ligt (anders twee popups
+  // over elkaar).
+  let kroonjuwelenLoaded = false;
+  document.getElementById("toggle-kroonjuwelen").addEventListener("change", async (e) => {
+    updateLegendActivity();
+    syncUrl();
+    if (!e.target.checked) {
+      if (kroonjuwelenLoaded) {
+        map.setLayoutProperty("kroonjuwelen-fill", "visibility", "none");
+        map.setLayoutProperty("kroonjuwelen-outline", "visibility", "none");
+      }
+      return;
+    }
+    if (kroonjuwelenLoaded) {
+      map.setLayoutProperty("kroonjuwelen-fill", "visibility", "visible");
+      map.setLayoutProperty("kroonjuwelen-outline", "visibility", "visible");
+      return;
+    }
+    statusEl.textContent = "Kroonjuwelen laden…";
+    const kroonjuwelen = await loadJson(DATA.kroonjuwelen);
+    const onder = map.getLayer("gezichten-fill") ? "gezichten-fill" : undefined;
+    map.addSource("kroonjuwelen", { type: "geojson", data: kroonjuwelen });
+    map.addLayer(
+      {
+        id: "kroonjuwelen-fill",
+        type: "fill",
+        source: "kroonjuwelen",
+        // #a61e4d (donker karmijn): eigen kleur naast paars (gezichten),
+        // olijfgeel (CHS-archeologie) en blauwgroen (onderzoeksgebieden);
+        // doorgetrokken dikke lijn, de gezichten zijn gestreept.
+        paint: { "fill-color": "#a61e4d", "fill-opacity": 0.1 },
+      },
+      onder
+    );
+    map.addLayer(
+      {
+        id: "kroonjuwelen-outline",
+        type: "line",
+        source: "kroonjuwelen",
+        paint: { "line-color": "#a61e4d", "line-width": 2.5 },
+      },
+      onder
+    );
+    map.on("click", "kroonjuwelen-fill", (ev) => {
+      const bovenliggend = ["terrein-fill", "ingangen-punt"].filter((id) => map.getLayer(id));
+      if (map.queryRenderedFeatures(ev.point, { layers: bovenliggend }).length) return;
+      const p = ev.features[0].properties;
+      const topgebied = /\(topgebied (.*)\)$/.exec(p.Naam_lang || "");
+      new maplibregl.Popup({ maxWidth: "360px" })
+        .setLngLat(ev.lngLat)
+        .setHTML(
+          popupHtml(`Kroonjuweel ${p.Nummer}: ${p.Naam}`, [
+            ["Topgebied", topgebied ? topgebied[1] : null],
+            ["Beschrijving", p.Beschrijving],
+            ["Bron", "Provincie Zuid-Holland, Cultuurhistorische Hoofdstructuur"],
+          ])
+        )
+        .addTo(map);
+    });
+    map.on("mouseenter", "kroonjuwelen-fill", () => (map.getCanvas().style.cursor = "pointer"));
+    map.on("mouseleave", "kroonjuwelen-fill", () => (map.getCanvas().style.cursor = ""));
+    kroonjuwelenLoaded = true;
+    statusEl.textContent = `${kroonjuwelen.features.length} kroonjuwelen cultureel erfgoed geladen.`;
   });
 
   // --- Verdwenen begraafplaatsen (lazy, klein: 99 punten) -- eigen KMZ
@@ -842,6 +927,7 @@ async function main() {
           ["Periode", datering ? datering.periode : null],
           ...excelBeschermingRegels(p),
           ["Beschermd gezicht", p.in_beschermd_gezicht === "none" ? "nee" : gezichtNamen],
+          ["Kroonjuweel (provincie)", kroonjuweelTekst(p)],
           [
             "Archeologisch rijksmonument",
             archRelaties.length
@@ -1033,7 +1119,7 @@ async function main() {
   //   valt onder geen van beide opties.
   const STATUS_FILTER_IDS = ["filter-niet-geruimd", "filter-geruimd"];
   const GEMEENTELIJK_FILTER_IDS = ["filter-gemeentelijk-ja", "filter-gemeentelijk-nee"];
-  const HERITAGE_FILTER_IDS = ["filter-gezicht", "filter-archeologie", "filter-rijksmonument"];
+  const HERITAGE_FILTER_IDS = ["filter-gezicht", "filter-kroonjuweel", "filter-archeologie", "filter-rijksmonument"];
   const FILTER_IDS = [...STATUS_FILTER_IDS, ...GEMEENTELIJK_FILTER_IDS, ...HERITAGE_FILTER_IDS];
   const STATUS_FILTER_EXPR = {
     "filter-niet-geruimd": ["==", ["get", "geruimd"], false],
@@ -1075,6 +1161,7 @@ async function main() {
       "filter-gemeentelijk-ja": (p) => p.gemeentelijk_monument === true,
       "filter-gemeentelijk-nee": (p) => p.gemeentelijk_monument === false,
       "filter-gezicht": (p) => p.in_beschermd_gezicht !== "none",
+      "filter-kroonjuweel": (p) => p.in_kroonjuweel !== "none",
       "filter-archeologie": (p) => p.archeologische_rm_count > 0,
       "filter-rijksmonument": (p) => (p.rijksmonument_relations || []).some((r) => r.distance_m <= rmThreshold),
     };
@@ -1167,6 +1254,7 @@ async function main() {
               ["Jaartal", p.datering && p.datering.jaartal ? (p.datering.jaartal_circa ? `circa ${p.datering.jaartal}` : String(p.datering.jaartal)) : null],
               ["Periode", p.datering ? p.datering.periode : null],
               ...excelBeschermingRegels(p),
+              ["Kroonjuweel (provincie)", kroonjuweelTekst(p)],
             ])
           )
           .addTo(map);
@@ -1202,6 +1290,7 @@ async function main() {
       clauses.push(gemeentelijkExprs.length === 1 ? gemeentelijkExprs[0] : ["any", ...gemeentelijkExprs]);
     }
     if (activeHeritageIds.includes("filter-gezicht")) clauses.push(["!=", ["get", "in_beschermd_gezicht"], "none"]);
+    if (activeHeritageIds.includes("filter-kroonjuweel")) clauses.push(["!=", ["get", "in_kroonjuweel"], "none"]);
     if (activeHeritageIds.includes("filter-archeologie")) clauses.push([">", ["get", "archeologische_rm_count"], 0]);
     if (activeHeritageIds.includes("filter-rijksmonument")) {
       const ids = idsWithRijksmonumentWithin(begraafplaatsen, rmThreshold);
@@ -1371,6 +1460,7 @@ async function main() {
     "toggle-monumenten-alle": "monalle",
     "toggle-onderzoeksgebieden": "arch",
     "toggle-chs-archeologie": "chsarch",
+    "toggle-kroonjuwelen": "kroon",
     "toggle-verdwenen": "verdwenen",
   };
   // De twee monumenten-aard-sub-toggles staan standaard AAN (index.html) --
@@ -1389,7 +1479,7 @@ async function main() {
   };
   const STATUS_CODES = { "filter-niet-geruimd": "ng", "filter-geruimd": "g" };
   const GEMEENTELIJK_CODES = { "filter-gemeentelijk-ja": "gj", "filter-gemeentelijk-nee": "gn" };
-  const HERITAGE_CODES = { "filter-gezicht": "gz", "filter-archeologie": "ar", "filter-rijksmonument": "rm" };
+  const HERITAGE_CODES = { "filter-gezicht": "gz", "filter-kroonjuweel": "kj", "filter-archeologie": "ar", "filter-rijksmonument": "rm" };
   const DATERING_CODES = {
     "filter-datering-me": "me",
     "filter-datering-voor1829": "v1829",

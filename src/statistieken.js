@@ -151,6 +151,27 @@ async function main() {
     groupNodes(s.per_gemeente, "Gemeente")
   );
 
+  // --- Kroonjuwelen cultureel erfgoed (CHS Provincie Zuid-Holland) ---
+  renderSection(
+    document.getElementById("stats-kroonjuwelen"),
+    "Kroonjuwelen cultureel erfgoed (provincie)",
+    "Twaalf gebieden die de provincie Zuid-Holland in haar Cultuurhistorische Hoofdstructuur als topgebied aanwijst. Geteld is feitelijke overlap van het terrein met het gebied.",
+    [
+      kv([["Begraafplaatsen in een kroonjuweel", `${fmt(s.kroonjuwelen.totaal)} (${s.kroonjuwelen.pct}%)`]]),
+      table(
+        ["Nr.", "Kroonjuweel", "Aantal", "Begraafplaatsen"],
+        s.kroonjuwelen.gebieden.map((g) => [
+          g.nummer,
+          g.naam,
+          fmt(g.begraafplaatsen.length),
+          g.begraafplaatsen
+            .map((b) => `${b.naam}, ${plaatsNaam(b.plaats)}${b.deels ? ` (deels, ${Math.round(b.aandeel_binnen * 100)}%)` : ""}`)
+            .join("; "),
+        ])
+      ),
+    ]
+  );
+
   // --- Beschermd gezicht ---
   renderSection(
     document.getElementById("stats-gezicht"),

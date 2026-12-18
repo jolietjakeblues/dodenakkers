@@ -44,6 +44,7 @@ from excel_koppeling import load_excel_rijen, plaats_sleutel
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "data" / "generated"
 RCE_DIR = REPO_ROOT / "data" / "rce"
+KROONJUWELEN_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson"
 OUT_PATH = GENERATED_DIR / "statistieken.json"
 COMPLEXEN_JSON = RCE_DIR / "complexen.json"
 
@@ -418,11 +419,42 @@ def main() -> None:
 
     datering = datering_stats(begraafplaatsen)
 
+    # --- Kroonjuwelen cultureel erfgoed (CHS Provincie Zuid-Holland) ---
+    # Alle twaalf gebieden in de tabel, ook die zonder begraafplaats: een nul
+    # is hier een uitkomst, geen ontbrekend gegeven.
+    in_kroonjuweel = [f["properties"] for f in begraafplaatsen if f["properties"]["in_kroonjuweel"] != "none"]
+    kroonjuwelen = {
+        "totaal": len(in_kroonjuweel),
+        "pct": round(100 * len(in_kroonjuweel) / n, 1),
+        "gebieden": [
+            {
+                "nummer": k["properties"]["Nummer"],
+                "naam": k["properties"]["Naam"],
+                "begraafplaatsen": sorted(
+                    (
+                        {
+                            "naam": p["naam"],
+                            "plaats": p["plaats"],
+                            "deels": r["relation"] != "within",
+                            "aandeel_binnen": r["aandeel_binnen"],
+                        }
+                        for p in in_kroonjuweel
+                        for r in p["kroonjuweel_relaties"]
+                        if r["nummer"] == k["properties"]["Nummer"]
+                    ),
+                    key=lambda x: (x["plaats"].lower(), x["naam"].lower()),
+                ),
+            }
+            for k in load(KROONJUWELEN_PATH)
+        ],
+    }
+
     stats = {
         "basis": basis,
         "per_plaats": per_plaats,
         "per_gemeente": per_gemeente,
         "beschermd_gezicht": beschermd_gezicht,
+        "kroonjuwelen": kroonjuwelen,
         "rijksmonumenten": rijksmonumenten_stats,
         "begraafplaats_als_rijksmonument": begraafplaats_als_rijksmonument,
         "beschermd_volgens_excel": beschermd_volgens_excel(begraafplaatsen),
