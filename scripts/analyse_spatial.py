@@ -34,7 +34,7 @@ from pathlib import Path
 
 from pyproj import Transformer
 from shapely.geometry import Point, shape, mapping
-from shapely.ops import transform
+from shapely.ops import transform, unary_union
 from shapely.strtree import STRtree
 
 from excel_koppeling import koppel_terreinen, load_excel_rijen
@@ -45,6 +45,10 @@ GENERATED_DIR = REPO_ROOT / "data" / "generated"
 RCE_DIR = REPO_ROOT / "data" / "rce"
 PDOK_DIR = REPO_ROOT / "data" / "pdok"
 KROONJUWELEN_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson"
+# Drie gebiedslagen van de provincie (scripts/fetch_chs_gebieden.py, 2026-12-21)
+OUDE_KERNEN_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-oude-kernen.geojson"
+WATERSNOOD_1953_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-watersnood-1953.geojson"
+WERELDERFGOED_PATH = REPO_ROOT / "data" / "zuid-holland" / "werelderfgoed.geojson"
 
 # 100m was de eerste werkhypothese (sectie 18 van de briefing); de viewer
 # heeft nu een schuifregelaar (stappen van 50m) zodat de domeinexpert zelf kan
@@ -146,6 +150,42 @@ def classify_kroonjuweel(terrain_rd, kroon_index: STRtree, kroonjuwelen: list[di
         if relation == "within" or best == "none":
             best = relation
     return best, matches
+
+
+def classify_vlak(terrain_rd, vlak_rd):
+    """Ligt het terrein in een gebied zonder eigen naam (oude kernen, overstroomd
+    gebied 1953)? `vlak_rd` is de vereniging van alle vlakken van die laag.
+    Geeft (within / intersects / none, aandeel van het terrein dat erin ligt)."""
+    if not terrain_rd.intersects(vlak_rd):
+        return "none", 0.0
+    aandeel = terrain_rd.intersection(vlak_rd).area / terrain_rd.area if terrain_rd.area else 0.0
+    return ("within" if terrain_rd.within(vlak_rd) else "intersects"), round(aandeel, 3)
+
+
+def classify_werelderfgoed(terrain_rd, index: STRtree, features: list[dict], geoms: list):
+    """Werelderfgoed (UNESCO): per overlappend gebied naam en zone. `zone` is de
+    ruwe waarde van de bron: "property" (het werelderfgoed zelf) of
+    "bufferzone" (de beschermende zone eromheen) -- dat verschil is wezenlijk
+    en blijft daarom altijd zichtbaar."""
+    matches = []
+    for i in index.query(terrain_rd):
+        geom = geoms[i]
+        if not terrain_rd.intersects(geom):
+            continue
+        props = features[i]["properties"]
+        matches.append(
+            {
+                "naam": props.get("naam"),
+                "zone": props.get("zone"),
+                "relation": "within" if terrain_rd.within(geom) else "intersects",
+                "aandeel_binnen": round(terrain_rd.intersection(geom).area / terrain_rd.area, 3) if terrain_rd.area else 0.0,
+            }
+        )
+    matches.sort(key=lambda m: (m["zone"] != "property", m["naam"] or ""))
+    if not matches:
+        return "none", matches
+    # "property" als het terrein (deels) in het werelderfgoed zelf ligt, anders "bufferzone"
+    return ("property" if any(m["zone"] == "property" for m in matches) else "bufferzone"), matches
 
 
 def classify_gezicht(terrain_rd, gezichten_index: STRtree, gezichten: list[dict], gezichten_geoms: list):
@@ -368,6 +408,11 @@ def main() -> None:
     # buffer(0): een enkele provinciale polygoon is niet geldig zoals geleverd
     kroon_geoms = [to_rd_geom(f).buffer(0) for f in kroonjuwelen]
     kroon_index = STRtree(kroon_geoms)
+    oude_kernen_rd = unary_union([to_rd_geom(f).buffer(0) for f in load_features(OUDE_KERNEN_PATH)])
+    watersnood_rd = unary_union([to_rd_geom(f).buffer(0) for f in load_features(WATERSNOOD_1953_PATH)])
+    werelderfgoed = load_features(WERELDERFGOED_PATH)
+    werelderfgoed_geoms = [to_rd_geom(f).buffer(0) for f in werelderfgoed]
+    werelderfgoed_index = STRtree(werelderfgoed_geoms)
     arch_index = STRtree(arch_geoms)
     rm_index = STRtree(rm_geoms)
     gemeenten_index = STRtree(gemeenten_geoms)
@@ -416,6 +461,11 @@ def main() -> None:
 
         in_gezicht, gezicht_matches = classify_gezicht(terrain_rd, gezichten_index, gezichten, gezichten_geoms)
         in_kroonjuweel, kroonjuweel_matches = classify_kroonjuweel(terrain_rd, kroon_index, kroonjuwelen, kroon_geoms)
+        in_oude_kern, oude_kern_aandeel = classify_vlak(terrain_rd, oude_kernen_rd)
+        in_overstroomd, overstroomd_aandeel = classify_vlak(terrain_rd, watersnood_rd)
+        in_werelderfgoed, werelderfgoed_matches = classify_werelderfgoed(
+            terrain_rd, werelderfgoed_index, werelderfgoed, werelderfgoed_geoms
+        )
         arch_relations = classify_archeologie(terrain_rd, arch_index, archeologisch, arch_geoms)
         arch_nearest = nearest_archeologie(terrain_rd, arch_index, archeologisch, arch_geoms)
         arch_nabij = archeologie_nabij(terrain_rd, arch_index, archeologisch, arch_geoms)
@@ -484,6 +534,14 @@ def main() -> None:
         props["beschermd_gezicht_relaties"] = gezicht_matches
         props["in_kroonjuweel"] = in_kroonjuweel
         props["kroonjuweel_relaties"] = kroonjuweel_matches
+        props["in_oude_kern"] = in_oude_kern
+        props["oude_kern_aandeel"] = oude_kern_aandeel
+        # Let op: de bronlaag dekt alleen Goeree-Overflakkee. "none" buiten dat
+        # eiland betekent dus "niet in de laag", niet "bleef droog in 1953".
+        props["in_overstroomd_1953"] = in_overstroomd
+        props["overstroomd_1953_aandeel"] = overstroomd_aandeel
+        props["in_werelderfgoed"] = in_werelderfgoed
+        props["werelderfgoed_relaties"] = werelderfgoed_matches
         props["archeologische_rm_count"] = len(arch_relations)
         props["archeologische_rm_relations"] = arch_relations
         props["archeologische_rm_nearest"] = arch_nearest
@@ -553,6 +611,11 @@ def main() -> None:
     print(f"  overlapt beschermd gezicht (intersects): {stats['intersects_gezicht']}")
     in_kj = [f["properties"]["in_kroonjuweel"] for f in out_features]
     print(f"  in een kroonjuweel (CHS provincie): {in_kj.count('within')} geheel, {in_kj.count('intersects')} deels")
+    for veld, label in (("in_oude_kern", "in een oude stads- of dorpskern"), ("in_overstroomd_1953", "in overstroomd gebied 1953 (alleen Goeree-Overflakkee)")):
+        w = [f["properties"][veld] for f in out_features]
+        print(f"  {label}: {w.count('within')} geheel, {w.count('intersects')} deels")
+    w = [f["properties"]["in_werelderfgoed"] for f in out_features]
+    print(f"  werelderfgoed: {w.count('property')} in het werelderfgoed zelf, {w.count('bufferzone')} alleen in een bufferzone")
     print(f"  overlapt archeologisch rijksmonument: {stats['met_archeologie']}")
     print(f"  rijksmonument binnen 100m: {stats['met_rijksmonument_100m']}")
     print(f"  rijksmonument binnen {RM_NEARBY_BUFFER_M}m (opgeslagen bereik voor de schuifregelaar): {stats['met_rijksmonument_250m']}")
@@ -640,6 +703,7 @@ def write_audit(features: list[dict], stats: dict, skipped_null_aard: int) -> No
         "",
         "- `data/generated/analyse.geojson` - `begraafplaatsen.geojson` verrijkt met "
         "`in_beschermd_gezicht`, `beschermd_gezicht_relaties`, `in_kroonjuweel`, `kroonjuweel_relaties`, "
+        "`in_oude_kern`, `in_overstroomd_1953`, `in_werelderfgoed`, `werelderfgoed_relaties`, "
         "`archeologische_rm_*` en `rijksmonument_*`.",
         "",
         "## Open punten",

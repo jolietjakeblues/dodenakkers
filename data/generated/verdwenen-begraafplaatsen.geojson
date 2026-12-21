@@ -11,6 +11,10 @@
         "naam": "Algemene begraafplaats",
         "plaats": "Alphen aan den Rijn",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Alphen aan den Rijn"
       },
       "geometry": {
@@ -28,6 +32,10 @@
         "naam": "Gem. begraafplaats Lage Zijde",
         "plaats": "Alphen aan den Rijn",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Alphen aan den Rijn"
       },
       "geometry": {
@@ -45,6 +53,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Blankenburg",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Blankenburg"
       },
       "geometry": {
@@ -62,6 +74,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Bleiswijk",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Bleiswijk"
       },
       "geometry": {
@@ -79,6 +95,10 @@
         "naam": "Oud gem. kerkhof",
         "plaats": "Bleskensgraaf",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Bleskensgraaf"
       },
       "geometry": {
@@ -96,6 +116,10 @@
         "naam": "NH kerkhof",
         "plaats": "Boskoop",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Boskoop"
       },
       "geometry": {
@@ -113,6 +137,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Boven-Hardinxveld",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "naam_bron": "Oude kerkhof",
         "plaats_kaart": "Boven-Hardinxveld"
       },
@@ -131,6 +159,10 @@
         "naam": "St. Pieterskerkhof",
         "plaats": "Brielle",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Brielle"
       },
       "geometry": {
@@ -148,6 +180,10 @@
         "naam": "Hervormde begraafplaats",
         "plaats": "Charlois",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Charlois"
       },
       "geometry": {
@@ -165,6 +201,10 @@
         "naam": "Heilige Geestkerkhof",
         "plaats": "Delft",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Delft"
       },
       "geometry": {
@@ -182,6 +222,10 @@
         "naam": "Kerkhof Broerhuisstraat",
         "plaats": "Delft",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Delft"
       },
       "geometry": {
@@ -199,6 +243,10 @@
         "naam": "Kloosterkerkhof Bagijnen",
         "plaats": "Delft",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Delft"
       },
       "geometry": {
@@ -216,6 +264,10 @@
         "naam": "Nieuwe kerkhof",
         "plaats": "Delft",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Delft"
       },
       "geometry": {
@@ -233,6 +285,10 @@
         "naam": "Pestkerkhof",
         "plaats": "Delft",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Delft"
       },
       "geometry": {
@@ -250,6 +306,10 @@
         "naam": "Begraafplaats Dolhuis",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -267,6 +327,10 @@
         "naam": "Kerkhof Agnietenklooster",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -284,6 +348,10 @@
         "naam": "Kerkhof Barbaraklooster",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -301,6 +369,10 @@
         "naam": "Kerkhof Grote kerk",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -318,6 +390,10 @@
         "naam": "Kloosterkerkhof",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -335,6 +411,10 @@
         "naam": "Noorderkerkhof",
         "plaats": "Den Haag",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Den Haag"
       },
       "geometry": {
@@ -352,6 +432,10 @@
         "naam": "Grote kerkhof",
         "plaats": "Dordrecht",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dordrecht"
       },
       "geometry": {
@@ -369,6 +453,10 @@
         "naam": "Joodse begraafplaats",
         "plaats": "Dordrecht",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dordrecht"
       },
       "geometry": {
@@ -386,6 +474,10 @@
         "naam": "Kerkhof Minderbroedersklooster",
         "plaats": "Dordrecht",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dordrecht"
       },
       "geometry": {
@@ -403,6 +495,10 @@
         "naam": "Kloosterbegraafplaats Amstelwijck",
         "plaats": "Dordrecht",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dordrecht"
       },
       "geometry": {
@@ -420,6 +516,10 @@
         "naam": "Nieuwe kerkhof",
         "plaats": "Dordrecht",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dordrecht"
       },
       "geometry": {
@@ -437,6 +537,10 @@
         "naam": "NH kerkhof en begraafplaats",
         "plaats": "Dubbeldam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Dubbeldam"
       },
       "geometry": {
@@ -454,6 +558,10 @@
         "naam": "NH kerkhof",
         "plaats": "Giessenburg",
         "status_vermeld": "verdwenen",
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Giessenburg"
       },
       "geometry": {
@@ -471,6 +579,15 @@
         "naam": "Oude kerkhof",
         "plaats": "Gorinchem",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [
+          {
+            "naam": "Hollandse Waterlinies",
+            "zone": "property"
+          }
+        ],
+        "kroonjuweel": [],
         "plaats_kaart": "Gorinchem"
       },
       "geometry": {
@@ -488,6 +605,10 @@
         "naam": "Joodse begraafplaats",
         "plaats": "Gouda",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Gouda"
       },
       "geometry": {
@@ -505,6 +626,10 @@
         "naam": "Kerkhof Bloemendaal",
         "plaats": "Gouda",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Gouda"
       },
       "geometry": {
@@ -522,6 +647,10 @@
         "naam": "Oude joodse begraafplaats",
         "plaats": "Gouda",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Gouda"
       },
       "geometry": {
@@ -539,6 +668,10 @@
         "naam": "Oude kerkhof",
         "plaats": "Gouda",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Gouda"
       },
       "geometry": {
@@ -556,6 +689,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Goudswaard",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Goudswaard"
       },
       "geometry": {
@@ -573,6 +710,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Groot-Ammers",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Groot Ammers"
       },
       "geometry": {
@@ -590,6 +731,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Hardinxveld-Giessendam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hardinxveld-Giessendam"
       },
       "geometry": {
@@ -607,6 +752,10 @@
         "naam": "Begraafplaats De Struyten",
         "plaats": "Hellevoetsluis",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hellevoetsluis"
       },
       "geometry": {
@@ -624,6 +773,10 @@
         "naam": "Het Franse graf",
         "plaats": "Hellevoetsluis",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hellevoetsluis"
       },
       "geometry": {
@@ -641,6 +794,10 @@
         "naam": "Kloosterbegraafplaats Uithof Oosthoek",
         "plaats": "Hellevoetsluis",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hellevoetsluis"
       },
       "geometry": {
@@ -658,6 +815,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Hellevoetsluis",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hellevoetsluis"
       },
       "geometry": {
@@ -675,6 +836,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Herkingen",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": true,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Herkingen"
       },
       "geometry": {
@@ -692,6 +857,10 @@
         "naam": "Katholieke kerkhof",
         "plaats": "Hoogmade",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hoogmade"
       },
       "geometry": {
@@ -709,6 +878,10 @@
         "naam": "NH kerkhof",
         "plaats": "Hoogmade",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hoogmade"
       },
       "geometry": {
@@ -726,6 +899,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Hoogvliet",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Hoogvliet"
       },
       "geometry": {
@@ -743,6 +920,10 @@
         "naam": "NH kerkhof",
         "plaats": "Krimpen aan de Lek",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Krimpen aan de Lek"
       },
       "geometry": {
@@ -760,6 +941,10 @@
         "naam": "Armenbegraafplaats Blauwe Bolwerk",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -777,6 +962,10 @@
         "naam": "Armenbegraafplaats Grote Bolwerk",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -794,6 +983,10 @@
         "naam": "Begijnkerkhof",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -811,6 +1004,10 @@
         "naam": "Begraafplaats Papagaaiebolwerk (Marepoort)",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -828,6 +1025,10 @@
         "naam": "Begraafplaats op het Rijnsburger Bolwerk",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -845,6 +1046,10 @@
         "naam": "Joodse armenbegraafplaats",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -862,6 +1067,10 @@
         "naam": "Kerkhof Hooglandse kerk",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -879,6 +1088,10 @@
         "naam": "Oude begraafplaats Pesthuis",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -896,6 +1109,10 @@
         "naam": "Oude joodse begraafplaats",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -913,6 +1130,10 @@
         "naam": "Pieterskerkhof",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -930,6 +1151,10 @@
         "naam": "Vrouwekerkhof",
         "plaats": "Leiden",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Leiden"
       },
       "geometry": {
@@ -947,6 +1172,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Lekkerkerk",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Lekkerkerk"
       },
       "geometry": {
@@ -964,6 +1193,10 @@
         "naam": "Joodse begraafplats",
         "plaats": "Maassluis",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Maassluis"
       },
       "geometry": {
@@ -981,6 +1214,10 @@
         "naam": "Oud kerkhof",
         "plaats": "Maassluis",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Maassluis"
       },
       "geometry": {
@@ -998,6 +1235,10 @@
         "naam": "Oude RK begraafplaats",
         "plaats": "Maassluis",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Maassluis"
       },
       "geometry": {
@@ -1015,6 +1256,10 @@
         "naam": "NH kerkhof",
         "plaats": "Melissant",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Melissant"
       },
       "geometry": {
@@ -1032,6 +1277,10 @@
         "naam": "NH kerkhof",
         "plaats": "Moerkapelle",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Moerkapelle"
       },
       "geometry": {
@@ -1049,6 +1298,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Monster",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Monster"
       },
       "geometry": {
@@ -1066,6 +1319,10 @@
         "naam": "Algemene begraafplaats",
         "plaats": "Naaldwijk",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Naaldwijk"
       },
       "geometry": {
@@ -1083,6 +1340,10 @@
         "naam": "Eerste gemeentelijke begraafplaats",
         "plaats": "Nieuw-Lekkerland",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Nieuw-Lekkerland"
       },
       "geometry": {
@@ -1100,6 +1361,10 @@
         "naam": "NH kerkhof",
         "plaats": "Nieuw-Lekkerland",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Nieuw-Lekkerland"
       },
       "geometry": {
@@ -1117,6 +1382,10 @@
         "naam": "NH Kerkhof",
         "plaats": "Nieuwenhoorn",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Nieuwenhoorn"
       },
       "geometry": {
@@ -1134,6 +1403,10 @@
         "naam": "NH kerkhof",
         "plaats": "Nieuwpoort",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Nieuwpoort"
       },
       "geometry": {
@@ -1151,6 +1424,10 @@
         "naam": "Begraafplaats Johannes Stichting",
         "plaats": "Nieuwveen",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Nieuwveen"
       },
       "geometry": {
@@ -1168,6 +1445,10 @@
         "naam": "Algemene begraafplaats",
         "plaats": "Noordwijkerhout",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Noordwijkerhout"
       },
       "geometry": {
@@ -1185,6 +1466,10 @@
         "naam": "NH kerkhof",
         "plaats": "Numansdorp",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Numansdorp"
       },
       "geometry": {
@@ -1202,6 +1487,10 @@
         "naam": "RK begraafplaats",
         "plaats": "Oude Wetering",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Oude Wetering"
       },
       "geometry": {
@@ -1219,6 +1508,10 @@
         "naam": "Kerkhof",
         "plaats": "Papendrecht",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Papendrecht"
       },
       "geometry": {
@@ -1236,6 +1529,10 @@
         "naam": "Eerste RK Kerkhof",
         "plaats": "Poeldijk",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Poeldijk"
       },
       "geometry": {
@@ -1253,6 +1550,10 @@
         "naam": "NH kerkhof",
         "plaats": "Rockanje",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rockanje"
       },
       "geometry": {
@@ -1270,6 +1571,10 @@
         "naam": "Bombazijnen kerkhof",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1287,6 +1592,10 @@
         "naam": "Joodse begraafplaats",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1304,6 +1613,10 @@
         "naam": "Kerkhof Begijnenhof",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1321,6 +1634,10 @@
         "naam": "Kerkhof van Schoonderloo",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1338,6 +1655,10 @@
         "naam": "NH Begraafplaats Delfshaven",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1355,6 +1676,10 @@
         "naam": "NH begraafplaats",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1372,6 +1697,10 @@
         "naam": "NH kerkhof Overschie",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1389,6 +1718,10 @@
         "naam": "Pestkerkhof",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1406,6 +1739,10 @@
         "naam": "Portugees-Israelitische begraafplaats",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1423,6 +1760,10 @@
         "naam": "Portugees-Joodse begraafplaats Crooswijk",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1440,6 +1781,10 @@
         "naam": "RK begraafplaats St. Antonius Abt",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1457,6 +1802,10 @@
         "naam": "Sint Laurenskerkhof",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1474,6 +1823,10 @@
         "naam": "Zuiderkerkhof",
         "plaats": "Rotterdam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Rotterdam"
       },
       "geometry": {
@@ -1491,6 +1844,10 @@
         "naam": "Joodse begraafplaats",
         "plaats": "Schiedam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Schiedam"
       },
       "geometry": {
@@ -1508,6 +1865,10 @@
         "naam": "Oude gem. begraafplaats",
         "plaats": "Schiedam",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Schiedam"
       },
       "geometry": {
@@ -1525,6 +1886,10 @@
         "naam": "St. Janskerkhof",
         "plaats": "Schiedam",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Schiedam"
       },
       "geometry": {
@@ -1542,6 +1907,10 @@
         "naam": "Oude algemene begraafplaats",
         "plaats": "Sliedrecht",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Sliedrecht"
       },
       "geometry": {
@@ -1559,6 +1928,10 @@
         "naam": "Oude kerkhof",
         "plaats": "Sliedrecht",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Sliedrecht"
       },
       "geometry": {
@@ -1576,6 +1949,10 @@
         "naam": "NH kerkhof",
         "plaats": "Stolwijk",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Stolwijk"
       },
       "geometry": {
@@ -1593,6 +1970,10 @@
         "naam": "NH kerkhof",
         "plaats": "Strijen",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Strijen"
       },
       "geometry": {
@@ -1610,6 +1991,10 @@
         "naam": "Kerkhof bij Grote Kerk",
         "plaats": "Vlaardingen",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Vlaardingen"
       },
       "geometry": {
@@ -1627,6 +2012,10 @@
         "naam": "Oude kerkhof",
         "plaats": "Waarder",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Waarder"
       },
       "geometry": {
@@ -1644,6 +2033,15 @@
         "naam": "Oorlogsbegraafplaats Schouwweg",
         "plaats": "Wassenaar",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [
+          {
+            "nummer": "III",
+            "naam": "Landgoederenzone Wassenaar / Voorschoten / Leidschendam"
+          }
+        ],
         "plaats_kaart": "Wassenaar"
       },
       "geometry": {
@@ -1661,6 +2059,10 @@
         "naam": "Kerkhof",
         "plaats": "Wateringen",
         "status_vermeld": null,
+        "in_oude_kern": true,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Wateringen"
       },
       "geometry": {
@@ -1678,6 +2080,10 @@
         "naam": "Onze Lieve Vrouw Onbevlekt Ontvangen (kloosterbegraafplaats)",
         "plaats": "Zoeterwoude-Rijndijk",
         "status_vermeld": null,
+        "in_oude_kern": false,
+        "in_overstroomd_1953": false,
+        "werelderfgoed": [],
+        "kroonjuweel": [],
         "plaats_kaart": "Zoeterwoude-Rijndijk"
       },
       "geometry": {

@@ -45,6 +45,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "data" / "generated"
 RCE_DIR = REPO_ROOT / "data" / "rce"
 KROONJUWELEN_PATH = REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson"
+WERELDERFGOED_PATH = REPO_ROOT / "data" / "zuid-holland" / "werelderfgoed.geojson"
 OUT_PATH = GENERATED_DIR / "statistieken.json"
 COMPLEXEN_JSON = RCE_DIR / "complexen.json"
 
@@ -449,12 +450,88 @@ def main() -> None:
         ],
     }
 
+    # --- Drie gebiedslagen van de provincie (2026-12-21) ---
+    props_alle = [f["properties"] for f in begraafplaatsen]
+    verdwenen = [f["properties"] for f in load(GENERATED_DIR / "verdwenen-begraafplaatsen.geojson")]
+
+    def naam_plaats(p: dict) -> dict:
+        return {"naam": p["naam"], "plaats": p["plaats"]}
+
+    in_kern = [p for p in props_alle if p["in_oude_kern"] != "none"]
+    oude_kernen = {
+        "totaal": len(in_kern),
+        "pct": round(100 * len(in_kern) / n, 1),
+        "geheel": sum(1 for p in in_kern if p["in_oude_kern"] == "within"),
+        "deels": sum(1 for p in in_kern if p["in_oude_kern"] == "intersects"),
+        "geruimd": sum(1 for p in in_kern if p["geruimd"]),
+        "niet_geruimd": sum(1 for p in in_kern if not p["geruimd"]),
+        "per_denominatie": [
+            {"denominatie": d, "aantal": c} for d, c in Counter(p["denominatie"] or "(onbekend)" for p in in_kern).most_common()
+        ],
+        "verdwenen_totaal": len(verdwenen),
+        "verdwenen_in_kern": sum(1 for v in verdwenen if v["in_oude_kern"]),
+    }
+
+    # Werelderfgoed: per gebied en zone. "property" = het werelderfgoed zelf.
+    we_groepen: dict = {}
+    for p in props_alle:
+        for r in p["werelderfgoed_relaties"]:
+            we_groepen.setdefault((r["naam"], r["zone"]), []).append(
+                {**naam_plaats(p), "deels": r["relation"] != "within", "aandeel_binnen": r["aandeel_binnen"]}
+            )
+    we_verdwenen: dict = {}
+    for v in verdwenen:
+        for r in v["werelderfgoed"]:
+            we_verdwenen.setdefault((r["naam"], r["zone"]), []).append(naam_plaats(v))
+    werelderfgoed_lagen = sorted(
+        {(f["properties"]["naam"], f["properties"]["zone"]) for f in load(WERELDERFGOED_PATH)},
+        key=lambda k: (k[0], k[1] != "property"),
+    )
+    werelderfgoed = {
+        "totaal": sum(1 for p in props_alle if p["in_werelderfgoed"] != "none"),
+        "in_property": sum(1 for p in props_alle if p["in_werelderfgoed"] == "property"),
+        "alleen_bufferzone": sum(1 for p in props_alle if p["in_werelderfgoed"] == "bufferzone"),
+        "gebieden": [
+            {
+                "naam": naam,
+                "zone": zone,
+                "begraafplaatsen": sorted(we_groepen.get((naam, zone), []), key=lambda x: (x["plaats"].lower(), x["naam"].lower())),
+                "verdwenen": we_verdwenen.get((naam, zone), []),
+            }
+            for naam, zone in werelderfgoed_lagen
+        ],
+    }
+
+    # Overstroomd gebied 1953: de laag dekt alleen Goeree-Overflakkee, dus de
+    # vergelijking is "van de begraafplaatsen op het eiland".
+    op_eiland = [p for p in props_alle if p["gemeente"] == "Goeree-Overflakkee"]
+    overstroomd = [p for p in props_alle if p["in_overstroomd_1953"] != "none"]
+    assert all(p["gemeente"] == "Goeree-Overflakkee" for p in overstroomd), "overstroomd gebied 1953 buiten Goeree-Overflakkee"
+    watersnood_1953 = {
+        "dekking": "Goeree-Overflakkee",
+        "op_eiland": len(op_eiland),
+        "overstroomd": len(overstroomd),
+        "deels": [
+            {**naam_plaats(p), "aandeel_binnen": p["overstroomd_1953_aandeel"]}
+            for p in overstroomd
+            if p["in_overstroomd_1953"] == "intersects"
+        ],
+        "niet_overstroomd": sorted(
+            (naam_plaats(p) for p in op_eiland if p["in_overstroomd_1953"] == "none"),
+            key=lambda x: (x["plaats"].lower(), x["naam"].lower()),
+        ),
+        "verdwenen": [naam_plaats(v) for v in verdwenen if v["in_overstroomd_1953"]],
+    }
+
     stats = {
         "basis": basis,
         "per_plaats": per_plaats,
         "per_gemeente": per_gemeente,
         "beschermd_gezicht": beschermd_gezicht,
         "kroonjuwelen": kroonjuwelen,
+        "oude_kernen": oude_kernen,
+        "werelderfgoed": werelderfgoed,
+        "watersnood_1953": watersnood_1953,
         "rijksmonumenten": rijksmonumenten_stats,
         "begraafplaats_als_rijksmonument": begraafplaats_als_rijksmonument,
         "beschermd_volgens_excel": beschermd_volgens_excel(begraafplaatsen),

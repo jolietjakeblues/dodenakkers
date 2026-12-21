@@ -274,6 +274,9 @@ p.hint {
 .swatch-onderzoeksgebied { background: rgba(12, 133, 153, 0.2); border: 1px solid #0c8599; }
 .swatch-chs { background: rgba(153, 116, 4, 0.25); border: 1px solid #997404; }
 .swatch-kroonjuweel { background: rgba(166, 30, 77, 0.1); border: 2px solid #a61e4d; }
+.swatch-oude-kern { background: rgba(28, 61, 110, 0.15); border: 2px solid #1c3d6e; }
+.swatch-werelderfgoed { background: rgba(33, 37, 41, 0.07); border: 2px solid #212529; }
+.swatch-watersnood { background: rgba(28, 126, 214, 0.15); border: 2px dashed #1c7ed6; }
 .swatch-verdwenen { background: #212529; }
 
 #functie-search,

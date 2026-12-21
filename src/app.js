@@ -34,6 +34,12 @@ const DATA = {
   // Lazy, klein (12 gebieden, ~50KB): kroonjuwelen cultureel erfgoed uit
   // dezelfde provinciale CHS (scripts/fetch_chs_kroonjuwelen.py, 2026-12-18).
   kroonjuwelen: "../data/zuid-holland/chs-kroonjuwelen.geojson",
+  // Lazy: drie gebiedslagen van de provincie (scripts/fetch_chs_gebieden.py,
+  // 2026-12-21): oude stads- en dorpskernen, overstroomd gebied 1953 (alleen
+  // Goeree-Overflakkee) en werelderfgoed.
+  oudeKernen: "../data/zuid-holland/chs-oude-kernen.geojson",
+  watersnood1953: "../data/zuid-holland/chs-watersnood-1953.geojson",
+  werelderfgoed: "../data/zuid-holland/werelderfgoed.geojson",
   // Lazy, klein (99 punten): eigen KMZ van de domeinexpert met verdwenen begraafplaatsen
   // (data/Verdwenen.kmz, scripts/build_verdwenen_begraafplaatsen.py), wens
   // van de opdrachtgever (2026-08-27) nadat de domeinexpert de KMZ deelde.
@@ -356,6 +362,36 @@ function kroonjuweelTekst(p) {
     .join(", ");
 }
 
+// Gebiedslagen zonder eigen naam (oude kernen, overstroomd gebied 1953):
+// "ja", "deels (x% van het terrein)" of "nee". In de lijst van verdwenen
+// punten is de waarde een boolean.
+function vlakTekst(relatie, aandeel) {
+  if (relatie === true || relatie === "within") return "ja";
+  if (relatie === "intersects") return `deels (${Math.round((aandeel || 0) * 100)}% van het terrein)`;
+  return "nee";
+}
+// De 1953-laag van de provincie dekt alleen Goeree-Overflakkee. Buiten dat
+// eiland zegt "niet in de laag" niets, dus daar tonen we de regel niet.
+function overstroomdTekst(p) {
+  if (p.in_overstroomd_1953 === true || (p.in_overstroomd_1953 && p.in_overstroomd_1953 !== "none")) {
+    return vlakTekst(p.in_overstroomd_1953, p.overstroomd_1953_aandeel);
+  }
+  return p.gemeente === "Goeree-Overflakkee" ? "nee" : null;
+}
+// Werelderfgoed: naam + zone. "property" in de bron is het werelderfgoed
+// zelf, "bufferzone" de zone eromheen; dat verschil blijft altijd zichtbaar.
+function werelderfgoedTekst(lijst) {
+  const relaties = typeof lijst === "string" ? JSON.parse(lijst || "[]") : lijst || [];
+  if (!relaties.length) return "nee";
+  return relaties
+    .map((r) => {
+      const zone = r.zone === "property" ? "werelderfgoed zelf" : "bufferzone";
+      const deels = r.relation === "intersects" ? `, deels: ${Math.round(r.aandeel_binnen * 100)}% van het terrein` : "";
+      return `${r.naam} (${zone}${deels})`;
+    })
+    .join(", ");
+}
+
 async function loadJson(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
@@ -542,6 +578,23 @@ async function main() {
   // op die plek geen begraafplaats of ingang ligt (anders twee popups
   // over elkaar).
   let kroonjuwelenLoaded = false;
+  // Gebiedslagen (kroonjuwelen, oude kernen, werelderfgoed, 1953) overlappen
+  // elkaar. Een klik vuurt per laag een eigen handler af; die delen een
+  // popup (herkend aan het klik-event), zodat er niet twee over elkaar staan.
+  // Geen gebiedspopup waar een begraafplaats, ingang of verdwenen punt ligt.
+  let gebiedKlik = null;
+  function gebiedPopup(ev, html) {
+    const bovenliggend = ["terrein-fill", "ingangen-punt", "verdwenen-punt"].filter((id) => map.getLayer(id));
+    if (map.queryRenderedFeatures(ev.point, { layers: bovenliggend }).length) return;
+    if (gebiedKlik && gebiedKlik.event === ev.originalEvent) {
+      gebiedKlik.html += html;
+      gebiedKlik.popup.setHTML(gebiedKlik.html);
+      return;
+    }
+    const popup = new maplibregl.Popup({ maxWidth: "360px" }).setLngLat(ev.lngLat).setHTML(html).addTo(map);
+    gebiedKlik = { event: ev.originalEvent, html, popup };
+  }
+
   document.getElementById("toggle-kroonjuwelen").addEventListener("change", async (e) => {
     updateLegendActivity();
     syncUrl();
@@ -583,25 +636,119 @@ async function main() {
       onder
     );
     map.on("click", "kroonjuwelen-fill", (ev) => {
-      const bovenliggend = ["terrein-fill", "ingangen-punt"].filter((id) => map.getLayer(id));
-      if (map.queryRenderedFeatures(ev.point, { layers: bovenliggend }).length) return;
       const p = ev.features[0].properties;
       const topgebied = /\(topgebied (.*)\)$/.exec(p.Naam_lang || "");
-      new maplibregl.Popup({ maxWidth: "360px" })
-        .setLngLat(ev.lngLat)
-        .setHTML(
-          popupHtml(`Kroonjuweel ${p.Nummer}: ${p.Naam}`, [
-            ["Topgebied", topgebied ? topgebied[1] : null],
-            ["Beschrijving", p.Beschrijving],
-            ["Bron", "Provincie Zuid-Holland, Cultuurhistorische Hoofdstructuur"],
-          ])
-        )
-        .addTo(map);
+      gebiedPopup(
+        ev,
+        popupHtml(`Kroonjuweel ${p.Nummer}: ${p.Naam}`, [
+          ["Topgebied", topgebied ? topgebied[1] : null],
+          ["Beschrijving", p.Beschrijving],
+          ["Bron", "Provincie Zuid-Holland, Cultuurhistorische Hoofdstructuur"],
+        ])
+      );
     });
     map.on("mouseenter", "kroonjuwelen-fill", () => (map.getCanvas().style.cursor = "pointer"));
     map.on("mouseleave", "kroonjuwelen-fill", () => (map.getCanvas().style.cursor = ""));
     kroonjuwelenLoaded = true;
     statusEl.textContent = `${kroonjuwelen.features.length} kroonjuwelen cultureel erfgoed geladen.`;
+  });
+
+  // --- Drie gebiedslagen van de provincie (lazy, 2026-12-21, wens van de
+  // opdrachtgever). Zelfde opzet als de kroonjuwelen hierboven: onder de
+  // terreinen, gebiedspopup via gebiedPopup(). `lijnen` = een of meer lijnlagen (met
+  // eigen filter/streepjes), omdat line-dasharray niet per feature kan.
+  function lazyGebiedLaag({ toggleId, url, id, kleur, vulling, lijnen, label, popup }) {
+    let geladen = false;
+    const laagIds = [`${id}-fill`, ...lijnen.map((l, i) => `${id}-lijn-${i}`)];
+    document.getElementById(toggleId).addEventListener("change", async (e) => {
+      updateLegendActivity();
+      syncUrl();
+      if (geladen || !e.target.checked) {
+        if (geladen) laagIds.forEach((l) => map.setLayoutProperty(l, "visibility", e.target.checked ? "visible" : "none"));
+        return;
+      }
+      statusEl.textContent = `${label} laden…`;
+      const data = await loadJson(url);
+      const onder = map.getLayer("gezichten-fill") ? "gezichten-fill" : undefined;
+      map.addSource(id, { type: "geojson", data });
+      map.addLayer({ id: `${id}-fill`, type: "fill", source: id, paint: { "fill-color": kleur, "fill-opacity": vulling } }, onder);
+      lijnen.forEach((l, i) => {
+        const laag = { id: `${id}-lijn-${i}`, type: "line", source: id, paint: { "line-color": kleur, "line-width": l.breedte } };
+        if (l.streep) laag.paint["line-dasharray"] = l.streep;
+        if (l.filter) laag.filter = l.filter;
+        map.addLayer(laag, onder);
+      });
+      map.on("click", `${id}-fill`, (ev) => {
+        const [titel, regels] = popup(ev.features[0].properties);
+        gebiedPopup(ev, popupHtml(titel, regels));
+      });
+      map.on("mouseenter", `${id}-fill`, () => (map.getCanvas().style.cursor = "pointer"));
+      map.on("mouseleave", `${id}-fill`, () => (map.getCanvas().style.cursor = ""));
+      geladen = true;
+      // Tijdens het laden weer uitgezet? Dan onzichtbaar toevoegen.
+      if (!e.target.checked) laagIds.forEach((l) => map.setLayoutProperty(l, "visibility", "none"));
+      statusEl.textContent = `${label}: ${data.features.length} ${data.features.length === 1 ? "gebied" : "gebieden"} geladen.`;
+    });
+  }
+  const BRON_PROVINCIE = "Provincie Zuid-Holland";
+  lazyGebiedLaag({
+    toggleId: "toggle-oude-kernen",
+    url: DATA.oudeKernen,
+    id: "oude-kernen",
+    kleur: "#1c3d6e", // donkerblauw, doorgetrokken
+    vulling: 0.15,
+    lijnen: [{ breedte: 1.5 }],
+    label: "Oude stads- en dorpskernen",
+    popup: (p) => [
+      "Oude stads- of dorpskern",
+      [
+        ["Waarde", p.waarde],
+        ["Bron", `${BRON_PROVINCIE}, Cultuurhistorische Hoofdstructuur (geen naam per kern in de bron)`],
+      ],
+    ],
+  });
+  lazyGebiedLaag({
+    toggleId: "toggle-watersnood-1953",
+    url: DATA.watersnood1953,
+    id: "watersnood-1953",
+    kleur: "#1c7ed6", // helder blauw, gestreept
+    vulling: 0.15,
+    lijnen: [{ breedte: 2, streep: [3, 2] }],
+    label: "Overstroomd gebied 1953",
+    popup: () => [
+      "Overstroomd gebied watersnoodramp 1953",
+      [
+        ["Dekking", "Alleen Goeree-Overflakkee. Andere gebieden in Zuid-Holland die in 1953 onder water stonden zitten niet in deze laag."],
+        ["Bron", `${BRON_PROVINCIE}, Sporen van de watersnoodramp 1953`],
+      ],
+    ],
+  });
+  lazyGebiedLaag({
+    toggleId: "toggle-werelderfgoed",
+    url: DATA.werelderfgoed,
+    id: "werelderfgoed",
+    kleur: "#212529", // bijna zwart: doorgetrokken = werelderfgoed zelf, gestippeld = bufferzone
+    vulling: 0.07,
+    lijnen: [
+      { breedte: 2.5, filter: ["==", ["get", "zone"], "property"] },
+      { breedte: 1.5, streep: [1, 2], filter: ["!=", ["get", "zone"], "property"] },
+    ],
+    label: "Werelderfgoed",
+    popup: (p) => [
+      `Werelderfgoed: ${p.naam}`,
+      [
+        ["Zone", p.zone === "property" ? "werelderfgoed zelf" : "bufferzone"],
+        ["Ingeschreven", p.jaar],
+        ["Type", p.type],
+        [
+          "Meer informatie",
+          /^https:\/\/whc\.unesco\.org\//.test(p.url || "")
+            ? rawHtml(`<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener">UNESCO</a>`)
+            : null,
+        ],
+        ["Bron", `RCE, via ${BRON_PROVINCIE}. Afgeknipt net buiten de provinciegrens: een rechte rand daar is geen echte grens.`],
+      ],
+    ],
   });
 
   // --- Verdwenen begraafplaatsen (lazy, klein: 99 punten) -- eigen KMZ
@@ -652,6 +799,15 @@ async function main() {
           popupHtml(p.naam, [
             ["Plaats", p.plaats],
             ["Vermelde status", p.status_vermeld],
+            // Gebiedslagen van de provincie: punt-in-vlak, zie
+            // scripts/build_verdwenen_begraafplaatsen.py.
+            ["Oude stads- of dorpskern", p.in_oude_kern ? "ja" : "nee"],
+            ["Overstroomd in 1953", p.in_overstroomd_1953 ? "ja" : null],
+            ["Werelderfgoed (UNESCO)", werelderfgoedTekst(p.werelderfgoed) === "nee" ? null : werelderfgoedTekst(p.werelderfgoed)],
+            [
+              "Kroonjuweel (provincie)",
+              JSON.parse(p.kroonjuweel || "[]").map((k) => `${k.nummer} ${k.naam}`).join(", ") || null,
+            ],
             // Oude kaarten (Allmaps) over dit punt, zie scripts/fetch_allmaps.py.
             ["Oude kaarten", p.id ? rawHtml(`<a href="oude-kaarten.html?id=${encodeURIComponent(p.id)}">bekijk op oude kaarten</a>`) : null],
           ])
@@ -928,6 +1084,9 @@ async function main() {
           ...excelBeschermingRegels(p),
           ["Beschermd gezicht", p.in_beschermd_gezicht === "none" ? "nee" : gezichtNamen],
           ["Kroonjuweel (provincie)", kroonjuweelTekst(p)],
+          ["Oude stads- of dorpskern", vlakTekst(p.in_oude_kern, p.oude_kern_aandeel)],
+          ["Werelderfgoed (UNESCO)", werelderfgoedTekst(p.werelderfgoed_relaties)],
+          ["Overstroomd in 1953", overstroomdTekst(p)],
           [
             "Archeologisch rijksmonument",
             archRelaties.length
@@ -1119,7 +1278,15 @@ async function main() {
   //   valt onder geen van beide opties.
   const STATUS_FILTER_IDS = ["filter-niet-geruimd", "filter-geruimd"];
   const GEMEENTELIJK_FILTER_IDS = ["filter-gemeentelijk-ja", "filter-gemeentelijk-nee"];
-  const HERITAGE_FILTER_IDS = ["filter-gezicht", "filter-kroonjuweel", "filter-archeologie", "filter-rijksmonument"];
+  const HERITAGE_FILTER_IDS = [
+    "filter-gezicht",
+    "filter-kroonjuweel",
+    "filter-oude-kern",
+    "filter-werelderfgoed",
+    "filter-overstroomd-1953",
+    "filter-archeologie",
+    "filter-rijksmonument",
+  ];
   const FILTER_IDS = [...STATUS_FILTER_IDS, ...GEMEENTELIJK_FILTER_IDS, ...HERITAGE_FILTER_IDS];
   const STATUS_FILTER_EXPR = {
     "filter-niet-geruimd": ["==", ["get", "geruimd"], false],
@@ -1162,6 +1329,9 @@ async function main() {
       "filter-gemeentelijk-nee": (p) => p.gemeentelijk_monument === false,
       "filter-gezicht": (p) => p.in_beschermd_gezicht !== "none",
       "filter-kroonjuweel": (p) => p.in_kroonjuweel !== "none",
+      "filter-oude-kern": (p) => p.in_oude_kern !== "none",
+      "filter-werelderfgoed": (p) => p.in_werelderfgoed !== "none",
+      "filter-overstroomd-1953": (p) => p.in_overstroomd_1953 !== "none",
       "filter-archeologie": (p) => p.archeologische_rm_count > 0,
       "filter-rijksmonument": (p) => (p.rijksmonument_relations || []).some((r) => r.distance_m <= rmThreshold),
     };
@@ -1255,6 +1425,9 @@ async function main() {
               ["Periode", p.datering ? p.datering.periode : null],
               ...excelBeschermingRegels(p),
               ["Kroonjuweel (provincie)", kroonjuweelTekst(p)],
+              ["Oude stads- of dorpskern", vlakTekst(p.in_oude_kern, p.oude_kern_aandeel)],
+              ["Werelderfgoed (UNESCO)", werelderfgoedTekst(p.werelderfgoed_relaties)],
+              ["Overstroomd in 1953", overstroomdTekst(p)],
             ])
           )
           .addTo(map);
@@ -1291,6 +1464,9 @@ async function main() {
     }
     if (activeHeritageIds.includes("filter-gezicht")) clauses.push(["!=", ["get", "in_beschermd_gezicht"], "none"]);
     if (activeHeritageIds.includes("filter-kroonjuweel")) clauses.push(["!=", ["get", "in_kroonjuweel"], "none"]);
+    if (activeHeritageIds.includes("filter-oude-kern")) clauses.push(["!=", ["get", "in_oude_kern"], "none"]);
+    if (activeHeritageIds.includes("filter-werelderfgoed")) clauses.push(["!=", ["get", "in_werelderfgoed"], "none"]);
+    if (activeHeritageIds.includes("filter-overstroomd-1953")) clauses.push(["!=", ["get", "in_overstroomd_1953"], "none"]);
     if (activeHeritageIds.includes("filter-archeologie")) clauses.push([">", ["get", "archeologische_rm_count"], 0]);
     if (activeHeritageIds.includes("filter-rijksmonument")) {
       const ids = idsWithRijksmonumentWithin(begraafplaatsen, rmThreshold);
@@ -1461,6 +1637,9 @@ async function main() {
     "toggle-onderzoeksgebieden": "arch",
     "toggle-chs-archeologie": "chsarch",
     "toggle-kroonjuwelen": "kroon",
+    "toggle-oude-kernen": "kernen",
+    "toggle-werelderfgoed": "wereld",
+    "toggle-watersnood-1953": "ws1953",
     "toggle-verdwenen": "verdwenen",
   };
   // De twee monumenten-aard-sub-toggles staan standaard AAN (index.html) --
@@ -1479,7 +1658,7 @@ async function main() {
   };
   const STATUS_CODES = { "filter-niet-geruimd": "ng", "filter-geruimd": "g" };
   const GEMEENTELIJK_CODES = { "filter-gemeentelijk-ja": "gj", "filter-gemeentelijk-nee": "gn" };
-  const HERITAGE_CODES = { "filter-gezicht": "gz", "filter-kroonjuweel": "kj", "filter-archeologie": "ar", "filter-rijksmonument": "rm" };
+  const HERITAGE_CODES = { "filter-gezicht": "gz", "filter-kroonjuweel": "kj", "filter-oude-kern": "ok", "filter-werelderfgoed": "we", "filter-overstroomd-1953": "w53", "filter-archeologie": "ar", "filter-rijksmonument": "rm" };
   const DATERING_CODES = {
     "filter-datering-me": "me",
     "filter-datering-voor1829": "v1829",

@@ -661,6 +661,195 @@
       }
     ]
   },
+  "oude_kernen": {
+    "totaal": 121,
+    "pct": 26.9,
+    "geheel": 91,
+    "deels": 30,
+    "geruimd": 39,
+    "niet_geruimd": 82,
+    "per_denominatie": [
+      {
+        "denominatie": "NH",
+        "aantal": 62
+      },
+      {
+        "denominatie": "Gem",
+        "aantal": 37
+      },
+      {
+        "denominatie": "RK",
+        "aantal": 14
+      },
+      {
+        "denominatie": "Joods",
+        "aantal": 5
+      },
+      {
+        "denominatie": "Part",
+        "aantal": 3
+      }
+    ],
+    "verdwenen_totaal": 99,
+    "verdwenen_in_kern": 63
+  },
+  "werelderfgoed": {
+    "totaal": 8,
+    "in_property": 1,
+    "alleen_bufferzone": 7,
+    "gebieden": [
+      {
+        "naam": "Hollandse Waterlinies",
+        "zone": "property",
+        "begraafplaatsen": [],
+        "verdwenen": [
+          {
+            "naam": "Oude kerkhof",
+            "plaats": "Gorinchem"
+          }
+        ]
+      },
+      {
+        "naam": "Hollandse Waterlinies",
+        "zone": "bufferzone",
+        "begraafplaatsen": [
+          {
+            "naam": "Begraafplaats aan de Merwededijk",
+            "plaats": "Dalem",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "NH kerkhof Dalem",
+            "plaats": "Dalem",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Begraafplaats aan de Willem de Vries Robbéweg",
+            "plaats": "Gorinchem",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Joodse Begraafplaats",
+            "plaats": "Gorinchem",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "Rooms Katholieke begraafplaats aan de Arkelse Onderweg",
+            "plaats": "Gorinchem",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ],
+        "verdwenen": []
+      },
+      {
+        "naam": "Molens bij Kinderdijk-Elshout",
+        "zone": "property",
+        "begraafplaatsen": [],
+        "verdwenen": []
+      },
+      {
+        "naam": "Neder-Germaanse Limes",
+        "zone": "property",
+        "begraafplaatsen": [
+          {
+            "naam": "Militaire begraafplaats",
+            "plaats": "Valkenburg",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          }
+        ],
+        "verdwenen": []
+      },
+      {
+        "naam": "Neder-Germaanse Limes",
+        "zone": "bufferzone",
+        "begraafplaatsen": [
+          {
+            "naam": "Gemeentelijke begraafplaats Valkenburg",
+            "plaats": "Valkenburg",
+            "deels": false,
+            "aandeel_binnen": 1.0
+          },
+          {
+            "naam": "St Martinuskerkhof",
+            "plaats": "Voorburg",
+            "deels": true,
+            "aandeel_binnen": 0.278
+          }
+        ],
+        "verdwenen": []
+      },
+      {
+        "naam": "Van Nellefabriek",
+        "zone": "property",
+        "begraafplaatsen": [],
+        "verdwenen": []
+      },
+      {
+        "naam": "Van Nellefabriek",
+        "zone": "bufferzone",
+        "begraafplaatsen": [],
+        "verdwenen": []
+      }
+    ]
+  },
+  "watersnood_1953": {
+    "dekking": "Goeree-Overflakkee",
+    "op_eiland": 36,
+    "overstroomd": 28,
+    "deels": [
+      {
+        "naam": "Gemeentelijke begraafplaats",
+        "plaats": "Ooltgensplaat",
+        "aandeel_binnen": 0.733
+      }
+    ],
+    "niet_overstroomd": [
+      {
+        "naam": "NH kerkhof",
+        "plaats": "Dirksland"
+      },
+      {
+        "naam": "Nieuwe Algemene begraafplaats",
+        "plaats": "Dirksland"
+      },
+      {
+        "naam": "Oude Algemene begraafplaats",
+        "plaats": "Dirksland"
+      },
+      {
+        "naam": "Nieuwe gemeentelijke Begraafplaats",
+        "plaats": "Melissant"
+      },
+      {
+        "naam": "Oude Algemene begraafplaats",
+        "plaats": "Melissant"
+      },
+      {
+        "naam": "Gemeentelijke begraafplaats",
+        "plaats": "Ouddorp"
+      },
+      {
+        "naam": "Gemeentelijke begraafplaats Kleistee",
+        "plaats": "Ouddorp"
+      },
+      {
+        "naam": "NH kerkhof",
+        "plaats": "Ouddorp"
+      }
+    ],
+    "verdwenen": [
+      {
+        "naam": "NH Kerkhof",
+        "plaats": "Herkingen"
+      }
+    ]
+  },
   "rijksmonumenten": {
     "gemiddeld_binnen_100m": 2.41,
     "meeste_binnen_100m": [
