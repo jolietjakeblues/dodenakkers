@@ -1,0 +1,9 @@
+{
+  "source": "Provincie Zuid-Holland, geodata.zuid-holland.nl (workspace cultuur)",
+  "endpoint": "https://geodata.zuid-holland.nl/geoserver/cultuur/wfs",
+  "layer": "cultuur:RCE_UNESCO",
+  "toelichting": "Werelderfgoed (UNESCO), RCE-laag via de provincie. Afgeknipt op Zuid-Holland + 500 m en vereenvoudigd (3 m).",
+  "retrieved_at": "2026-12-21T08:19:29.958384+00:00",
+  "aantal_in_bron": 19,
+  "aantal_features": 7
+}

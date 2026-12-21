@@ -65,6 +65,12 @@ FILES_TO_COPY = [
         REPO_ROOT / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson",
         SITE_DIR / "data" / "zuid-holland" / "chs-kroonjuwelen.geojson",
     ),
+    (REPO_ROOT / "data" / "zuid-holland" / "chs-oude-kernen.geojson", SITE_DIR / "data" / "zuid-holland" / "chs-oude-kernen.geojson"),
+    (
+        REPO_ROOT / "data" / "zuid-holland" / "chs-watersnood-1953.geojson",
+        SITE_DIR / "data" / "zuid-holland" / "chs-watersnood-1953.geojson",
+    ),
+    (REPO_ROOT / "data" / "zuid-holland" / "werelderfgoed.geojson", SITE_DIR / "data" / "zuid-holland" / "werelderfgoed.geojson"),
     (
         REPO_ROOT / "images" / "Dodenakkers-logo-68015ff5.webp",
         SITE_DIR / "images" / "Dodenakkers-logo-68015ff5.webp",

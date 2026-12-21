@@ -172,6 +172,65 @@ async function main() {
     ]
   );
 
+  // --- Oude stads- en dorpskernen, werelderfgoed, overstroomd gebied 1953
+  // (gebiedslagen van de provincie, 2026-12-21) ---
+  const lijstje = (items) =>
+    items.map((b) => `${b.naam}, ${plaatsNaam(b.plaats)}${b.deels ? ` (deels, ${Math.round(b.aandeel_binnen * 100)}%)` : ""}`).join("; ");
+  const ok = s.oude_kernen;
+  renderSection(
+    document.getElementById("stats-oude-kernen"),
+    "Oude stads- en dorpskernen (provincie)",
+    "De 161 oude stads- en dorpskernen uit de Cultuurhistorische Hoofdstructuur van de provincie. Geteld is feitelijke overlap van het terrein met een kern; bij de verdwenen begraafplaatsen of het punt in een kern ligt.",
+    [
+      kv([
+        ["Begraafplaatsen in een oude kern", `${fmt(ok.totaal)} (${ok.pct}%)`],
+        ["Waarvan geheel / deels in de kern", `${fmt(ok.geheel)} / ${fmt(ok.deels)}`],
+        ["Waarvan geruimd / niet-geruimd", `${fmt(ok.geruimd)} / ${fmt(ok.niet_geruimd)}`],
+        ["Verdwenen begraafplaatsen in een oude kern", `${fmt(ok.verdwenen_in_kern)} van ${fmt(ok.verdwenen_totaal)}`],
+      ]),
+      el("h3", { text: "Begraafplaatsen in een oude kern, per denominatie" }),
+      table(["Denominatie", "Aantal"], ok.per_denominatie.map((r) => [r.denominatie, fmt(r.aantal)])),
+    ]
+  );
+  const we = s.werelderfgoed;
+  renderSection(
+    document.getElementById("stats-werelderfgoed"),
+    "Werelderfgoed (UNESCO)",
+    "Een werelderfgoed heeft een kerngebied en vaak een bufferzone eromheen. De meeste begraafplaatsen hieronder liggen in een bufferzone, niet in het werelderfgoed zelf.",
+    [
+      kv([
+        ["Begraafplaatsen in werelderfgoed of bufferzone", fmt(we.totaal)],
+        ["Waarvan in het werelderfgoed zelf", fmt(we.in_property)],
+        ["Waarvan alleen in een bufferzone", fmt(we.alleen_bufferzone)],
+      ]),
+      table(
+        ["Werelderfgoed", "Zone", "Aantal", "Begraafplaatsen", "Verdwenen begraafplaatsen"],
+        we.gebieden.map((g) => [
+          g.naam,
+          g.zone === "property" ? "werelderfgoed zelf" : "bufferzone",
+          fmt(g.begraafplaatsen.length),
+          lijstje(g.begraafplaatsen),
+          lijstje(g.verdwenen),
+        ])
+      ),
+    ]
+  );
+  const ws = s.watersnood_1953;
+  renderSection(
+    document.getElementById("stats-watersnood-1953"),
+    "Overstroomd gebied watersnoodramp 1953",
+    `De laag van de provincie dekt alleen ${ws.dekking}. Over andere gebieden in Zuid-Holland die in 1953 onder water stonden zegt deze telling niets. Het gebied is in de bron grof ingetekend (rechte lijnen): voor een begraafplaats vlak bij de rand is de uitkomst een aanwijzing, geen vaststelling.`,
+    [
+      kv([
+        [`Begraafplaatsen op ${ws.dekking}`, fmt(ws.op_eiland)],
+        ["Waarvan in het overstroomde gebied", fmt(ws.overstroomd)],
+        ["Waarvan maar deels", ws.deels.length ? lijstje(ws.deels.map((d) => ({ ...d, deels: true }))) : "geen"],
+        ["Niet in het overstroomde gebied", lijstje(ws.niet_overstroomd)],
+        ["Verdwenen begraafplaatsen in het overstroomde gebied", ws.verdwenen.length ? lijstje(ws.verdwenen) : "geen"],
+      ]),
+    ]
+  );
+
   // --- Beschermd gezicht ---
   renderSection(
     document.getElementById("stats-gezicht"),

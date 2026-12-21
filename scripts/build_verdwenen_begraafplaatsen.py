@@ -67,6 +67,11 @@ AANVULLINGEN_CSV = REPO_ROOT / "data" / "verdwenen-aanvullingen.csv"
 # Bevestigde correcties op een naam uit de kmz (id, veld, oude_waarde,
 # nieuwe_waarde, reden, datum, bron). De id blijft die van de oude naam.
 CORRECTIES_CSV = REPO_ROOT / "data" / "verdwenen-correcties.csv"
+# Gebiedslagen van de provincie (scripts/fetch_chs_kroonjuwelen.py en
+# fetch_chs_gebieden.py): in welk gebied ligt het punt? Geen vergelijking met
+# de hoofddataset, alleen punt-in-vlak. Een verdwenen punt is een plek bij
+# benadering, dus een punt vlak bij een grens kan aan de verkeerde kant vallen.
+ZH_DIR = REPO_ROOT / "data" / "zuid-holland"
 OUT_PATH = GENERATED_DIR / "verdwenen-begraafplaatsen.geojson"
 
 KML_NS = {"kml": "http://www.opengis.net/kml/2.2"}
@@ -159,6 +164,25 @@ def main() -> None:
     for punt in punten:
         punt["id"] = "vd-" + slug(f"{punt['plaats']} {punt['naam']}")
     assert len({p["id"] for p in punten}) == len(punten), "dubbele sleutel bij verdwenen begraafplaatsen"
+
+    def vlakken(bestand: str) -> list[tuple[dict, object]]:
+        fc = json.load(open(ZH_DIR / bestand, encoding="utf-8"))
+        return [(f["properties"], shape(f["geometry"]).buffer(0)) for f in fc["features"]]
+
+    oude_kernen = vlakken("chs-oude-kernen.geojson")
+    watersnood = vlakken("chs-watersnood-1953.geojson")
+    werelderfgoed = vlakken("werelderfgoed.geojson")
+    kroonjuwelen = vlakken("chs-kroonjuwelen.geojson")
+    for punt in punten:
+        p = Point(punt["lon"], punt["lat"])
+        punt["in_oude_kern"] = any(g.contains(p) for _, g in oude_kernen)
+        punt["in_overstroomd_1953"] = any(g.contains(p) for _, g in watersnood)
+        punt["werelderfgoed"] = [
+            {"naam": props["naam"], "zone": props["zone"]} for props, g in werelderfgoed if g.contains(p)
+        ]
+        punt["kroonjuweel"] = [
+            {"nummer": props["Nummer"], "naam": props["Naam"]} for props, g in kroonjuwelen if g.contains(p)
+        ]
 
     # Naamcorrecties van de domeinexpert, NA het maken van de sleutel: de id
     # (oude_kaarten.json, permalinks) blijft gelijk. De naam uit de kmz blijft
