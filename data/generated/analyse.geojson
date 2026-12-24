@@ -6925,7 +6925,8 @@
         "plaats_spelling": "geen_bag_woonplaats",
         "naam_kaart": "NH Kerkhof",
         "naam_excel_oud": "Gemeentelijk Kerkhof",
-        "denominatie": "NH",
+        "denominatie": "Gem",
+        "denominatie_excel": "NH",
         "excel": {
           "nr": "1386",
           "koppeling": "toewijzing op naam, plaats en afstand",
@@ -69732,7 +69733,7 @@
       "type": "Feature",
       "properties": {
         "id": "zh-0403",
-        "naam": "Nieuwe gemeentelijke Begraafplaats",
+        "naam": "NH Kerkhof",
         "plaats_origineel": "Nieuw-Beijerland (geruimd)",
         "plaats": "Nieuw-Beijerland",
         "geruimd": true,
@@ -69802,6 +69803,7 @@
         "plaats_kaart": "Nieuw-Beijerland",
         "plaats_spelling": "bag",
         "naam_kaart": "NH Kerkhof",
+        "naam_excel": "Nieuwe gemeentelijke Begraafplaats",
         "naam_excel_oud": "NH Kerkhof",
         "denominatie": "NH",
         "excel": {
