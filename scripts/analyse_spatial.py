@@ -384,8 +384,16 @@ def main() -> None:
     kroonjuwelen = load_features(KROONJUWELEN_PATH)
     datering_path = GENERATED_DIR / "datering.geojson"
     datering = load_features(datering_path) if datering_path.exists() else []
+    def zonder_dubbele_sleutels(paren):
+        # json.loads laat bij een dubbele sleutel stil de laatste winnen; een
+        # tweede regel voor hetzelfde terrein wist dan de eerste correctie uit.
+        sleutels = [k for k, _ in paren]
+        dubbel = sorted({k for k in sleutels if sleutels.count(k) > 1})
+        assert not dubbel, f"{DATERING_CORRECTIES_PATH.name}: dubbele sleutel(s) {dubbel}; voeg samen tot een regel"
+        return dict(paren)
+
     datering_correcties = (
-        json.loads(DATERING_CORRECTIES_PATH.read_text(encoding="utf-8"))["correcties"]
+        json.loads(DATERING_CORRECTIES_PATH.read_text(encoding="utf-8"), object_pairs_hook=zonder_dubbele_sleutels)["correcties"]
         if DATERING_CORRECTIES_PATH.exists()
         else {}
     )
@@ -583,6 +591,16 @@ def main() -> None:
         # Denominatie uit de Excel (kolom Sign), ruwe waarde; plat zodat de
         # viewer erop kan filteren. Akkoord domeinexpert 2026-12-15.
         props["denominatie"] = excel_rij["denominatie"] if excel_rij else None
+        # Bevestigde fout in de denominatie: zelfde correctielaag als de naam.
+        # De waarde uit de Excel blijft bewaard als `denominatie_excel`.
+        if correctie and correctie.get("denominatie"):
+            assert excel_rij, f"{props['id']}: denominatiecorrectie zonder Excel-rij"
+            assert correctie["denominatie"] != props["denominatie"], (
+                f"{props['id']}: denominatiecorrectie is overbodig, de Excel zegt al {props['denominatie']}"
+            )
+            props["denominatie_excel"] = props["denominatie"]
+            props["denominatie"] = correctie["denominatie"]
+            stats["met_denominatie_correctie"] = stats.get("met_denominatie_correctie", 0) + 1
         props["excel"] = (
             {
                 "nr": excel_rij["nr"],

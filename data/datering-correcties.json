@@ -19,7 +19,7 @@
     "zh-0097": { "jaartal": 1862, "jaartal_circa": false },
     "zh-0388": { "jaartal": 1993, "jaartal_circa": false },
     "zh-0034": { "jaartal": 1858, "jaartal_circa": false },
-    "zh-0035": { "jaartal": null, "jaartal_circa": false, "periode": "ME" },
+    "zh-0035": { "jaartal": null, "jaartal_circa": false, "periode": "ME", "denominatie": "Gem", "denominatie_reden": "2026-12-24, wijzigingenlijst domeinexpert punt 27: de gemeentelijke begraafplaats Katwijk aan den Rijn (nr 1386) heeft in de Excel van 2026-12-14 denominatie NH; dat is fout, moet gemeentelijk zijn." },
     "zh-0038": { "jaartal": 2010, "jaartal_circa": false },
     "zh-0058": { "jaartal": 1950, "jaartal_circa": false },
     "zh-0059": { "jaartal": 1887, "jaartal_circa": false },
@@ -45,6 +45,7 @@
     "zh-0416": { "excel_nr": "170" },
     "zh-0363": { "naam": "Gemeentelijke begraafplaats Poortugaal", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." },
     "zh-0132": { "naam": "Gemeentelijke begraafplaats Rhoon", "naam_reden": "2026-12-15, bevestigd door de opdrachtgever: in de Excel (kolom Naam verordening) zijn de namen van nr 4155 (Poortugaal) en nr 4187 (Rhoon) verwisseld." },
-    "zh-0193": { "naam": "Begraafplaats Giessenburg Kerkhoflaan", "naam_reden": "2026-12-17, wijzigingenlijst domeinexpert punt 26: in de Excel (kolom Naam verordening) zijn de namen van nr 1811 (bezoekadres C.M. van Houwelingweg) en nr 1815 (bezoekadres Kerkhoflaan) verwisseld." }
+    "zh-0193": { "naam": "Begraafplaats Giessenburg Kerkhoflaan", "naam_reden": "2026-12-17, wijzigingenlijst domeinexpert punt 26: in de Excel (kolom Naam verordening) zijn de namen van nr 1811 (bezoekadres C.M. van Houwelingweg) en nr 1815 (bezoekadres Kerkhoflaan) verwisseld." },
+    "zh-0403": { "naam": "NH Kerkhof", "naam_reden": "2026-12-24, wijzigingenlijst domeinexpert punt 28: het geruimde kerkhof van Nieuw-Beijerland (nr 176) heet in de Excel (kolom Naam verordening) 'Nieuwe gemeentelijke Begraafplaats'; dat is de oude naam van nr 1925 en klopt niet. Moet NH Kerkhof zijn." }
   }
 }

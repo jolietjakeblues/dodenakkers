@@ -151,7 +151,7 @@ zh-0187;Katwijk;NH Kerkhof;NH Kerkhof;NH kerkhof;NH kerkhof;120;nee;NH;toewijzin
 zh-0039;Katwijk aan Zee;NH begraafplaats Duinrust;NH Begraafplaats Duinrust;Begraafplaats Duinrust;Begraafplaats Duinrust;3157;ja;NH;toewijzing op naam, plaats en afstand
 zh-0343;Katwijk aan Zee;Gem. begraafplaats Duinrust;Gemeentelijke Begraafplaats Duinrust;Gemeentelijke begraafplaats Duinrust;Gemeentelijke begraafplaats Duinrust;2998;nee;Gem;toewijzing op naam, plaats en afstand
 zh-0040;Katwijk aan Zee;Hervormde begraafplaats;Oude NH Begraafplaats;Oude Begraafplaats;Oude Begraafplaats;2469;ja;NH;toewijzing op naam, plaats en afstand
-zh-0035;Katwijk aan den Rijn;NH Kerkhof;Gemeentelijk Kerkhof;Gemeentelijke begraafplaats;Gemeentelijke begraafplaats;1386;ja;NH;toewijzing op naam, plaats en afstand
+zh-0035;Katwijk aan den Rijn;NH Kerkhof;Gemeentelijk Kerkhof;Gemeentelijke begraafplaats;Gemeentelijke begraafplaats;1386;ja;Gem;toewijzing op naam, plaats en afstand
 zh-0038;Katwijk aan den Rijn;Gem. begraafplaats De Bleekerij;Begraafplaats de Bleekerij;Gemeentelijke begraafplaats Blekerij;Gemeentelijke begraafplaats Blekerij;1409;ja;Gem;toewijzing op naam, plaats en afstand
 zh-0034;Katwijk aan den Rijn;Grafkelder Van Wassenaar;Grafkelder Van Wassenaar;Grafkelder Van Wassenaar;Grafkelder Van Wassenaar;1363;nee;Part;toewijzing op naam, plaats en afstand
 zh-0036;Katwijk aan den Rijn;Joodse begraafplaats;Joodse Begraafplaats;Joodse begraafplaats;Joodse begraafplaats;4189;nee;Joods;toewijzing op naam, plaats en afstand
@@ -225,7 +225,7 @@ zh-0109;Naaldwijk;Gemeentelijke begraafplaats;Algemene Begraafplaats;Algemene be
 zh-0108;Naaldwijk;Joodse begraafplaats;Joodse Begraafplaats;Joodse Begraafplaats;Joodse Begraafplaats;1660;nee;Joods;toewijzing op naam, plaats en afstand
 zh-0110;Naaldwijk;RK begraafplaats St. Adrianus;St Adrianusbegraafplaats;St Adrianusbegraafplaats;St Adrianusbegraafplaats;1655;nee;RK;toewijzing op naam, plaats en afstand
 zh-0409;Nieuw-Beijerland;Nieuwe gem. begraafplaats;Nieuwe gemeentelijke Begraafplaats;Algemene begraafplaats;Algemene begraafplaats;1925;ja;Gem;toewijzing op naam, plaats en afstand
-zh-0403;Nieuw-Beijerland;NH Kerkhof;NH Kerkhof;Nieuwe gemeentelijke Begraafplaats;Nieuwe gemeentelijke Begraafplaats;176;ja;NH;toewijzing op naam, plaats en afstand
+zh-0403;Nieuw-Beijerland;NH Kerkhof;NH Kerkhof;Nieuwe gemeentelijke Begraafplaats;NH Kerkhof;176;ja;NH;toewijzing op naam, plaats en afstand
 zh-0408;Nieuw-Beijerland;Oude gem. begraafplaats;Oude Begraafplaats;Oude Begraafplaats;Oude Begraafplaats;4137;nee;Gem;toewijzing op naam, plaats en afstand
 zh-0064;Nieuw-Lekkerland;Oude gemeentelijke begraafplaats;Oude Algemene Begraafplaats;Begraafplaats Nieuw Lekkerland Lekdijk;Begraafplaats Nieuw Lekkerland Lekdijk;2235;ja;Gem;toewijzing op naam, plaats en afstand
 zh-0063;Nieuw-Lekkerland;Gemeentelijke begraafplaats;Algemene Begraafplaats;Begraafplaats Nieuw Lekkerland Schoonenburglaan;Begraafplaats Nieuw Lekkerland Schoonenburglaan;4132;ja;Gem;toewijzing op naam, plaats en afstand
